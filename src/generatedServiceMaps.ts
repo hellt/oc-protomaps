@@ -102892,17 +102892,27 @@ export const gnsiMapSource = {
   "id": "gnsi",
   "label": "gNSI",
   "repository": "openconfig/gnsi",
-  "tag": "v1.9.1",
-  "githubBase": "https://github.com/openconfig/gnsi/blob/v1.9.1",
-  "rawBase": "https://raw.githubusercontent.com/openconfig/gnsi/v1.9.1",
+  "tag": "v1.9.2",
+  "githubBase": "https://github.com/openconfig/gnsi/blob/v1.9.2",
+  "rawBase": "https://raw.githubusercontent.com/openconfig/gnsi/v1.9.2",
   "protoFiles": [
     "acctz/acctz.proto",
+    "auditz/auditz.proto",
     "authz/authz.proto",
     "certz/certz.proto",
     "credentialz/credentialz.proto",
     "pathz/pathz.proto"
   ],
   "services": [
+    {
+      "nodeId": "service-gnsi-acctz-v1-acctz",
+      "name": "Acctz",
+      "symbol": "gnsi.acctz.v1.Acctz",
+      "version": "v1.9.2",
+      "choiceId": "service-gnsi-acctz-v1-acctz@v1.9.2",
+      "focusNodeId": "service-gnsi-acctz-v1-acctz",
+      "sourceTag": "v1.9.2"
+    },
     {
       "nodeId": "service-gnsi-acctz-v1-acctz",
       "name": "Acctz",
@@ -103078,6 +103088,15 @@ export const gnsiMapSource = {
       "nodeId": "service-gnsi-acctz-v1-acctz-stream",
       "name": "AcctzStream",
       "symbol": "gnsi.acctz.v1.AcctzStream",
+      "version": "v1.9.2",
+      "choiceId": "service-gnsi-acctz-v1-acctz-stream@v1.9.2",
+      "focusNodeId": "service-gnsi-acctz-v1-acctz-stream",
+      "sourceTag": "v1.9.2"
+    },
+    {
+      "nodeId": "service-gnsi-acctz-v1-acctz-stream",
+      "name": "AcctzStream",
+      "symbol": "gnsi.acctz.v1.AcctzStream",
       "version": "v1.9.1",
       "choiceId": "service-gnsi-acctz-v1-acctz-stream@v1.9.1",
       "focusNodeId": "service-gnsi-acctz-v1-acctz-stream",
@@ -103217,6 +103236,24 @@ export const gnsiMapSource = {
       "choiceId": "service-gnsi-acctz-v1-acctz-stream@v1.3.0",
       "focusNodeId": "service-gnsi-acctz-v1-acctz-stream",
       "sourceTag": "v1.3.0"
+    },
+    {
+      "nodeId": "service-gnsi-auditz-v1-auditz",
+      "name": "Auditz",
+      "symbol": "gnsi.auditz.v1.Auditz",
+      "version": "v1.9.2",
+      "choiceId": "service-gnsi-auditz-v1-auditz@v1.9.2",
+      "focusNodeId": "service-gnsi-auditz-v1-auditz",
+      "sourceTag": "v1.9.2"
+    },
+    {
+      "nodeId": "service-gnsi-authz-v1-authz",
+      "name": "Authz",
+      "symbol": "gnsi.authz.v1.Authz",
+      "version": "v1.9.2",
+      "choiceId": "service-gnsi-authz-v1-authz@v1.9.2",
+      "focusNodeId": "service-gnsi-authz-v1-authz",
+      "sourceTag": "v1.9.2"
     },
     {
       "nodeId": "service-gnsi-authz-v1-authz",
@@ -103429,6 +103466,15 @@ export const gnsiMapSource = {
       "nodeId": "service-gnsi-certz-v1-certz",
       "name": "Certz",
       "symbol": "gnsi.certz.v1.Certz",
+      "version": "v1.9.2",
+      "choiceId": "service-gnsi-certz-v1-certz@v1.9.2",
+      "focusNodeId": "service-gnsi-certz-v1-certz",
+      "sourceTag": "v1.9.2"
+    },
+    {
+      "nodeId": "service-gnsi-certz-v1-certz",
+      "name": "Certz",
+      "symbol": "gnsi.certz.v1.Certz",
       "version": "v1.9.1",
       "choiceId": "service-gnsi-certz-v1-certz@v1.9.1",
       "focusNodeId": "service-gnsi-certz-v1-certz",
@@ -103631,6 +103677,15 @@ export const gnsiMapSource = {
       "choiceId": "service-gnsi-certz-v1-certz@v0.2.1",
       "focusNodeId": "service-gnsi-certz-v1-certz",
       "sourceTag": "v0.2.1"
+    },
+    {
+      "nodeId": "service-gnsi-credentialz-v1-credentialz",
+      "name": "Credentialz",
+      "symbol": "gnsi.credentialz.v1.Credentialz",
+      "version": "v1.9.2",
+      "choiceId": "service-gnsi-credentialz-v1-credentialz@v1.9.2",
+      "focusNodeId": "service-gnsi-credentialz-v1-credentialz",
+      "sourceTag": "v1.9.2"
     },
     {
       "nodeId": "service-gnsi-credentialz-v1-credentialz",
@@ -103843,6 +103898,15 @@ export const gnsiMapSource = {
       "nodeId": "service-gnsi-pathz-v1-pathz",
       "name": "Pathz",
       "symbol": "gnsi.pathz.v1.Pathz",
+      "version": "v1.9.2",
+      "choiceId": "service-gnsi-pathz-v1-pathz@v1.9.2",
+      "focusNodeId": "service-gnsi-pathz-v1-pathz",
+      "sourceTag": "v1.9.2"
+    },
+    {
+      "nodeId": "service-gnsi-pathz-v1-pathz",
+      "name": "Pathz",
+      "symbol": "gnsi.pathz.v1.Pathz",
       "version": "v1.9.1",
       "choiceId": "service-gnsi-pathz-v1-pathz@v1.9.1",
       "focusNodeId": "service-gnsi-pathz-v1-pathz",
@@ -104050,6 +104114,8549 @@ export const gnsiMapSource = {
 };
 
 export const gnsiMapVariants: GeneratedServiceMapVariant[] = [
+  {
+    "tag": "v1.9.2",
+    "githubBase": "https://github.com/openconfig/gnsi/blob/v1.9.2",
+    "rawBase": "https://raw.githubusercontent.com/openconfig/gnsi/v1.9.2",
+    "protoFiles": [
+      "acctz/acctz.proto",
+      "auditz/auditz.proto",
+      "authz/authz.proto",
+      "certz/certz.proto",
+      "credentialz/credentialz.proto",
+      "pathz/pathz.proto"
+    ],
+    "services": [
+      {
+        "nodeId": "service-gnsi-acctz-v1-acctz",
+        "name": "Acctz",
+        "symbol": "gnsi.acctz.v1.Acctz",
+        "version": "v1.9.2"
+      },
+      {
+        "nodeId": "service-gnsi-acctz-v1-acctz-stream",
+        "name": "AcctzStream",
+        "symbol": "gnsi.acctz.v1.AcctzStream",
+        "version": "v1.9.2"
+      },
+      {
+        "nodeId": "service-gnsi-auditz-v1-auditz",
+        "name": "Auditz",
+        "symbol": "gnsi.auditz.v1.Auditz",
+        "version": "v1.9.2"
+      },
+      {
+        "nodeId": "service-gnsi-authz-v1-authz",
+        "name": "Authz",
+        "symbol": "gnsi.authz.v1.Authz",
+        "version": "v1.9.2"
+      },
+      {
+        "nodeId": "service-gnsi-certz-v1-certz",
+        "name": "Certz",
+        "symbol": "gnsi.certz.v1.Certz",
+        "version": "v1.9.2"
+      },
+      {
+        "nodeId": "service-gnsi-credentialz-v1-credentialz",
+        "name": "Credentialz",
+        "symbol": "gnsi.credentialz.v1.Credentialz",
+        "version": "v1.9.2"
+      },
+      {
+        "nodeId": "service-gnsi-pathz-v1-pathz",
+        "name": "Pathz",
+        "symbol": "gnsi.pathz.v1.Pathz",
+        "version": "v1.9.2"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "service-gnsi-acctz-v1-acctz",
+        "type": "schema",
+        "position": {
+          "x": 60,
+          "y": 60
+        },
+        "style": {
+          "width": 370
+        },
+        "data": {
+          "id": "service-gnsi-acctz-v1-acctz",
+          "kind": "service",
+          "label": "Acctz v1.9.2",
+          "description": "[DEPRECATED] The Accounting service describes the interfaces between a System\nand a remote Collector that collect data about what changes were attempted\nor completed on that System through standard interfaces to the System.\n\nAccounting messages may be collected by connecting to the Accounting\nservice (Acctz) on a System from a Collector.\nThis service will be replaced with AcctzStream for unidirectional streaming.",
+          "sourceSymbol": "gnsi.acctz.v1.Acctz",
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/acctz/acctz.proto#L47",
+          "fields": [
+            {
+              "id": "record-subscribe",
+              "type": "rpc",
+              "name": "RecordSubscribe",
+              "description": "RecordSubscribe returns a stream of Record()s sent from the system to\na Collector, when the Collector connects to the Acctz service.\n\nA RecordRequest contains a timestamp indicating the last message\nreceived. The Collector's expectation is that all messages after the\ntimestamp will be streamed. If this results in no records to be sent,\nbecause either the history is empty or no new accounting events occurred\nafter the requested timestamp, the server will be silent until new\nrecords are created.\n\nAny history for replay of records or size of the history is subject to\nimplementation support and may or may not be configurable.  The history\nshould be global to the device or virtual tenant, such that new and\nre-connecting clients can access the history.\n\nAt connection initiation the Collector may send either the current\ntime or a zero time. A zero time indicates that all messages stored on the\nSystem should be sent to the Collector. A current time indicates that only\nnew messages should be sent.\n\nThe stream continues ad infinitum, until the gNSI session is severed.\nThe gNSI TCP connection could timeout due to expiration of the TCP\nkeepalive mechanism, or the server could disconnect the client if the\noutput buffer to the client remains full for a long timeout period,\nimplying a stuck client (see also getsockopt(SIOCOUTQ) and\nhttps://datatracker.ietf.org/doc/draft-ietf-idr-bgp-sendholdtimer/).",
+              "ref": "rpc-gnsi-acctz-v1-acctz-record-subscribe",
+              "badge": "stream"
+            }
+          ]
+        }
+      },
+      {
+        "id": "service-gnsi-acctz-v1-acctz-stream",
+        "type": "schema",
+        "position": {
+          "x": 60,
+          "y": 190
+        },
+        "style": {
+          "width": 370
+        },
+        "data": {
+          "id": "service-gnsi-acctz-v1-acctz-stream",
+          "kind": "service",
+          "label": "AcctzStream v1.9.2",
+          "sourceSymbol": "gnsi.acctz.v1.AcctzStream",
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/acctz/acctz.proto#L80",
+          "fields": [
+            {
+              "id": "record-subscribe",
+              "type": "rpc",
+              "name": "RecordSubscribe",
+              "description": "RecordSubscribe returns a stream of Record()s sent from the system to\na Collector, when the Collector connects to the Acctz service.\n\nA RecordRequest contains a timestamp indicating the last message\nreceived. The Collector's expectation is that all messages after the\ntimestamp will be streamed. If this results in no records to be sent,\nbecause either the history is empty or no new accounting events occurred\nafter the requested timestamp, the server will be silent until new\nrecords are created.\n\nAny history for replay of records or size of the history is subject to\nimplementation support and may or may not be configurable.  The history\nshould be global to the device or virtual tenant, such that new and\nre-connecting clients can access the history.\n\nAt connection initiation the Collector may send either the current\ntime or a zero time. A zero time indicates that all messages stored on the\nSystem should be sent to the Collector. A current time indicates that only\nnew messages should be sent.\n\nThe stream continues ad infinitum, until the gNSI session is severed.\nThe gNSI TCP connection could timeout due to expiration of the TCP\nkeepalive mechanism, or the server could disconnect the client if the\noutput buffer to the client remains full for a long timeout period,\nimplying a stuck client (see also getsockopt(SIOCOUTQ) and\nhttps://datatracker.ietf.org/doc/draft-ietf-idr-bgp-sendholdtimer/).",
+              "ref": "rpc-gnsi-acctz-v1-acctz-stream-record-subscribe",
+              "badge": "stream"
+            }
+          ]
+        }
+      },
+      {
+        "id": "service-gnsi-auditz-v1-auditz",
+        "type": "schema",
+        "position": {
+          "x": 60,
+          "y": 320
+        },
+        "style": {
+          "width": 370
+        },
+        "data": {
+          "id": "service-gnsi-auditz-v1-auditz",
+          "kind": "service",
+          "label": "Auditz v1.9.2",
+          "description": "The gNSI Runtime Host & Kernel Security Auditing (Auditz) service exported by\ntargets.",
+          "sourceSymbol": "gnsi.auditz.v1.Auditz",
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/auditz/auditz.proto#L47",
+          "fields": [
+            {
+              "id": "event-subscribe",
+              "type": "rpc",
+              "name": "EventSubscribe",
+              "description": "EventSubscribe returns a unidirectional stream of runtime security\nEventResponse messages sent from the System to a Collector.\n\nAn EventRequest contains a timestamp indicating the last EventResponse\nreceived. The Collector's expectation is that all events recorded after\nthe timestamp will be streamed. If no events exist after the requested\ntimestamp, the server remains silent until new events are generated or a\nperiodic AgentHeartbeat is emitted.\n\nAny history for replay of events is maintained in a bounded in-memory ring\nbuffer global to the System (or virtual tenant) so that new and\nreconnecting Collectors can resume without event loss or flash wear.\n\nAny device subsystem or FRU running an independent OS kernel (such as\nlinecards, fabric cards, or a standby supervisor/RP) must proxy its\nruntime events through the active RP's gNSI endpoint and populate the\noriginating component path in EventResponse.component.\n\nAt connection initiation, the Collector may send either the current time\nor a zero (or omitted) timestamp. A zero timestamp indicates that all\nevents currently stored in the System's ring buffer should be sent prior\nto streaming live events. A current timestamp indicates that only new\nevents should be sent.\n\nThe stream continues ad infinitum until the gNSI session is severed.",
+              "ref": "rpc-gnsi-auditz-v1-auditz-event-subscribe",
+              "badge": "stream"
+            }
+          ]
+        }
+      },
+      {
+        "id": "service-gnsi-authz-v1-authz",
+        "type": "schema",
+        "position": {
+          "x": 60,
+          "y": 450
+        },
+        "style": {
+          "width": 370
+        },
+        "data": {
+          "id": "service-gnsi-authz-v1-authz",
+          "kind": "service",
+          "label": "Authz v1.9.2",
+          "sourceSymbol": "gnsi.authz.v1.Authz",
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/authz/authz.proto#L82",
+          "fields": [
+            {
+              "id": "rotate",
+              "type": "rpc",
+              "name": "Rotate",
+              "description": "Rotate will replace an existing gRPC-level Authorization Policy on the\ntarget.\n\nIf the stream is broken or any of the steps fail the\ntarget must rollback to the original state, i.e. revert any changes to\nthe gRPC-level Authorization Policy made during this RPC.\n\nNote that only one such RPC can be in progress. An attempt to call this\nRPC while another is already in progress will be rejected with the\n`UNAVAILABLE` gRPC error.\n\nThe following describes the sequence of messages that must be exchanged\nin the Rotate() RPC.\n\nSequence of expected messages:\nStep 1: Start the stream\nClient ----> Rotate() RPC stream begin ------> Target\n\nStep 2: Send gRPC-level Authorization Policy to Target.\nClient --> UploadRequest(authz_policy) ----> Target\nClient <-- UploadResponse <--- Target\n\nStep 3 (optional): Test/Validation by the client.\nDuring this step client attempts to call a RPC that is allowed\nin the new policy and validates that the new policy \"works\".\nAdditionally the client should call a RPC that is not allowed and\nthe attempt must fail proving that the gRPC-level Authorization Policy\n\"works\".\nOnce verified, the client then proceeds to finalize the rotation.\nIf the new verification did not succeed the client will cancel the\nRPC thereby forcing the target to rollback of the new gRPC-level\nAuthorization Policy.\n\nStep 4: Final commit.\nClient ---> FinalizeRequest ----> Target",
+              "ref": "rpc-gnsi-authz-v1-authz-rotate",
+              "badge": "stream"
+            },
+            {
+              "id": "probe",
+              "type": "rpc",
+              "name": "Probe",
+              "description": "Probe allows for evaluation of the gRPC-level Authorization Policy engine\nresponse to a gRPC call performed by a user.\nThe response is based on the instance of policy specified in the request\nand is evaluated without actually performing the gRPC call.",
+              "ref": "rpc-gnsi-authz-v1-authz-probe"
+            },
+            {
+              "id": "get",
+              "type": "rpc",
+              "name": "Get",
+              "description": "Get returns current instance of the gRPC-level Authorization Policy\ntogether with its version and created-on information.\nIf no policy has been set, Get() returns FAILED_PRECONDITION.",
+              "ref": "rpc-gnsi-authz-v1-authz-get"
+            }
+          ]
+        }
+      },
+      {
+        "id": "service-gnsi-certz-v1-certz",
+        "type": "schema",
+        "position": {
+          "x": 60,
+          "y": 580
+        },
+        "style": {
+          "width": 370
+        },
+        "data": {
+          "id": "service-gnsi-certz-v1-certz",
+          "kind": "service",
+          "label": "Certz v1.9.2",
+          "sourceSymbol": "gnsi.certz.v1.Certz",
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L98",
+          "fields": [
+            {
+              "id": "rotate",
+              "type": "rpc",
+              "name": "Rotate",
+              "description": "Rotate will replace an existing device certificate and/or CA certificates\n(trust bundle) or/and a certificate revocation list bundle on the target.\nThe new device certificate can be created from a target-generated or\nclient-generated CSR. In the latter case the client has to provide\ncorresponding private key with the signed certificate.\nIf the stream is broken or any of the steps fail the target must rollback\nto the original state, i.e. revert any changes to the certificate,\nCA certificates and the Certificate Revocation List bundle.\n\nThe following describes a number of use cases each presenting the expected\nsequence of message exchange.\n\nCase 1: Client generates the CSR, gets it signed and then uploads it.\n\nStep 1: Start the stream\nClient <---- Rotate() RPC stream begin ------> Target\n\nStep 2: CSR Generation and certificate signing\nClient generates the CSR and gets the certificate signed by the CA.\n\nStep 3: Send Certificate and optional content to the Target.\nmandatory: signed certificate with private key\noptional: trust bundle - Certificate Authority certificate chain\noptional: certificate revocation list bundle\noptional: authentication policy\nClient --> UploadRequest(certificate, [trust_bundle],\n[certificate_revocation_list],\n[authentication_policy]) ----> Target\nClient <-- UploadResponse <--- Target\n\nStep 4 (optional): Test/Validation by the client.\nDuring this step client attempts to create a new connection to\nthe target using the new certificates and validates that\nthe certificates \"work\".\nIf the new connection cannot be completed the client will cancel the\nRPC thereby forcing the target to rollback all the certificates.\nIf new certificate revocation list bundle has been uploaded in step 3,\nduring this step the client also attempts to establish a new connection\nto the target using revoked certificate(s) - the attempt must fail\nproving that the certificates have been revoked.\nOnce verified, the client then proceeds to finalize the rotation.\n\nStep 5: Final commit.\nClient ---> FinalizeRequest ----> Target\n\nCase 2: Target generates the CSR, client gets it signed and uploads it.\n\nStep 1: Start the stream\nClient <---- Rotate() RPC stream begin ------> Target\n\nStep 2: CSR\nClient -----> GenerateCSRRequest----> Target\nClient <----- GenerateCSRResponse <--- Target\n\nStep 3: Certificate Signing\nClient gets the certificate signed by the CA.\n\nStep 4: Send Certificate and optional content to the Target.\nmandatory: signed certificate without private key\noptional: trust bundle - Certificate Authority certificate chain\noptional: certificate revocation list bundle\noptional: authentication policy\nClient --> UploadRequest(certificate, [trust_bundle],\n[certificate_revocation_list],\n[authentication_policy]) ----> Target\nClient <-- UploadResponse <--- Target\n\nStep 5: Test/Validation by the client.\nDuring this step client attempts to create a new connection to\nthe target using the new certificates and validates that\nthe certificates \"work\".\nIf the new connection cannot be completed the client will cancel the\nRPC thereby forcing the target to rollback all the certificates.\nIf new certificate revocation list bundle has been uploaded in step 4,\nduring this step the client also attempts to establish a new connection\nto the target using revoked certificate(s) - the attempt must fail\nproving that the certificates have been revoked.\nOnce verified, the client then proceeds to finalize the rotation.\n\nStep 6: Final commit.\nClient ---> FinalizeRequest ----> Target\n\nCase 3: Client changes only trust bundle on the Target.\n\nStep 1: Start the stream\nClient <---- Rotate() RPC stream begin ------> Target\n\nStep 2: Send CA Certificate Bundle to the Target.\nmandatory: trust bundle - Certificate Authority chain\nClient --> UploadRequest(trust_bundle) ----> Target\nClient <-- UploadResponse <--- Target\n\nStep 3 (optional): Test/Validation by the client.\nDuring this step client attempts to create a new connection to\nthe target using a new certificate that can be validated using the new\ntrust bundle and validates that the CA certificates \"work\".\nIf the new connection cannot be completed the client will cancel the\nRPC thereby forcing the target to rollback all the certificates.\nIf new certificate revocation list bundle has been uploaded in step 2,\nduring this step the client also attempts to establish a new connection\nto the target using revoked certificate(s) - the attempt must fail\nproving that the certificates have been revoked.\nOnce verified, the client then proceeds to finalize the rotation.\n\nStep 4: Final commit.\nClient ---> FinalizeRequest ----> Target\n\nCase 4: Client provides certificate revocation list bundle to the Target.\n\nStep 1: Start the stream\nClient <---- Rotate() RPC stream begin ------> Target\n\nStep 2: Send certificate revocation list bundle to the target.\nmandatory: certificate revocation list bundle\nClient --> UploadRequest(certificate_revocation_list) ----> Target\nClient <-- UploadResponse <--- Target\n\nStep 3 (optional): Test/Validation by the client.\nDuring this step the client attempts to establish a new connection\nto the target using revoked certificate(s) - the attempt must fail\nproving that the certificates have been revoked.\nIf the new connection can be completed the client will cancel the\nRPC thereby forcing the target to rollback all the certificates.\nOnce verified, the client then proceeds to finalize the rotation.\n\nStep 4: Final commit.\nClient ---> FinalizeRequest ----> Target\n\nCase 5: Client provides authentication policy to the Target.\n\nStep 1: Start the stream\nClient <---- Rotate() RPC stream begin ------> Target\n\nStep 2: Send authentication policy to the target.\nmandatory: authentication policy\nClient --> UploadRequest(authentication_policy) ----> Target\nClient <-- UploadResponse <--- Target\n\nStep 3 (optional): Test/Validation by the client.\nDuring this step the client attempts to establish a new connection\nto the target using certificate(s) signed with incorrect CA -\nthe attempt must fail proving that the authentication policy works.\nIf the new connection can be completed the client will cancel the\nRPC thereby forcing the target to rollback the authentication policy.\nOnce verified, the client then proceeds to finalize the rotation.\n\nStep 4: Final commit.\nClient ---> FinalizeRequest ----> Target\n\nA `Rotate` RPC has a context of a single `profile` -- it is not\npermitted to multiplex operations for multiple profiles within the\ncontext of the same RPC (i.e., requesting a CSR for profile A, followed\nby requesting a CSR for profile B using the same `Rotate` RPC). In the\ncase that such multiplexing is observed, the server should respond with\nan error specifying `InvalidArgument` as the status code.",
+              "ref": "rpc-gnsi-certz-v1-certz-rotate",
+              "badge": "stream"
+            },
+            {
+              "id": "add-profile",
+              "type": "rpc",
+              "name": "AddProfile",
+              "description": "AddProfile is part of SSL profile management and allows for adding new\nSSL profile.\nWhen a SSL profile is added all its elements, i.e. certificate, CA trust\nbundle and a set of certificate revocation lists are created and they are\nempty, so before they can be used they have to be 'rotated' using\nthe `Rotate()` RPC.\nNote that an attempt to add an already existing profile will be rejected\nwith an error.",
+              "ref": "rpc-gnsi-certz-v1-certz-add-profile"
+            },
+            {
+              "id": "delete-profile",
+              "type": "rpc",
+              "name": "DeleteProfile",
+              "description": "DeleteProfile is part of SSL profile management and allows for removing\nan existing SSL profile.\nNote that an attempt to remove a not existing profile will result\nin an error.\nNot also that the profile used by the gNxI server cannot be deleted and an\nattempt to remove it will rejected with an error.",
+              "ref": "rpc-gnsi-certz-v1-certz-delete-profile"
+            },
+            {
+              "id": "get-profile-list",
+              "type": "rpc",
+              "name": "GetProfileList",
+              "description": "GetProfileList is part of SSL profile management and allows for\nretrieving a list of IDs of SSL profiles present on the target.",
+              "ref": "rpc-gnsi-certz-v1-certz-get-profile-list"
+            },
+            {
+              "id": "can-generate-csr",
+              "type": "rpc",
+              "name": "CanGenerateCSR",
+              "description": "An RPC to ask a target if it can generate a Certificate Signing Request.",
+              "ref": "rpc-gnsi-certz-v1-certz-can-generate-csr"
+            },
+            {
+              "id": "get-integrity-manifest",
+              "type": "rpc",
+              "name": "GetIntegrityManifest",
+              "description": "An RPC to retrieve a RIM manifest from the device.\nSee the TCG Reference Integrity Manifest (RIM) Information Model.",
+              "ref": "rpc-gnsi-certz-v1-certz-get-integrity-manifest"
+            }
+          ]
+        }
+      },
+      {
+        "id": "service-gnsi-credentialz-v1-credentialz",
+        "type": "schema",
+        "position": {
+          "x": 60,
+          "y": 710
+        },
+        "style": {
+          "width": 370
+        },
+        "data": {
+          "id": "service-gnsi-credentialz-v1-credentialz",
+          "kind": "service",
+          "label": "Credentialz v1.9.2",
+          "sourceSymbol": "gnsi.credentialz.v1.Credentialz",
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L37",
+          "fields": [
+            {
+              "id": "rotate-account-credentials",
+              "type": "rpc",
+              "name": "RotateAccountCredentials",
+              "description": "RotateAccountCredentials allows to specify an authentication SSH service\npolicy to the network element. The policy, if valid, replaces the existing\npolicy.\n\nCanonical error codes are to be used as responses. See\nhttps://grpc.io/docs/guides/error/ for more details.\n\nAllows for setting the SSH authorized keys list for a system account\n(i.e. the set of SSH keys that are allows to login to the account).\nAlso allows to set the SSH authorized principals list for a system account\n(i.e. the set of SSH certificate principals accepted for login to the\naccount).\n\nMoreover, it allows to change the system account's password.\n\nCase 1: Both the credentials and authorized usernames are set.\n\nStep 1: Start the stream\nClient <---- RotateAccountCredentials() RPC stream begin ------> Target\n\nStep 2: Credentials are replaced\nClient -----> AuthorizedKeysRequest----> Target\nClient <----- AuthorizedKeysResponse <--- Target\n\nStep 3: Authorized username lists are replaced\nClient -----> AuthorizedUsersRequest----> Target\nClient <----- AuthorizedUsersResponse <--- Target\n\nStep 4 (optional): Test/Validation by the client.\nDuring this step client attempts to create a new connection to\nthe target using the new certificates/keys and validates that\nthe certificates/keys \"work\".\nOnce verified, the client then proceeds to finalize the rotation.\nIf the new connection cannot be completed the client will cancel the\nRPC thereby forcing the target to rollback all the certificates/keys.\n\nStep 5: Final commit.\nClient -----> FinalizeRequest----> Target\n\n\nCase 2: Only the credentials are updated.\n\nStep 1: Start the stream\nClient <---- RotateAccountCredentials() RPC stream begin ------> Target\n\nStep 2: Credentials are replaced\nClient -----> AuthorizedKeysRequest----> Target\nClient <----- AuthorizedKeysResponse <--- Target\n\nStep 3 (optional): Test/Validation by the client.\nDuring this step client attempts to create a new connection to\nthe target using the new certificates/keys and validates that\nthe certificates/keys \"work\".\nOnce verified, the client then proceeds to finalize the rotation.\nIf the new connection cannot be completed the client will cancel the\nRPC thereby forcing the target to rollback all the certificates/keys.\n\nStep 4: Final commit.\nClient -----> FinalizeRequest----> Target\n\n\nCase 3: Only authorized usernames are updated.\n\nStep 1: Start the stream\nClient <---- RotateAccountCredentials() RPC stream begin ------> Target\n\nStep 2: New authorized username lists are replaced\nClient -----> AuthorizedUsersRequest----> Target\nClient <----- AuthorizedUsersResponse <--- Target\n\nStep 3 (optional): Test/Validation by the client.\nDuring this step client attempts to create a new connection to\nthe target using the new certificates/keys and validates that\nthe certificates/keys \"work\".\nOnce verified, the client then proceeds to finalize the rotation.\nIf the new connection cannot be completed the client will cancel the\nRPC thereby forcing the target to rollback all the certificates/keys.\n\nStep 4: Final commit.\nClient -----> FinalizeRequest----> Target\n\n\nCase 4: Passwords are updated.\n\nStep 1: Start the stream\nClient <---- RotateAccountCredentials() RPC stream begin ------> Target\n\nStep 2: Account passwords are replaced\nClient -----> PasswordRequest----> Target\nClient <----- PasswordResponse <--- Target\n\nStep 3 (optional): Test/Validation by the client.\nDuring this step client attempts to create a new connection to\nthe target using the new passwords and validates that they \"work\".\nOnce verified, the client then proceeds to finalize the rotation.\nIf the new connection cannot be completed the client will cancel the\nRPC thereby forcing the target to rollback all the passwords.\n\nStep 4: Final commit.\nClient -----> FinalizeRequest----> Target",
+              "ref": "rpc-gnsi-credentialz-v1-credentialz-rotate-account-credentials",
+              "badge": "stream"
+            },
+            {
+              "id": "rotate-host-parameters",
+              "type": "rpc",
+              "name": "RotateHostParameters",
+              "description": "RotateHostParameters() allows for changing both the Certificate Authority\npublic key as well as the keys and the certificate used by the SSH server.\nThe CA public key is used to verify certificates presented by\nthe client to the SSH server during connection establishment.\nThe server's public and private keys are required during regular operations\nof the SSH server.\nThe SSH server's certificate is used by the client to authenticate\nthe server during connection establishemnt process. This certificate might\nbe signed by the same Certificate Authority that has signed clients'\ncertificates.\n\nUse Case 1: Update the CA public key.\n\nStep 1: Start the stream\nClient <---- RotateHostParameters() RPC stream begin ------> Target\n\nStep 2: Replace the CA public key\nClient -----> CaPublicKeyRequest----> Target\nClient <----- CaPublicKeyResponse <--- Target\n\nStep 3 (optional): Test/Validation by the client.\nDuring this step client attempts to create a new connection to\nthe target using the new certificates/keys and validates that\nthe certificates/keys \"work\".\nOnce verified, the client then proceeds to finalize the rotation.\nIf the new connection cannot be completed the client will cancel the\nRPC thereby forcing the target to rollback all the certificates/keys.\n\nStep 4: Final commit.\nClient -----> FinalizeRequest----> Target\n\nUse Case 2: Update the server's keys and cert.\n\nStep 1: Start the stream\nClient <---- RotateHostParameters() RPC stream begin ------> Target\n\nStep 2: Replace all server keys\nClient -----> ServerKeysRequest----> Target\nClient <----- ServerKeysResponse <--- Target\n\nStep 3 (optional): Test/Validation by the client.\nDuring this step client attempts to create a new connection to\nthe target using the new certificates/keys and validates that\nthe certificates/keys \"work\".\nOnce verified, the client then proceeds to finalize the rotation.\nIf the new connection cannot be completed the client will cancel the\nRPC thereby forcing the target to rollback all the certificates/keys.\n\nStep 4: Final commit.\nClient -----> FinalizeRequest----> Target\n\nUse Case 3: Replace keys by generating on the device\n\nStep 1: Start the stream\nClient <---- RotateHostParameters() RPC stream begin ------> Target\n\nStep 2: Trigger key generation on the device and apply host key. The\ndevice returns the public keys corresponding to the generated\nprivate keys which will be used to create host certificates.\nClient -----> GenerateKeysRequest ----> Target\nClient <----  GenerateKeysResponse <----- Target\n\nStep 3: Replace all server keys (certificates)\nClient -----> ServerKeysRequest----> Target\nClient <----- ServerKeysResponse <--- Target\n\nStep 4 (optional): Test/Validation by the client.\nDuring this step client attempts to create a new connection to\nthe target using the new certificates/keys and validates that\nthe certificates/keys \"work\".\nOnce verified, the client then proceeds to finalize the rotation.\nIf the new connection cannot be completed the client will cancel the\nRPC thereby forcing the target to rollback all the certificates/keys.\n\nStep 5: Final commit.\nClient -----> FinalizeRequest----> Target",
+              "ref": "rpc-gnsi-credentialz-v1-credentialz-rotate-host-parameters",
+              "badge": "stream"
+            },
+            {
+              "id": "can-generate-key",
+              "type": "rpc",
+              "name": "CanGenerateKey",
+              "description": "An RPC to ask a target if it can generate a Public/Private key pair",
+              "ref": "rpc-gnsi-credentialz-v1-credentialz-can-generate-key"
+            },
+            {
+              "id": "get-public-keys",
+              "type": "rpc",
+              "name": "GetPublicKeys",
+              "description": "Get the current SSH server public keys from the host. Each configured key\nwill be returned in the provided list.",
+              "ref": "rpc-gnsi-credentialz-v1-credentialz-get-public-keys"
+            }
+          ]
+        }
+      },
+      {
+        "id": "service-gnsi-pathz-v1-pathz",
+        "type": "schema",
+        "position": {
+          "x": 60,
+          "y": 840
+        },
+        "style": {
+          "width": 370
+        },
+        "data": {
+          "id": "service-gnsi-pathz-v1-pathz",
+          "kind": "service",
+          "label": "Pathz v1.9.2",
+          "sourceSymbol": "gnsi.pathz.v1.Pathz",
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/pathz/pathz.proto#L59",
+          "fields": [
+            {
+              "id": "rotate",
+              "type": "rpc",
+              "name": "Rotate",
+              "description": "Rotate will replace an existing OpenConfig gNMI Path-based Authorization\nPolicy on the target.\nIf the stream is broken or any of the steps fail the target must rollback\nto the original state, i.e. revert any changes to the OpenConfig gNMI\nPath-based Authorization Policy made during this RPC.\n\nNote that only one such RPC can be in progress. An attempt to call this\nRPC while another is already in progress will be rejected with the\n`UNAVAILABLE` gRPC error.\n\nThe following describes the sequence of messages that must be exchanged\nin the Rotate() RPC.\n\nSequence of expected messages:\nStep 1: Start the stream\nClient ----> Rotate() RPC stream begin ------> Target\n\nStep 2: Send OpenConfig gNMI Path-based Authorization Policy to Target.\nClient --> UploadRequest(pathz_policy) ----> Target\nClient <-- UploadResponse <--- Target\n\nStep 3 (optional): Test/Validation by the client.\nDuring this step client calls (possibly multiple times)\nthe Probe(POLICY_INSTANCE_SANDBOX) RPC to check that a combination of\nuser ID, gNMI path and operation mode that is supposed to be allowed by\nthe new policy and validates that the response is ACTION_PERMIT.\nAdditionally the client should call the Probe(POLICY_INSTANCE_SANDBOX)\nRPC with a combination of user ID, gNMI path and operation mode that is\nnot allowed in the new policy and the attempt must result in\nthe ACTION_DENY response proving that the new policy \"works\".\nOnce verified, the client then proceeds to finalize the rotation.\nIf the verification did not succeed the client will cancel the Rotate\nRPC thereby forcing the target to perform a rollback of the new\nOpenConfig gNMI Path-based Authorization Policy to the previous one.\n\nStep 4: Final commit.\nClient ---> FinalizeRequest ----> Target",
+              "ref": "rpc-gnsi-pathz-v1-pathz-rotate",
+              "badge": "stream"
+            },
+            {
+              "id": "probe",
+              "type": "rpc",
+              "name": "Probe",
+              "description": "Probe allows for evaluation of the pathz policy engine response to a gNMI\noperation performed by a user on a single gNMI path.\nThe response is based on the instance of policy specified in the request\nand is evaluated without actually performing the gNMI operation.",
+              "ref": "rpc-gnsi-pathz-v1-pathz-probe"
+            },
+            {
+              "id": "get",
+              "type": "rpc",
+              "name": "Get",
+              "description": "Get returns specified instance of the OpenConfig gNMI Path-based\nAuthorization Policy together with its version and created-on information.",
+              "ref": "rpc-gnsi-pathz-v1-pathz-get"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rpc-gnsi-acctz-v1-acctz-record-subscribe",
+        "type": "schema",
+        "position": {
+          "x": 500,
+          "y": 60
+        },
+        "style": {
+          "width": 280
+        },
+        "data": {
+          "id": "rpc-gnsi-acctz-v1-acctz-record-subscribe",
+          "kind": "rpc",
+          "label": "RecordSubscribe",
+          "description": "RecordSubscribe returns a stream of Record()s sent from the system to\na Collector, when the Collector connects to the Acctz service.\n\nA RecordRequest contains a timestamp indicating the last message\nreceived. The Collector's expectation is that all messages after the\ntimestamp will be streamed. If this results in no records to be sent,\nbecause either the history is empty or no new accounting events occurred\nafter the requested timestamp, the server will be silent until new\nrecords are created.\n\nAny history for replay of records or size of the history is subject to\nimplementation support and may or may not be configurable.  The history\nshould be global to the device or virtual tenant, such that new and\nre-connecting clients can access the history.\n\nAt connection initiation the Collector may send either the current\ntime or a zero time. A zero time indicates that all messages stored on the\nSystem should be sent to the Collector. A current time indicates that only\nnew messages should be sent.\n\nThe stream continues ad infinitum, until the gNSI session is severed.\nThe gNSI TCP connection could timeout due to expiration of the TCP\nkeepalive mechanism, or the server could disconnect the client if the\noutput buffer to the client remains full for a long timeout period,\nimplying a stuck client (see also getsockopt(SIOCOUTQ) and\nhttps://datatracker.ietf.org/doc/draft-ietf-idr-bgp-sendholdtimer/).",
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/acctz/acctz.proto#L76",
+          "fields": [
+            {
+              "id": "takes",
+              "type": "takes stream",
+              "name": "RecordRequest",
+              "ref": "gnsi-acctz-v1-record-request"
+            },
+            {
+              "id": "returns",
+              "type": "returns stream",
+              "name": "RecordResponse",
+              "ref": "gnsi-acctz-v1-record-response"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rpc-gnsi-acctz-v1-acctz-stream-record-subscribe",
+        "type": "schema",
+        "position": {
+          "x": 500,
+          "y": 320
+        },
+        "style": {
+          "width": 280
+        },
+        "data": {
+          "id": "rpc-gnsi-acctz-v1-acctz-stream-record-subscribe",
+          "kind": "rpc",
+          "label": "RecordSubscribe",
+          "description": "RecordSubscribe returns a stream of Record()s sent from the system to\na Collector, when the Collector connects to the Acctz service.\n\nA RecordRequest contains a timestamp indicating the last message\nreceived. The Collector's expectation is that all messages after the\ntimestamp will be streamed. If this results in no records to be sent,\nbecause either the history is empty or no new accounting events occurred\nafter the requested timestamp, the server will be silent until new\nrecords are created.\n\nAny history for replay of records or size of the history is subject to\nimplementation support and may or may not be configurable.  The history\nshould be global to the device or virtual tenant, such that new and\nre-connecting clients can access the history.\n\nAt connection initiation the Collector may send either the current\ntime or a zero time. A zero time indicates that all messages stored on the\nSystem should be sent to the Collector. A current time indicates that only\nnew messages should be sent.\n\nThe stream continues ad infinitum, until the gNSI session is severed.\nThe gNSI TCP connection could timeout due to expiration of the TCP\nkeepalive mechanism, or the server could disconnect the client if the\noutput buffer to the client remains full for a long timeout period,\nimplying a stuck client (see also getsockopt(SIOCOUTQ) and\nhttps://datatracker.ietf.org/doc/draft-ietf-idr-bgp-sendholdtimer/).",
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/acctz/acctz.proto#L109",
+          "fields": [
+            {
+              "id": "takes",
+              "type": "takes",
+              "name": "RecordRequest",
+              "ref": "gnsi-acctz-v1-record-request"
+            },
+            {
+              "id": "returns",
+              "type": "returns stream",
+              "name": "RecordResponse",
+              "ref": "gnsi-acctz-v1-record-response"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rpc-gnsi-auditz-v1-auditz-event-subscribe",
+        "type": "schema",
+        "position": {
+          "x": 500,
+          "y": 580
+        },
+        "style": {
+          "width": 280
+        },
+        "data": {
+          "id": "rpc-gnsi-auditz-v1-auditz-event-subscribe",
+          "kind": "rpc",
+          "label": "EventSubscribe",
+          "description": "EventSubscribe returns a unidirectional stream of runtime security\nEventResponse messages sent from the System to a Collector.\n\nAn EventRequest contains a timestamp indicating the last EventResponse\nreceived. The Collector's expectation is that all events recorded after\nthe timestamp will be streamed. If no events exist after the requested\ntimestamp, the server remains silent until new events are generated or a\nperiodic AgentHeartbeat is emitted.\n\nAny history for replay of events is maintained in a bounded in-memory ring\nbuffer global to the System (or virtual tenant) so that new and\nreconnecting Collectors can resume without event loss or flash wear.\n\nAny device subsystem or FRU running an independent OS kernel (such as\nlinecards, fabric cards, or a standby supervisor/RP) must proxy its\nruntime events through the active RP's gNSI endpoint and populate the\noriginating component path in EventResponse.component.\n\nAt connection initiation, the Collector may send either the current time\nor a zero (or omitted) timestamp. A zero timestamp indicates that all\nevents currently stored in the System's ring buffer should be sent prior\nto streaming live events. A current timestamp indicates that only new\nevents should be sent.\n\nThe stream continues ad infinitum until the gNSI session is severed.",
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/auditz/auditz.proto#L73",
+          "fields": [
+            {
+              "id": "takes",
+              "type": "takes",
+              "name": "EventRequest",
+              "ref": "gnsi-auditz-v1-event-request"
+            },
+            {
+              "id": "returns",
+              "type": "returns stream",
+              "name": "EventResponse",
+              "ref": "gnsi-auditz-v1-event-response"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rpc-gnsi-authz-v1-authz-rotate",
+        "type": "schema",
+        "position": {
+          "x": 500,
+          "y": 840
+        },
+        "style": {
+          "width": 280
+        },
+        "data": {
+          "id": "rpc-gnsi-authz-v1-authz-rotate",
+          "kind": "rpc",
+          "label": "Rotate",
+          "description": "Rotate will replace an existing gRPC-level Authorization Policy on the\ntarget.\n\nIf the stream is broken or any of the steps fail the\ntarget must rollback to the original state, i.e. revert any changes to\nthe gRPC-level Authorization Policy made during this RPC.\n\nNote that only one such RPC can be in progress. An attempt to call this\nRPC while another is already in progress will be rejected with the\n`UNAVAILABLE` gRPC error.\n\nThe following describes the sequence of messages that must be exchanged\nin the Rotate() RPC.\n\nSequence of expected messages:\nStep 1: Start the stream\nClient ----> Rotate() RPC stream begin ------> Target\n\nStep 2: Send gRPC-level Authorization Policy to Target.\nClient --> UploadRequest(authz_policy) ----> Target\nClient <-- UploadResponse <--- Target\n\nStep 3 (optional): Test/Validation by the client.\nDuring this step client attempts to call a RPC that is allowed\nin the new policy and validates that the new policy \"works\".\nAdditionally the client should call a RPC that is not allowed and\nthe attempt must fail proving that the gRPC-level Authorization Policy\n\"works\".\nOnce verified, the client then proceeds to finalize the rotation.\nIf the new verification did not succeed the client will cancel the\nRPC thereby forcing the target to rollback of the new gRPC-level\nAuthorization Policy.\n\nStep 4: Final commit.\nClient ---> FinalizeRequest ----> Target",
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/authz/authz.proto#L120",
+          "fields": [
+            {
+              "id": "takes",
+              "type": "takes stream",
+              "name": "RotateAuthzRequest",
+              "ref": "gnsi-authz-v1-rotate-authz-request"
+            },
+            {
+              "id": "returns",
+              "type": "returns stream",
+              "name": "RotateAuthzResponse",
+              "ref": "gnsi-authz-v1-rotate-authz-response"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rpc-gnsi-authz-v1-authz-probe",
+        "type": "schema",
+        "position": {
+          "x": 500,
+          "y": 945
+        },
+        "style": {
+          "width": 280
+        },
+        "data": {
+          "id": "rpc-gnsi-authz-v1-authz-probe",
+          "kind": "rpc",
+          "label": "Probe",
+          "description": "Probe allows for evaluation of the gRPC-level Authorization Policy engine\nresponse to a gRPC call performed by a user.\nThe response is based on the instance of policy specified in the request\nand is evaluated without actually performing the gRPC call.",
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/authz/authz.proto#L127",
+          "fields": [
+            {
+              "id": "takes",
+              "type": "takes",
+              "name": "ProbeRequest",
+              "ref": "gnsi-authz-v1-probe-request"
+            },
+            {
+              "id": "returns",
+              "type": "returns",
+              "name": "ProbeResponse",
+              "ref": "gnsi-authz-v1-probe-response"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rpc-gnsi-authz-v1-authz-get",
+        "type": "schema",
+        "position": {
+          "x": 500,
+          "y": 1050
+        },
+        "style": {
+          "width": 280
+        },
+        "data": {
+          "id": "rpc-gnsi-authz-v1-authz-get",
+          "kind": "rpc",
+          "label": "Get",
+          "description": "Get returns current instance of the gRPC-level Authorization Policy\ntogether with its version and created-on information.\nIf no policy has been set, Get() returns FAILED_PRECONDITION.",
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/authz/authz.proto#L132",
+          "fields": [
+            {
+              "id": "takes",
+              "type": "takes",
+              "name": "GetRequest",
+              "ref": "gnsi-authz-v1-get-request"
+            },
+            {
+              "id": "returns",
+              "type": "returns",
+              "name": "GetResponse",
+              "ref": "gnsi-authz-v1-get-response"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rpc-gnsi-certz-v1-certz-rotate",
+        "type": "schema",
+        "position": {
+          "x": 500,
+          "y": 1100
+        },
+        "style": {
+          "width": 280
+        },
+        "data": {
+          "id": "rpc-gnsi-certz-v1-certz-rotate",
+          "kind": "rpc",
+          "label": "Rotate",
+          "description": "Rotate will replace an existing device certificate and/or CA certificates\n(trust bundle) or/and a certificate revocation list bundle on the target.\nThe new device certificate can be created from a target-generated or\nclient-generated CSR. In the latter case the client has to provide\ncorresponding private key with the signed certificate.\nIf the stream is broken or any of the steps fail the target must rollback\nto the original state, i.e. revert any changes to the certificate,\nCA certificates and the Certificate Revocation List bundle.\n\nThe following describes a number of use cases each presenting the expected\nsequence of message exchange.\n\nCase 1: Client generates the CSR, gets it signed and then uploads it.\n\nStep 1: Start the stream\nClient <---- Rotate() RPC stream begin ------> Target\n\nStep 2: CSR Generation and certificate signing\nClient generates the CSR and gets the certificate signed by the CA.\n\nStep 3: Send Certificate and optional content to the Target.\nmandatory: signed certificate with private key\noptional: trust bundle - Certificate Authority certificate chain\noptional: certificate revocation list bundle\noptional: authentication policy\nClient --> UploadRequest(certificate, [trust_bundle],\n[certificate_revocation_list],\n[authentication_policy]) ----> Target\nClient <-- UploadResponse <--- Target\n\nStep 4 (optional): Test/Validation by the client.\nDuring this step client attempts to create a new connection to\nthe target using the new certificates and validates that\nthe certificates \"work\".\nIf the new connection cannot be completed the client will cancel the\nRPC thereby forcing the target to rollback all the certificates.\nIf new certificate revocation list bundle has been uploaded in step 3,\nduring this step the client also attempts to establish a new connection\nto the target using revoked certificate(s) - the attempt must fail\nproving that the certificates have been revoked.\nOnce verified, the client then proceeds to finalize the rotation.\n\nStep 5: Final commit.\nClient ---> FinalizeRequest ----> Target\n\nCase 2: Target generates the CSR, client gets it signed and uploads it.\n\nStep 1: Start the stream\nClient <---- Rotate() RPC stream begin ------> Target\n\nStep 2: CSR\nClient -----> GenerateCSRRequest----> Target\nClient <----- GenerateCSRResponse <--- Target\n\nStep 3: Certificate Signing\nClient gets the certificate signed by the CA.\n\nStep 4: Send Certificate and optional content to the Target.\nmandatory: signed certificate without private key\noptional: trust bundle - Certificate Authority certificate chain\noptional: certificate revocation list bundle\noptional: authentication policy\nClient --> UploadRequest(certificate, [trust_bundle],\n[certificate_revocation_list],\n[authentication_policy]) ----> Target\nClient <-- UploadResponse <--- Target\n\nStep 5: Test/Validation by the client.\nDuring this step client attempts to create a new connection to\nthe target using the new certificates and validates that\nthe certificates \"work\".\nIf the new connection cannot be completed the client will cancel the\nRPC thereby forcing the target to rollback all the certificates.\nIf new certificate revocation list bundle has been uploaded in step 4,\nduring this step the client also attempts to establish a new connection\nto the target using revoked certificate(s) - the attempt must fail\nproving that the certificates have been revoked.\nOnce verified, the client then proceeds to finalize the rotation.\n\nStep 6: Final commit.\nClient ---> FinalizeRequest ----> Target\n\nCase 3: Client changes only trust bundle on the Target.\n\nStep 1: Start the stream\nClient <---- Rotate() RPC stream begin ------> Target\n\nStep 2: Send CA Certificate Bundle to the Target.\nmandatory: trust bundle - Certificate Authority chain\nClient --> UploadRequest(trust_bundle) ----> Target\nClient <-- UploadResponse <--- Target\n\nStep 3 (optional): Test/Validation by the client.\nDuring this step client attempts to create a new connection to\nthe target using a new certificate that can be validated using the new\ntrust bundle and validates that the CA certificates \"work\".\nIf the new connection cannot be completed the client will cancel the\nRPC thereby forcing the target to rollback all the certificates.\nIf new certificate revocation list bundle has been uploaded in step 2,\nduring this step the client also attempts to establish a new connection\nto the target using revoked certificate(s) - the attempt must fail\nproving that the certificates have been revoked.\nOnce verified, the client then proceeds to finalize the rotation.\n\nStep 4: Final commit.\nClient ---> FinalizeRequest ----> Target\n\nCase 4: Client provides certificate revocation list bundle to the Target.\n\nStep 1: Start the stream\nClient <---- Rotate() RPC stream begin ------> Target\n\nStep 2: Send certificate revocation list bundle to the target.\nmandatory: certificate revocation list bundle\nClient --> UploadRequest(certificate_revocation_list) ----> Target\nClient <-- UploadResponse <--- Target\n\nStep 3 (optional): Test/Validation by the client.\nDuring this step the client attempts to establish a new connection\nto the target using revoked certificate(s) - the attempt must fail\nproving that the certificates have been revoked.\nIf the new connection can be completed the client will cancel the\nRPC thereby forcing the target to rollback all the certificates.\nOnce verified, the client then proceeds to finalize the rotation.\n\nStep 4: Final commit.\nClient ---> FinalizeRequest ----> Target\n\nCase 5: Client provides authentication policy to the Target.\n\nStep 1: Start the stream\nClient <---- Rotate() RPC stream begin ------> Target\n\nStep 2: Send authentication policy to the target.\nmandatory: authentication policy\nClient --> UploadRequest(authentication_policy) ----> Target\nClient <-- UploadResponse <--- Target\n\nStep 3 (optional): Test/Validation by the client.\nDuring this step the client attempts to establish a new connection\nto the target using certificate(s) signed with incorrect CA -\nthe attempt must fail proving that the authentication policy works.\nIf the new connection can be completed the client will cancel the\nRPC thereby forcing the target to rollback the authentication policy.\nOnce verified, the client then proceeds to finalize the rotation.\n\nStep 4: Final commit.\nClient ---> FinalizeRequest ----> Target\n\nA `Rotate` RPC has a context of a single `profile` -- it is not\npermitted to multiplex operations for multiple profiles within the\ncontext of the same RPC (i.e., requesting a CSR for profile A, followed\nby requesting a CSR for profile B using the same `Rotate` RPC). In the\ncase that such multiplexing is observed, the server should respond with\nan error specifying `InvalidArgument` as the status code.",
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L254",
+          "fields": [
+            {
+              "id": "takes",
+              "type": "takes stream",
+              "name": "RotateCertificateRequest",
+              "ref": "gnsi-certz-v1-rotate-certificate-request"
+            },
+            {
+              "id": "returns",
+              "type": "returns stream",
+              "name": "RotateCertificateResponse",
+              "ref": "gnsi-certz-v1-rotate-certificate-response"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rpc-gnsi-certz-v1-certz-add-profile",
+        "type": "schema",
+        "position": {
+          "x": 500,
+          "y": 1205
+        },
+        "style": {
+          "width": 280
+        },
+        "data": {
+          "id": "rpc-gnsi-certz-v1-certz-add-profile",
+          "kind": "rpc",
+          "label": "AddProfile",
+          "description": "AddProfile is part of SSL profile management and allows for adding new\nSSL profile.\nWhen a SSL profile is added all its elements, i.e. certificate, CA trust\nbundle and a set of certificate revocation lists are created and they are\nempty, so before they can be used they have to be 'rotated' using\nthe `Rotate()` RPC.\nNote that an attempt to add an already existing profile will be rejected\nwith an error.",
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L265",
+          "fields": [
+            {
+              "id": "takes",
+              "type": "takes",
+              "name": "AddProfileRequest",
+              "ref": "gnsi-certz-v1-add-profile-request"
+            },
+            {
+              "id": "returns",
+              "type": "returns",
+              "name": "AddProfileResponse",
+              "ref": "gnsi-certz-v1-add-profile-response"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rpc-gnsi-certz-v1-certz-delete-profile",
+        "type": "schema",
+        "position": {
+          "x": 500,
+          "y": 1310
+        },
+        "style": {
+          "width": 280
+        },
+        "data": {
+          "id": "rpc-gnsi-certz-v1-certz-delete-profile",
+          "kind": "rpc",
+          "label": "DeleteProfile",
+          "description": "DeleteProfile is part of SSL profile management and allows for removing\nan existing SSL profile.\nNote that an attempt to remove a not existing profile will result\nin an error.\nNot also that the profile used by the gNxI server cannot be deleted and an\nattempt to remove it will rejected with an error.",
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L273",
+          "fields": [
+            {
+              "id": "takes",
+              "type": "takes",
+              "name": "DeleteProfileRequest",
+              "ref": "gnsi-certz-v1-delete-profile-request"
+            },
+            {
+              "id": "returns",
+              "type": "returns",
+              "name": "DeleteProfileResponse",
+              "ref": "gnsi-certz-v1-delete-profile-response"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rpc-gnsi-certz-v1-certz-get-profile-list",
+        "type": "schema",
+        "position": {
+          "x": 500,
+          "y": 1415
+        },
+        "style": {
+          "width": 280
+        },
+        "data": {
+          "id": "rpc-gnsi-certz-v1-certz-get-profile-list",
+          "kind": "rpc",
+          "label": "GetProfileList",
+          "description": "GetProfileList is part of SSL profile management and allows for\nretrieving a list of IDs of SSL profiles present on the target.",
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L278",
+          "fields": [
+            {
+              "id": "takes",
+              "type": "takes",
+              "name": "GetProfileListRequest",
+              "ref": "gnsi-certz-v1-get-profile-list-request"
+            },
+            {
+              "id": "returns",
+              "type": "returns",
+              "name": "GetProfileListResponse",
+              "ref": "gnsi-certz-v1-get-profile-list-response"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rpc-gnsi-certz-v1-certz-can-generate-csr",
+        "type": "schema",
+        "position": {
+          "x": 500,
+          "y": 1520
+        },
+        "style": {
+          "width": 280
+        },
+        "data": {
+          "id": "rpc-gnsi-certz-v1-certz-can-generate-csr",
+          "kind": "rpc",
+          "label": "CanGenerateCSR",
+          "description": "An RPC to ask a target if it can generate a Certificate Signing Request.",
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L282",
+          "fields": [
+            {
+              "id": "takes",
+              "type": "takes",
+              "name": "CanGenerateCSRRequest",
+              "ref": "gnsi-certz-v1-can-generate-csrrequest"
+            },
+            {
+              "id": "returns",
+              "type": "returns",
+              "name": "CanGenerateCSRResponse",
+              "ref": "gnsi-certz-v1-can-generate-csrresponse"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rpc-gnsi-certz-v1-certz-get-integrity-manifest",
+        "type": "schema",
+        "position": {
+          "x": 500,
+          "y": 1625
+        },
+        "style": {
+          "width": 280
+        },
+        "data": {
+          "id": "rpc-gnsi-certz-v1-certz-get-integrity-manifest",
+          "kind": "rpc",
+          "label": "GetIntegrityManifest",
+          "description": "An RPC to retrieve a RIM manifest from the device.\nSee the TCG Reference Integrity Manifest (RIM) Information Model.",
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L286",
+          "fields": [
+            {
+              "id": "takes",
+              "type": "takes",
+              "name": "GetIntegrityManifestRequest",
+              "ref": "gnsi-certz-v1-get-integrity-manifest-request"
+            },
+            {
+              "id": "returns",
+              "type": "returns",
+              "name": "GetIntegrityManifestResponse",
+              "ref": "gnsi-certz-v1-get-integrity-manifest-response"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rpc-gnsi-credentialz-v1-credentialz-rotate-account-credentials",
+        "type": "schema",
+        "position": {
+          "x": 500,
+          "y": 1360
+        },
+        "style": {
+          "width": 280
+        },
+        "data": {
+          "id": "rpc-gnsi-credentialz-v1-credentialz-rotate-account-credentials",
+          "kind": "rpc",
+          "label": "RotateAccountCredentials",
+          "description": "RotateAccountCredentials allows to specify an authentication SSH service\npolicy to the network element. The policy, if valid, replaces the existing\npolicy.\n\nCanonical error codes are to be used as responses. See\nhttps://grpc.io/docs/guides/error/ for more details.\n\nAllows for setting the SSH authorized keys list for a system account\n(i.e. the set of SSH keys that are allows to login to the account).\nAlso allows to set the SSH authorized principals list for a system account\n(i.e. the set of SSH certificate principals accepted for login to the\naccount).\n\nMoreover, it allows to change the system account's password.\n\nCase 1: Both the credentials and authorized usernames are set.\n\nStep 1: Start the stream\nClient <---- RotateAccountCredentials() RPC stream begin ------> Target\n\nStep 2: Credentials are replaced\nClient -----> AuthorizedKeysRequest----> Target\nClient <----- AuthorizedKeysResponse <--- Target\n\nStep 3: Authorized username lists are replaced\nClient -----> AuthorizedUsersRequest----> Target\nClient <----- AuthorizedUsersResponse <--- Target\n\nStep 4 (optional): Test/Validation by the client.\nDuring this step client attempts to create a new connection to\nthe target using the new certificates/keys and validates that\nthe certificates/keys \"work\".\nOnce verified, the client then proceeds to finalize the rotation.\nIf the new connection cannot be completed the client will cancel the\nRPC thereby forcing the target to rollback all the certificates/keys.\n\nStep 5: Final commit.\nClient -----> FinalizeRequest----> Target\n\n\nCase 2: Only the credentials are updated.\n\nStep 1: Start the stream\nClient <---- RotateAccountCredentials() RPC stream begin ------> Target\n\nStep 2: Credentials are replaced\nClient -----> AuthorizedKeysRequest----> Target\nClient <----- AuthorizedKeysResponse <--- Target\n\nStep 3 (optional): Test/Validation by the client.\nDuring this step client attempts to create a new connection to\nthe target using the new certificates/keys and validates that\nthe certificates/keys \"work\".\nOnce verified, the client then proceeds to finalize the rotation.\nIf the new connection cannot be completed the client will cancel the\nRPC thereby forcing the target to rollback all the certificates/keys.\n\nStep 4: Final commit.\nClient -----> FinalizeRequest----> Target\n\n\nCase 3: Only authorized usernames are updated.\n\nStep 1: Start the stream\nClient <---- RotateAccountCredentials() RPC stream begin ------> Target\n\nStep 2: New authorized username lists are replaced\nClient -----> AuthorizedUsersRequest----> Target\nClient <----- AuthorizedUsersResponse <--- Target\n\nStep 3 (optional): Test/Validation by the client.\nDuring this step client attempts to create a new connection to\nthe target using the new certificates/keys and validates that\nthe certificates/keys \"work\".\nOnce verified, the client then proceeds to finalize the rotation.\nIf the new connection cannot be completed the client will cancel the\nRPC thereby forcing the target to rollback all the certificates/keys.\n\nStep 4: Final commit.\nClient -----> FinalizeRequest----> Target\n\n\nCase 4: Passwords are updated.\n\nStep 1: Start the stream\nClient <---- RotateAccountCredentials() RPC stream begin ------> Target\n\nStep 2: Account passwords are replaced\nClient -----> PasswordRequest----> Target\nClient <----- PasswordResponse <--- Target\n\nStep 3 (optional): Test/Validation by the client.\nDuring this step client attempts to create a new connection to\nthe target using the new passwords and validates that they \"work\".\nOnce verified, the client then proceeds to finalize the rotation.\nIf the new connection cannot be completed the client will cancel the\nRPC thereby forcing the target to rollback all the passwords.\n\nStep 4: Final commit.\nClient -----> FinalizeRequest----> Target",
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L139",
+          "fields": [
+            {
+              "id": "takes",
+              "type": "takes stream",
+              "name": "RotateAccountCredentialsRequest",
+              "ref": "gnsi-credentialz-v1-rotate-account-credentials-request"
+            },
+            {
+              "id": "returns",
+              "type": "returns stream",
+              "name": "RotateAccountCredentialsResponse",
+              "ref": "gnsi-credentialz-v1-rotate-account-credentials-response"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rpc-gnsi-credentialz-v1-credentialz-rotate-host-parameters",
+        "type": "schema",
+        "position": {
+          "x": 500,
+          "y": 1465
+        },
+        "style": {
+          "width": 280
+        },
+        "data": {
+          "id": "rpc-gnsi-credentialz-v1-credentialz-rotate-host-parameters",
+          "kind": "rpc",
+          "label": "RotateHostParameters",
+          "description": "RotateHostParameters() allows for changing both the Certificate Authority\npublic key as well as the keys and the certificate used by the SSH server.\nThe CA public key is used to verify certificates presented by\nthe client to the SSH server during connection establishment.\nThe server's public and private keys are required during regular operations\nof the SSH server.\nThe SSH server's certificate is used by the client to authenticate\nthe server during connection establishemnt process. This certificate might\nbe signed by the same Certificate Authority that has signed clients'\ncertificates.\n\nUse Case 1: Update the CA public key.\n\nStep 1: Start the stream\nClient <---- RotateHostParameters() RPC stream begin ------> Target\n\nStep 2: Replace the CA public key\nClient -----> CaPublicKeyRequest----> Target\nClient <----- CaPublicKeyResponse <--- Target\n\nStep 3 (optional): Test/Validation by the client.\nDuring this step client attempts to create a new connection to\nthe target using the new certificates/keys and validates that\nthe certificates/keys \"work\".\nOnce verified, the client then proceeds to finalize the rotation.\nIf the new connection cannot be completed the client will cancel the\nRPC thereby forcing the target to rollback all the certificates/keys.\n\nStep 4: Final commit.\nClient -----> FinalizeRequest----> Target\n\nUse Case 2: Update the server's keys and cert.\n\nStep 1: Start the stream\nClient <---- RotateHostParameters() RPC stream begin ------> Target\n\nStep 2: Replace all server keys\nClient -----> ServerKeysRequest----> Target\nClient <----- ServerKeysResponse <--- Target\n\nStep 3 (optional): Test/Validation by the client.\nDuring this step client attempts to create a new connection to\nthe target using the new certificates/keys and validates that\nthe certificates/keys \"work\".\nOnce verified, the client then proceeds to finalize the rotation.\nIf the new connection cannot be completed the client will cancel the\nRPC thereby forcing the target to rollback all the certificates/keys.\n\nStep 4: Final commit.\nClient -----> FinalizeRequest----> Target\n\nUse Case 3: Replace keys by generating on the device\n\nStep 1: Start the stream\nClient <---- RotateHostParameters() RPC stream begin ------> Target\n\nStep 2: Trigger key generation on the device and apply host key. The\ndevice returns the public keys corresponding to the generated\nprivate keys which will be used to create host certificates.\nClient -----> GenerateKeysRequest ----> Target\nClient <----  GenerateKeysResponse <----- Target\n\nStep 3: Replace all server keys (certificates)\nClient -----> ServerKeysRequest----> Target\nClient <----- ServerKeysResponse <--- Target\n\nStep 4 (optional): Test/Validation by the client.\nDuring this step client attempts to create a new connection to\nthe target using the new certificates/keys and validates that\nthe certificates/keys \"work\".\nOnce verified, the client then proceeds to finalize the rotation.\nIf the new connection cannot be completed the client will cancel the\nRPC thereby forcing the target to rollback all the certificates/keys.\n\nStep 5: Final commit.\nClient -----> FinalizeRequest----> Target",
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L218",
+          "fields": [
+            {
+              "id": "takes",
+              "type": "takes stream",
+              "name": "RotateHostParametersRequest",
+              "ref": "gnsi-credentialz-v1-rotate-host-parameters-request"
+            },
+            {
+              "id": "returns",
+              "type": "returns stream",
+              "name": "RotateHostParametersResponse",
+              "ref": "gnsi-credentialz-v1-rotate-host-parameters-response"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rpc-gnsi-credentialz-v1-credentialz-can-generate-key",
+        "type": "schema",
+        "position": {
+          "x": 500,
+          "y": 1570
+        },
+        "style": {
+          "width": 280
+        },
+        "data": {
+          "id": "rpc-gnsi-credentialz-v1-credentialz-can-generate-key",
+          "kind": "rpc",
+          "label": "CanGenerateKey",
+          "description": "An RPC to ask a target if it can generate a Public/Private key pair",
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L222",
+          "fields": [
+            {
+              "id": "takes",
+              "type": "takes",
+              "name": "CanGenerateKeyRequest",
+              "ref": "gnsi-credentialz-v1-can-generate-key-request"
+            },
+            {
+              "id": "returns",
+              "type": "returns",
+              "name": "CanGenerateKeyResponse",
+              "ref": "gnsi-credentialz-v1-can-generate-key-response"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rpc-gnsi-credentialz-v1-credentialz-get-public-keys",
+        "type": "schema",
+        "position": {
+          "x": 500,
+          "y": 1675
+        },
+        "style": {
+          "width": 280
+        },
+        "data": {
+          "id": "rpc-gnsi-credentialz-v1-credentialz-get-public-keys",
+          "kind": "rpc",
+          "label": "GetPublicKeys",
+          "description": "Get the current SSH server public keys from the host. Each configured key\nwill be returned in the provided list.",
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L226",
+          "fields": [
+            {
+              "id": "takes",
+              "type": "takes",
+              "name": "GetPublicKeysRequest",
+              "ref": "gnsi-credentialz-v1-get-public-keys-request"
+            },
+            {
+              "id": "returns",
+              "type": "returns",
+              "name": "GetPublicKeysResponse",
+              "ref": "gnsi-credentialz-v1-get-public-keys-response"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rpc-gnsi-pathz-v1-pathz-rotate",
+        "type": "schema",
+        "position": {
+          "x": 500,
+          "y": 1620
+        },
+        "style": {
+          "width": 280
+        },
+        "data": {
+          "id": "rpc-gnsi-pathz-v1-pathz-rotate",
+          "kind": "rpc",
+          "label": "Rotate",
+          "description": "Rotate will replace an existing OpenConfig gNMI Path-based Authorization\nPolicy on the target.\nIf the stream is broken or any of the steps fail the target must rollback\nto the original state, i.e. revert any changes to the OpenConfig gNMI\nPath-based Authorization Policy made during this RPC.\n\nNote that only one such RPC can be in progress. An attempt to call this\nRPC while another is already in progress will be rejected with the\n`UNAVAILABLE` gRPC error.\n\nThe following describes the sequence of messages that must be exchanged\nin the Rotate() RPC.\n\nSequence of expected messages:\nStep 1: Start the stream\nClient ----> Rotate() RPC stream begin ------> Target\n\nStep 2: Send OpenConfig gNMI Path-based Authorization Policy to Target.\nClient --> UploadRequest(pathz_policy) ----> Target\nClient <-- UploadResponse <--- Target\n\nStep 3 (optional): Test/Validation by the client.\nDuring this step client calls (possibly multiple times)\nthe Probe(POLICY_INSTANCE_SANDBOX) RPC to check that a combination of\nuser ID, gNMI path and operation mode that is supposed to be allowed by\nthe new policy and validates that the response is ACTION_PERMIT.\nAdditionally the client should call the Probe(POLICY_INSTANCE_SANDBOX)\nRPC with a combination of user ID, gNMI path and operation mode that is\nnot allowed in the new policy and the attempt must result in\nthe ACTION_DENY response proving that the new policy \"works\".\nOnce verified, the client then proceeds to finalize the rotation.\nIf the verification did not succeed the client will cancel the Rotate\nRPC thereby forcing the target to perform a rollback of the new\nOpenConfig gNMI Path-based Authorization Policy to the previous one.\n\nStep 4: Final commit.\nClient ---> FinalizeRequest ----> Target",
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/pathz/pathz.proto#L99",
+          "fields": [
+            {
+              "id": "takes",
+              "type": "takes stream",
+              "name": "RotateRequest",
+              "ref": "gnsi-pathz-v1-rotate-request"
+            },
+            {
+              "id": "returns",
+              "type": "returns stream",
+              "name": "RotateResponse",
+              "ref": "gnsi-pathz-v1-rotate-response"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rpc-gnsi-pathz-v1-pathz-probe",
+        "type": "schema",
+        "position": {
+          "x": 500,
+          "y": 1725
+        },
+        "style": {
+          "width": 280
+        },
+        "data": {
+          "id": "rpc-gnsi-pathz-v1-pathz-probe",
+          "kind": "rpc",
+          "label": "Probe",
+          "description": "Probe allows for evaluation of the pathz policy engine response to a gNMI\noperation performed by a user on a single gNMI path.\nThe response is based on the instance of policy specified in the request\nand is evaluated without actually performing the gNMI operation.",
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/pathz/pathz.proto#L106",
+          "fields": [
+            {
+              "id": "takes",
+              "type": "takes",
+              "name": "ProbeRequest",
+              "ref": "gnsi-pathz-v1-probe-request"
+            },
+            {
+              "id": "returns",
+              "type": "returns",
+              "name": "ProbeResponse",
+              "ref": "gnsi-pathz-v1-probe-response"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rpc-gnsi-pathz-v1-pathz-get",
+        "type": "schema",
+        "position": {
+          "x": 500,
+          "y": 1830
+        },
+        "style": {
+          "width": 280
+        },
+        "data": {
+          "id": "rpc-gnsi-pathz-v1-pathz-get",
+          "kind": "rpc",
+          "label": "Get",
+          "description": "Get returns specified instance of the OpenConfig gNMI Path-based\nAuthorization Policy together with its version and created-on information.",
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/pathz/pathz.proto#L110",
+          "fields": [
+            {
+              "id": "takes",
+              "type": "takes",
+              "name": "GetRequest",
+              "ref": "gnsi-pathz-v1-get-request"
+            },
+            {
+              "id": "returns",
+              "type": "returns",
+              "name": "GetResponse",
+              "ref": "gnsi-pathz-v1-get-response"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-acctz-v1-auth-detail",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 60
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-acctz-v1-auth-detail",
+          "kind": "message",
+          "label": "gnsi.acctz.v1.AuthDetail",
+          "description": "Details of authentication - for gRPC or shell/vendor-CLI.\nDeprecated do not use for new messages.",
+          "sourceSymbol": "gnsi.acctz.v1.AuthDetail",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/acctz/acctz.proto#L179",
+          "fields": [
+            {
+              "id": "identity",
+              "type": "string",
+              "name": "identity",
+              "description": "Identity string is used to identify the user that executed the\ncommand. For instance, it could be the spiffe-id in the case of\ngRPC or unix-style user-name in the case of shell/vendor-CLI.",
+              "ref": null
+            },
+            {
+              "id": "privilege-level",
+              "type": "uint32",
+              "name": "privilege_level",
+              "description": "Privilege level configured on the system.",
+              "ref": null
+            },
+            {
+              "id": "status",
+              "type": "AuthenStatus",
+              "name": "status",
+              "ref": "gnsi-acctz-v1-auth-detail-authen-status"
+            },
+            {
+              "id": "deny-cause",
+              "type": "string",
+              "name": "deny_cause",
+              "description": "In case of STATUS_DENY, cause for the deny",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-acctz-v1-auth-detail-authen-status",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 60
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "gnsi-acctz-v1-auth-detail-authen-status",
+          "kind": "enum",
+          "label": "gnsi.acctz.v1.AuthDetail.AuthenStatus",
+          "description": "authentication status",
+          "sourceSymbol": "gnsi.acctz.v1.AuthDetail.AuthenStatus",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/acctz/acctz.proto#L189",
+          "fields": [
+            {
+              "id": "authen-status-unspecified",
+              "type": "0",
+              "name": "AUTHEN_STATUS_UNSPECIFIED",
+              "ref": null
+            },
+            {
+              "id": "authen-status-permit",
+              "type": "1",
+              "name": "AUTHEN_STATUS_PERMIT",
+              "ref": null
+            },
+            {
+              "id": "authen-status-deny",
+              "type": "2",
+              "name": "AUTHEN_STATUS_DENY",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-acctz-v1-authn-detail",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 60
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-acctz-v1-authn-detail",
+          "kind": "message",
+          "label": "gnsi.acctz.v1.AuthnDetail",
+          "description": "Details of authentication\nWhile some authentication mechanisms authenticate the client only\nonce, at connection time, such as mTLS and shell, others authenticate\nthe client for each service_request, such as gRPC w/o mTLS or HTTP.",
+          "sourceSymbol": "gnsi.acctz.v1.AuthnDetail",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/acctz/acctz.proto#L204",
+          "fields": [
+            {
+              "id": "type",
+              "type": "AuthnType",
+              "name": "type",
+              "ref": "gnsi-acctz-v1-authn-detail-authn-type"
+            },
+            {
+              "id": "status",
+              "type": "AuthnStatus",
+              "name": "status",
+              "ref": "gnsi-acctz-v1-authn-detail-authn-status"
+            },
+            {
+              "id": "cause",
+              "type": "string",
+              "name": "cause",
+              "description": "In case of STATUS_FAIL/_ERROR, detail of the cause",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-acctz-v1-authn-detail-authn-status",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 180
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "gnsi-acctz-v1-authn-detail-authn-status",
+          "kind": "enum",
+          "label": "gnsi.acctz.v1.AuthnDetail.AuthnStatus",
+          "description": "authentication status",
+          "sourceSymbol": "gnsi.acctz.v1.AuthnDetail.AuthnStatus",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/acctz/acctz.proto#L219",
+          "fields": [
+            {
+              "id": "authn-status-unspecified",
+              "type": "0",
+              "name": "AUTHN_STATUS_UNSPECIFIED",
+              "ref": null
+            },
+            {
+              "id": "authn-status-success",
+              "type": "1",
+              "name": "AUTHN_STATUS_SUCCESS",
+              "ref": null
+            },
+            {
+              "id": "authn-status-fail",
+              "type": "2",
+              "name": "AUTHN_STATUS_FAIL",
+              "ref": null
+            },
+            {
+              "id": "authn-status-error",
+              "type": "3",
+              "name": "AUTHN_STATUS_ERROR",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-acctz-v1-authn-detail-authn-type",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 180
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "gnsi-acctz-v1-authn-detail-authn-type",
+          "kind": "enum",
+          "label": "gnsi.acctz.v1.AuthnDetail.AuthnType",
+          "description": "authentication type",
+          "sourceSymbol": "gnsi.acctz.v1.AuthnDetail.AuthnType",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/acctz/acctz.proto#L206",
+          "fields": [
+            {
+              "id": "authn-type-unspecified",
+              "type": "0",
+              "name": "AUTHN_TYPE_UNSPECIFIED",
+              "ref": null
+            },
+            {
+              "id": "authn-type-none",
+              "type": "1",
+              "name": "AUTHN_TYPE_NONE",
+              "ref": null
+            },
+            {
+              "id": "authn-type-password",
+              "type": "2",
+              "name": "AUTHN_TYPE_PASSWORD",
+              "ref": null
+            },
+            {
+              "id": "authn-type-sshkey",
+              "type": "3",
+              "name": "AUTHN_TYPE_SSHKEY",
+              "ref": null
+            },
+            {
+              "id": "authn-type-sshcert",
+              "type": "4",
+              "name": "AUTHN_TYPE_SSHCERT",
+              "ref": null
+            },
+            {
+              "id": "authn-type-tlscert",
+              "type": "5",
+              "name": "AUTHN_TYPE_TLSCERT",
+              "ref": null
+            },
+            {
+              "id": "authn-type-pap",
+              "type": "6",
+              "name": "AUTHN_TYPE_PAP",
+              "ref": null
+            },
+            {
+              "id": "authn-type-chap",
+              "type": "7",
+              "name": "AUTHN_TYPE_CHAP",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-acctz-v1-authz-detail",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 180
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-acctz-v1-authz-detail",
+          "kind": "message",
+          "label": "gnsi.acctz.v1.AuthzDetail",
+          "description": "Details of authorization - all service_requests",
+          "sourceSymbol": "gnsi.acctz.v1.AuthzDetail",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/acctz/acctz.proto#L232",
+          "fields": [
+            {
+              "id": "status",
+              "type": "AuthzStatus",
+              "name": "status",
+              "ref": "gnsi-acctz-v1-authz-detail-authz-status"
+            },
+            {
+              "id": "detail",
+              "type": "string",
+              "name": "detail",
+              "description": "Detail of the status, which might include the policy that caused\na PERMIT or DENY.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-acctz-v1-authz-detail-authz-status",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 300
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "gnsi-acctz-v1-authz-detail-authz-status",
+          "kind": "enum",
+          "label": "gnsi.acctz.v1.AuthzDetail.AuthzStatus",
+          "description": "authorization status",
+          "sourceSymbol": "gnsi.acctz.v1.AuthzDetail.AuthzStatus",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/acctz/acctz.proto#L234",
+          "fields": [
+            {
+              "id": "authz-status-unspecified",
+              "type": "0",
+              "name": "AUTHZ_STATUS_UNSPECIFIED",
+              "ref": null
+            },
+            {
+              "id": "authz-status-permit",
+              "type": "1",
+              "name": "AUTHZ_STATUS_PERMIT",
+              "ref": null
+            },
+            {
+              "id": "authz-status-deny",
+              "type": "2",
+              "name": "AUTHZ_STATUS_DENY",
+              "ref": null
+            },
+            {
+              "id": "authz-status-error",
+              "type": "3",
+              "name": "AUTHZ_STATUS_ERROR",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-acctz-v1-command-service",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 300
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-acctz-v1-command-service",
+          "kind": "message",
+          "label": "gnsi.acctz.v1.CommandService",
+          "description": "Command details for shell/vendor-CLI",
+          "sourceSymbol": "gnsi.acctz.v1.CommandService",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/acctz/acctz.proto#L248",
+          "fields": [
+            {
+              "id": "service-type",
+              "type": "CmdServiceType",
+              "name": "service_type",
+              "ref": "gnsi-acctz-v1-command-service-cmd-service-type"
+            },
+            {
+              "id": "cmd",
+              "type": "string",
+              "name": "cmd",
+              "description": "The command that was executed.\nFor SHELL or CLI, if command abbreviation is supported, the command should\nbe expanded to its full name.  eg: 'sh' -> 'show'.",
+              "ref": null
+            },
+            {
+              "id": "cmd-istruncated",
+              "type": "bool",
+              "name": "cmd_istruncated",
+              "description": "True, if truncation of cmd occurs due to an implementation\nlimitation in the originating service, any middleware, or the receiver.",
+              "ref": null
+            },
+            {
+              "id": "cmd-args",
+              "type": "repeated string",
+              "name": "cmd_args",
+              "description": "Arguments to a command above.\nFor SHELL or CLI, if command abbreviation is supported, the arguments\nof the command lexicon that are known should be expanded to their full\nnames.  eg: 'sh ver det | gr foo' -> 'show version detail | grep foo'.\nArguments should be split on typical word delimiters or be multi-word\nenclosed in grouping characters (eg: \"hello world\").",
+              "ref": null
+            },
+            {
+              "id": "cmd-args-istruncated",
+              "type": "bool",
+              "name": "cmd_args_istruncated",
+              "description": "True, if truncation of cmd_args occurs due to an implementation\nlimitation in the originating service, any middleware, or the receiver.",
+              "ref": null
+            },
+            {
+              "id": "authz",
+              "type": "AuthzDetail",
+              "name": "authz",
+              "description": "Authorization details",
+              "ref": "gnsi-acctz-v1-authz-detail"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-acctz-v1-command-service-cmd-service-type",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 300
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "gnsi-acctz-v1-command-service-cmd-service-type",
+          "kind": "enum",
+          "label": "gnsi.acctz.v1.CommandService.CmdServiceType",
+          "sourceSymbol": "gnsi.acctz.v1.CommandService.CmdServiceType",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/acctz/acctz.proto#L249",
+          "fields": [
+            {
+              "id": "cmd-service-type-unspecified",
+              "type": "0",
+              "name": "CMD_SERVICE_TYPE_UNSPECIFIED",
+              "ref": null
+            },
+            {
+              "id": "cmd-service-type-shell",
+              "type": "1",
+              "name": "CMD_SERVICE_TYPE_SHELL",
+              "ref": null
+            },
+            {
+              "id": "cmd-service-type-cli",
+              "type": "2",
+              "name": "CMD_SERVICE_TYPE_CLI",
+              "ref": null
+            },
+            {
+              "id": "cmd-service-type-webui",
+              "type": "3",
+              "name": "CMD_SERVICE_TYPE_WEBUI",
+              "ref": null
+            },
+            {
+              "id": "cmd-service-type-restconf",
+              "type": "4",
+              "name": "CMD_SERVICE_TYPE_RESTCONF",
+              "ref": null
+            },
+            {
+              "id": "cmd-service-type-netconf",
+              "type": "5",
+              "name": "CMD_SERVICE_TYPE_NETCONF",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-acctz-v1-grpc-service",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 420
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-acctz-v1-grpc-service",
+          "kind": "message",
+          "label": "gnsi.acctz.v1.GrpcService",
+          "description": "Command details for openconfig gNxI commands.",
+          "sourceSymbol": "gnsi.acctz.v1.GrpcService",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/acctz/acctz.proto#L285",
+          "fields": [
+            {
+              "id": "service-type",
+              "type": "GrpcServiceType",
+              "name": "service_type",
+              "ref": "gnsi-acctz-v1-grpc-service-grpc-service-type"
+            },
+            {
+              "id": "rpc-name",
+              "type": "string",
+              "name": "rpc_name",
+              "description": "The RPC as encoded in the HTTP/2 :path header to which the request was\nsent, examples:\n* /gnmi.gNMI/Set\n* /gnoi.os.OS/Install\n* /gnsi.certz.v1.Certz/Rotate",
+              "ref": null
+            },
+            {
+              "id": "payloads",
+              "type": "repeated google.protobuf.Any",
+              "name": "payloads",
+              "description": "A string of bytes that are gRPC encoded. Best to decode using\nPROTO_ANY.\nDeprecated in favour of using the payload field.\nA warning when using this field: if a google.protobuf.Any value\nis truncated, then it will not be possible for the client to\nunmarshal this value upon receiving.",
+              "ref": "external-google-protobuf-any",
+              "badge": "deprecated",
+              "deprecated": true
+            },
+            {
+              "id": "payload-istruncated",
+              "type": "bool",
+              "name": "payload_istruncated",
+              "description": "True, if truncation of payload occurs due to an implementation\nlimitation in the originating service, any middleware, or the receiver.",
+              "ref": null
+            },
+            {
+              "id": "authz",
+              "type": "AuthzDetail",
+              "name": "authz",
+              "description": "Authorization details",
+              "ref": "gnsi-acctz-v1-authz-detail"
+            },
+            {
+              "id": "proto-val",
+              "type": "google.protobuf.Any",
+              "name": "proto_val",
+              "description": "the payload in proto form.\n(suitable for small messages which don't require truncation)\nThis can be unmarshalled by the acctz client.",
+              "ref": "external-google-protobuf-any",
+              "group": "oneof payload"
+            },
+            {
+              "id": "string-val",
+              "type": "string",
+              "name": "string_val",
+              "description": "A string describing the payload of the RPC.\nThis may be truncated.",
+              "ref": null,
+              "group": "oneof payload"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-acctz-v1-grpc-service-grpc-service-type",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 420
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "gnsi-acctz-v1-grpc-service-grpc-service-type",
+          "kind": "enum",
+          "label": "gnsi.acctz.v1.GrpcService.GrpcServiceType",
+          "sourceSymbol": "gnsi.acctz.v1.GrpcService.GrpcServiceType",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/acctz/acctz.proto#L286",
+          "fields": [
+            {
+              "id": "grpc-service-type-unspecified",
+              "type": "0",
+              "name": "GRPC_SERVICE_TYPE_UNSPECIFIED",
+              "ref": null
+            },
+            {
+              "id": "grpc-service-type-gnmi",
+              "type": "1",
+              "name": "GRPC_SERVICE_TYPE_GNMI",
+              "ref": null
+            },
+            {
+              "id": "grpc-service-type-gnoi",
+              "type": "2",
+              "name": "GRPC_SERVICE_TYPE_GNOI",
+              "ref": null
+            },
+            {
+              "id": "grpc-service-type-gnsi",
+              "type": "3",
+              "name": "GRPC_SERVICE_TYPE_GNSI",
+              "ref": null
+            },
+            {
+              "id": "grpc-service-type-gribi",
+              "type": "4",
+              "name": "GRPC_SERVICE_TYPE_GRIBI",
+              "description": "GRIBI records could be very verbose.\nBy default, the logging authorization\nshould keep GRIBI logging off.",
+              "ref": null
+            },
+            {
+              "id": "grpc-service-type-p4-rt",
+              "type": "5",
+              "name": "GRPC_SERVICE_TYPE_P4RT",
+              "description": "P4-Runtime",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-acctz-v1-record-request",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 420
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-acctz-v1-record-request",
+          "kind": "message",
+          "label": "gnsi.acctz.v1.RecordRequest",
+          "description": "RecordRequest, requests a starting point for records to be sent to the\ncaller. A timestamp of 0 indicates that the server should return all\nrecords present to the client.",
+          "sourceSymbol": "gnsi.acctz.v1.RecordRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/acctz/acctz.proto#L395",
+          "fields": [
+            {
+              "id": "timestamp",
+              "type": "google.protobuf.Timestamp",
+              "name": "timestamp",
+              "description": "The time is represented as nanoseconds since the\nunix epoch (Jan 1, 1970 00:00:00 UTC).",
+              "ref": "external-google-protobuf-timestamp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-acctz-v1-record-response",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 540
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-acctz-v1-record-response",
+          "kind": "message",
+          "label": "gnsi.acctz.v1.RecordResponse",
+          "description": "An accounting record message is generated every time the user types a\nshell/vendorCLI command or sends a gNxI request.",
+          "sourceSymbol": "gnsi.acctz.v1.RecordResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/acctz/acctz.proto#L338",
+          "fields": [
+            {
+              "id": "session-info",
+              "type": "SessionInfo",
+              "name": "session_info",
+              "description": "Session information",
+              "ref": "gnsi-acctz-v1-session-info"
+            },
+            {
+              "id": "timestamp",
+              "type": "google.protobuf.Timestamp",
+              "name": "timestamp",
+              "description": "The time when the system recorded this event, represented as nanoseconds\nsince the unix epoch (Jan 1, 1970 00:00:00 UTC).",
+              "ref": "external-google-protobuf-timestamp"
+            },
+            {
+              "id": "history-istruncated",
+              "type": "bool",
+              "name": "history_istruncated",
+              "description": "True, if the server's history is missing records prior to the time\nspecified in the timestamp of the RecordResponse message. This can happen\nin the below scenarios,\n1. A client connects and sends RecordRequest(timestamp=t1). If the server\ndoes not have all records after time t1, the first RecordResponse it\nsends will have this field as True. Subsequent RecordResponses\nmay have this field as false.\n2. A client connects and sends RecordResponse(timestamp=t1) where t1 is\nearlier than the uptime of the switch. In such scenarios, the first\nRecordResponse will have this field as True. Subsequent RecordResponses\nmay have this field as false.\n3. A client has an active stream where it's getting RecordResponse messages\nfrom the server. The server detects that some events were not accounted\nfor, the next RecordResponse message it sends to the client will have\nthis field as True. Subsequent RecordResponses may have this field as\nfalse.\nIf timestamp=0 in the RecordRequest message, the first RecordResponse\nresponse message will have this field as False irrespective of history\ntruncation. Subsequent RecordResponses may have this field as false.",
+              "ref": null
+            },
+            {
+              "id": "cmd-service",
+              "type": "CommandService",
+              "name": "cmd_service",
+              "ref": "gnsi-acctz-v1-command-service",
+              "group": "oneof service_request"
+            },
+            {
+              "id": "grpc-service",
+              "type": "GrpcService",
+              "name": "grpc_service",
+              "ref": "gnsi-acctz-v1-grpc-service",
+              "group": "oneof service_request"
+            },
+            {
+              "id": "authen",
+              "type": "AuthDetail",
+              "name": "authen",
+              "description": "Authentication related details\nWill be removed in future release.",
+              "ref": "gnsi-acctz-v1-auth-detail",
+              "badge": "deprecated",
+              "deprecated": true
+            },
+            {
+              "id": "component-name",
+              "type": "string",
+              "name": "component_name",
+              "description": "Name of the component in a vendor system configuration where the accounting\nrecord originated from. This helps to identify the source of the accounting\nrecord when multiple components can generate them. This is how the\ncomponent is identified in the components hierarchy in the\nopenconfig-platform model.\nFor reference: /components/component[name=\"chassis0\"]\nEg: component_name = \"linecard0\"\ncomponent_name = \"chassis0\"",
+              "ref": null
+            },
+            {
+              "id": "task-ids",
+              "type": "repeated string",
+              "name": "task_ids",
+              "description": "Optional repeated task_id that represent tasks that were used to\naccomplish the request on the system.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-acctz-v1-session-info",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 540
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-acctz-v1-session-info",
+          "kind": "message",
+          "label": "gnsi.acctz.v1.SessionInfo",
+          "description": "SessionInfo is the session identifier that identifies the context\nin which service was executed.",
+          "sourceSymbol": "gnsi.acctz.v1.SessionInfo",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/acctz/acctz.proto#L114",
+          "fields": [
+            {
+              "id": "local-address",
+              "type": "string",
+              "name": "local_address",
+              "description": "Address of the local end of the socket",
+              "ref": null
+            },
+            {
+              "id": "local-port",
+              "type": "uint32",
+              "name": "local_port",
+              "description": "Port of the local end of the socket",
+              "ref": null
+            },
+            {
+              "id": "remote-address",
+              "type": "string",
+              "name": "remote_address",
+              "description": "Address of the remote end of the socket",
+              "ref": null
+            },
+            {
+              "id": "remote-port",
+              "type": "uint32",
+              "name": "remote_port",
+              "description": "Port of the remote end of the socket",
+              "ref": null
+            },
+            {
+              "id": "ip-proto",
+              "type": "uint32",
+              "name": "ip_proto",
+              "description": "IP Protocol Number - eg: 6 (TCP), 17 (UDP)\nSee: http://www.iana.org/assignments/protocol-numbers",
+              "ref": null
+            },
+            {
+              "id": "channel-id",
+              "type": "string",
+              "name": "channel_id",
+              "description": "For multiplexing multiple channels over a single connection\n- multiple sessions over a single SSH connection\n- multiple channels over a single gRPC connection",
+              "ref": null
+            },
+            {
+              "id": "tty",
+              "type": "string",
+              "name": "tty",
+              "description": "optional name of the tty, eg: console0, aux0, vty0, pty0.  If the\nconnection is a serial line, such as a console, the address,\nport, and protocol fields above will be omitted.",
+              "ref": null
+            },
+            {
+              "id": "status",
+              "type": "SessionStatus",
+              "name": "status",
+              "ref": "gnsi-acctz-v1-session-info-session-status"
+            },
+            {
+              "id": "user",
+              "type": "UserDetail",
+              "name": "user",
+              "description": "User details",
+              "ref": "gnsi-acctz-v1-user-detail"
+            },
+            {
+              "id": "authn",
+              "type": "AuthnDetail",
+              "name": "authn",
+              "description": "Authentication details",
+              "ref": "gnsi-acctz-v1-authn-detail"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-acctz-v1-session-info-session-status",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 540
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "gnsi-acctz-v1-session-info-session-status",
+          "kind": "enum",
+          "label": "gnsi.acctz.v1.SessionInfo.SessionStatus",
+          "description": "session status",
+          "sourceSymbol": "gnsi.acctz.v1.SessionInfo.SessionStatus",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/acctz/acctz.proto#L140",
+          "fields": [
+            {
+              "id": "session-status-unspecified",
+              "type": "0",
+              "name": "SESSION_STATUS_UNSPECIFIED",
+              "ref": null
+            },
+            {
+              "id": "session-status-login",
+              "type": "1",
+              "name": "SESSION_STATUS_LOGIN",
+              "description": "\"start\"",
+              "ref": null
+            },
+            {
+              "id": "session-status-logout",
+              "type": "2",
+              "name": "SESSION_STATUS_LOGOUT",
+              "description": "\"stop\"",
+              "ref": null
+            },
+            {
+              "id": "session-status-once",
+              "type": "3",
+              "name": "SESSION_STATUS_ONCE",
+              "description": "simultaneous login, cmd, logout",
+              "ref": null
+            },
+            {
+              "id": "session-status-enable",
+              "type": "4",
+              "name": "SESSION_STATUS_ENABLE",
+              "description": "change privilege level",
+              "ref": null
+            },
+            {
+              "id": "session-status-idle",
+              "type": "5",
+              "name": "SESSION_STATUS_IDLE",
+              "description": "\"watchdog\"",
+              "ref": null
+            },
+            {
+              "id": "session-status-operation",
+              "type": "6",
+              "name": "SESSION_STATUS_OPERATION",
+              "description": "\"cmd\"",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-acctz-v1-user-detail",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 660
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-acctz-v1-user-detail",
+          "kind": "message",
+          "label": "gnsi.acctz.v1.UserDetail",
+          "description": "Details of a user",
+          "sourceSymbol": "gnsi.acctz.v1.UserDetail",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/acctz/acctz.proto#L159",
+          "fields": [
+            {
+              "id": "identity",
+              "type": "string",
+              "name": "identity",
+              "description": "Identity string is used to identify the user that executed the\ncommand. For instance, it could be the spiffe-id in the case of\ngRPC or unix-style user-name in the case of shell/vendor-CLI.\nThis might be omitted if the username is unknown, such as\naccounting a login that terminated before a username was received.",
+              "ref": null
+            },
+            {
+              "id": "role",
+              "type": "string",
+              "name": "role",
+              "description": "user's privilege level, user class, user group, task group,\nuser role etc., which is implementation dependent.\nMight be omitted if authentication fails.",
+              "ref": null
+            },
+            {
+              "id": "ssh-principal",
+              "type": "string",
+              "name": "ssh_principal",
+              "description": "this indicates the principal present in the SSH certificate populated\nwhen the user is authenticated via SSH certificates.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-auditz-v1-agent-heartbeat",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 660
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-auditz-v1-agent-heartbeat",
+          "kind": "message",
+          "label": "gnsi.auditz.v1.AgentHeartbeat",
+          "description": "AgentHeartbeat reports periodic liveness and TCB binary integrity of the\non-box Auditz collector stream. Point-in-time operational status, resource\noverhead, and cumulative counters are exported via gNMI in\nopenconfig-gnsi-auditz.yang.",
+          "sourceSymbol": "gnsi.auditz.v1.AgentHeartbeat",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/auditz/auditz.proto#L309",
+          "fields": [
+            {
+              "id": "agent-version",
+              "type": "string",
+              "name": "agent_version",
+              "description": "Semantic version string of the Auditz agent/subsystem.",
+              "ref": null
+            },
+            {
+              "id": "agent-binary-sha256",
+              "type": "bytes",
+              "name": "agent_binary_sha256",
+              "description": "SHA-256 digest of the running Auditz agent binary (measurable via IMA/PCR).",
+              "ref": null
+            },
+            {
+              "id": "active-probes",
+              "type": "repeated string",
+              "name": "active_probes",
+              "description": "List of active kernel/OS telemetry collectors (e.g., \"BPF_LSM\", \"IMA\",\n\"NETLINK_AUDIT\", \"FSNOTIFY\", \"USERSPACE_SHIM\").",
+              "ref": null
+            },
+            {
+              "id": "dropped-events-count",
+              "type": "uint64",
+              "name": "dropped_events_count",
+              "description": "Cumulative count of runtime events shed due to ring-buffer backpressure or\nresource guardrails since agent start.",
+              "ref": null
+            },
+            {
+              "id": "rss-memory-kb",
+              "type": "uint32",
+              "name": "rss_memory_kb",
+              "description": "Current resident set size (RSS) memory usage of the agent in kilobytes.",
+              "ref": null
+            },
+            {
+              "id": "cpu-utilization-pct",
+              "type": "float",
+              "name": "cpu_utilization_pct",
+              "description": "Current CPU utilization percentage of the agent (0.0 to 100.0).",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-auditz-v1-event-request",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 660
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-auditz-v1-event-request",
+          "kind": "message",
+          "label": "gnsi.auditz.v1.EventRequest",
+          "description": "EventRequest specifies the starting point for runtime events to be streamed\nto the caller. A zero (or omitted) timestamp indicates that the server\nshould return all events currently present in the ring buffer followed by\nlive events.",
+          "sourceSymbol": "gnsi.auditz.v1.EventRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/auditz/auditz.proto#L80",
+          "fields": [
+            {
+              "id": "timestamp",
+              "type": "google.protobuf.Timestamp",
+              "name": "timestamp",
+              "description": "Timestamp of the last EventResponse received by the Collector, represented\nas nanoseconds since the Unix epoch (Jan 1, 1970 00:00:00 UTC). The server\nstreams all available events with timestamp > EventRequest.timestamp.",
+              "ref": "external-google-protobuf-timestamp"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-auditz-v1-event-response",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 780
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-auditz-v1-event-response",
+          "kind": "message",
+          "label": "gnsi.auditz.v1.EventResponse",
+          "description": "EventResponse represents a single runtime host/kernel security telemetry\nrecord or periodic agent heartbeat. Event severity classification and\non-demand re-attestation policy are evaluated by the receiving off-box\nsecurity backends rather than on the device.",
+          "sourceSymbol": "gnsi.auditz.v1.EventResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/auditz/auditz.proto#L91",
+          "fields": [
+            {
+              "id": "timestamp",
+              "type": "google.protobuf.Timestamp",
+              "name": "timestamp",
+              "description": "The time when the System recorded this event, represented as nanoseconds\nsince the Unix epoch (Jan 1, 1970 00:00:00 UTC).\n\nTimestamps must be strictly increasing across successive records appended\nto the System's ring buffer; if multiple events occur within the same\nclock tick or across an NTP clock adjustment, the System must increment\nnanos by at least 1 relative to the preceding EventResponse so each record\nhas a unique, monotonically increasing timestamp cursor.",
+              "ref": "external-google-protobuf-timestamp"
+            },
+            {
+              "id": "history-istruncated",
+              "type": "bool",
+              "name": "history_istruncated",
+              "description": "True if the server's ring-buffer history is missing records prior to the\ntime specified in the timestamp of this EventResponse (for example, if the\nrequested timestamp predates the oldest event in the ring buffer or if\nevents were dropped under backpressure). If timestamp is zero (or omitted)\nin EventRequest, the first EventResponse has this field set to false.\nSubsequent EventResponse messages on the stream may have this field set to\nfalse once continuity is re-established.",
+              "ref": null
+            },
+            {
+              "id": "component",
+              "type": "gnmi.Path",
+              "name": "component",
+              "description": "OpenConfig gNMI path to the hardware or software component in the\nopenconfig-platform model where the runtime event originated (e.g.,\n/components/component[name=supervisor0] or\n/components/component[name=linecard0]). Subsystems running independent OS\nkernels (linecards, fabric cards, standby RP) must proxy their events\nthrough the active RP and set this path accordingly.",
+              "ref": "external-gnmi-path"
+            },
+            {
+              "id": "process",
+              "type": "ProcessEvent",
+              "name": "process",
+              "ref": "gnsi-auditz-v1-process-event",
+              "group": "oneof event"
+            },
+            {
+              "id": "kernel",
+              "type": "KernelEvent",
+              "name": "kernel",
+              "ref": "gnsi-auditz-v1-kernel-event",
+              "group": "oneof event"
+            },
+            {
+              "id": "filesystem",
+              "type": "FilesystemEvent",
+              "name": "filesystem",
+              "ref": "gnsi-auditz-v1-filesystem-event",
+              "group": "oneof event"
+            },
+            {
+              "id": "privilege",
+              "type": "PrivilegeEvent",
+              "name": "privilege",
+              "ref": "gnsi-auditz-v1-privilege-event",
+              "group": "oneof event"
+            },
+            {
+              "id": "socket",
+              "type": "SocketEvent",
+              "name": "socket",
+              "ref": "gnsi-auditz-v1-socket-event",
+              "group": "oneof event"
+            },
+            {
+              "id": "heartbeat",
+              "type": "AgentHeartbeat",
+              "name": "heartbeat",
+              "ref": "gnsi-auditz-v1-agent-heartbeat",
+              "group": "oneof event"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-auditz-v1-filesystem-event",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 780
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-auditz-v1-filesystem-event",
+          "kind": "message",
+          "label": "gnsi.auditz.v1.FilesystemEvent",
+          "description": "FilesystemEvent captures filesystem integrity violations, read-only mount\ntampering, critical configuration file edits, and package manifest drift.",
+          "sourceSymbol": "gnsi.auditz.v1.FilesystemEvent",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/auditz/auditz.proto#L222",
+          "fields": [
+            {
+              "id": "violation",
+              "type": "ViolationType",
+              "name": "violation",
+              "ref": "gnsi-auditz-v1-filesystem-event-violation-type"
+            },
+            {
+              "id": "mount-or-file-path",
+              "type": "string",
+              "name": "mount_or_file_path",
+              "description": "Mount point, block device, or absolute file path affected.",
+              "ref": null
+            },
+            {
+              "id": "observed-sha256",
+              "type": "bytes",
+              "name": "observed_sha256",
+              "description": "Observed SHA-256 digest of the modified or corrupted file/block.",
+              "ref": null
+            },
+            {
+              "id": "expected-sha256",
+              "type": "bytes",
+              "name": "expected_sha256",
+              "description": "Expected golden SHA-256 digest from IMA, fs-verity, or CoRIM manifest.",
+              "ref": null
+            },
+            {
+              "id": "actor-pid",
+              "type": "uint32",
+              "name": "actor_pid",
+              "description": "PID of the process that performed the modification or remount.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-auditz-v1-filesystem-event-violation-type",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 780
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "gnsi-auditz-v1-filesystem-event-violation-type",
+          "kind": "enum",
+          "label": "gnsi.auditz.v1.FilesystemEvent.ViolationType",
+          "sourceSymbol": "gnsi.auditz.v1.FilesystemEvent.ViolationType",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/auditz/auditz.proto#L223",
+          "fields": [
+            {
+              "id": "violation-type-unspecified",
+              "type": "0",
+              "name": "VIOLATION_TYPE_UNSPECIFIED",
+              "ref": null
+            },
+            {
+              "id": "violation-type-remount-rw",
+              "type": "1",
+              "name": "VIOLATION_TYPE_REMOUNT_RW",
+              "ref": null
+            },
+            {
+              "id": "violation-type-dm-verity-failure",
+              "type": "2",
+              "name": "VIOLATION_TYPE_DM_VERITY_FAILURE",
+              "ref": null
+            },
+            {
+              "id": "violation-type-fs-verity-failure",
+              "type": "3",
+              "name": "VIOLATION_TYPE_FS_VERITY_FAILURE",
+              "ref": null
+            },
+            {
+              "id": "violation-type-ima-appraisal-failure",
+              "type": "4",
+              "name": "VIOLATION_TYPE_IMA_APPRAISAL_FAILURE",
+              "ref": null
+            },
+            {
+              "id": "violation-type-critical-file-modified",
+              "type": "5",
+              "name": "VIOLATION_TYPE_CRITICAL_FILE_MODIFIED",
+              "ref": null
+            },
+            {
+              "id": "violation-type-package-manifest-drift",
+              "type": "6",
+              "name": "VIOLATION_TYPE_PACKAGE_MANIFEST_DRIFT",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-auditz-v1-kernel-event",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 900
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-auditz-v1-kernel-event",
+          "kind": "message",
+          "label": "gnsi.auditz.v1.KernelEvent",
+          "description": "KernelEvent captures kernel-level integrity events including kernel module\noperations, eBPF program loads, probe attachments, and sysctl mutations.",
+          "sourceSymbol": "gnsi.auditz.v1.KernelEvent",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/auditz/auditz.proto#L191",
+          "fields": [
+            {
+              "id": "action",
+              "type": "Action",
+              "name": "action",
+              "ref": "gnsi-auditz-v1-process-event-action"
+            },
+            {
+              "id": "target-name",
+              "type": "string",
+              "name": "target_name",
+              "description": "Name of the kernel module, eBPF program, kprobe symbol, or sysctl key.",
+              "ref": null
+            },
+            {
+              "id": "artifact-sha256",
+              "type": "bytes",
+              "name": "artifact_sha256",
+              "description": "SHA-256 digest of the loaded kernel module or eBPF bytecode.",
+              "ref": null
+            },
+            {
+              "id": "signature-verified",
+              "type": "bool",
+              "name": "signature_verified",
+              "description": "True if the kernel cryptographically verified the module/program signature\nagainst the system keyring.",
+              "ref": null
+            },
+            {
+              "id": "caller-pid",
+              "type": "uint32",
+              "name": "caller_pid",
+              "description": "PID of the user-space process that initiated the kernel operation.",
+              "ref": null
+            },
+            {
+              "id": "detail",
+              "type": "string",
+              "name": "detail",
+              "description": "Optional additional detail (e.g., old/new sysctl value or hook priority).",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-auditz-v1-kernel-event-action",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 900
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "gnsi-auditz-v1-kernel-event-action",
+          "kind": "enum",
+          "label": "gnsi.auditz.v1.KernelEvent.Action",
+          "sourceSymbol": "gnsi.auditz.v1.KernelEvent.Action",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/auditz/auditz.proto#L192",
+          "fields": [
+            {
+              "id": "action-unspecified",
+              "type": "0",
+              "name": "ACTION_UNSPECIFIED",
+              "ref": null
+            },
+            {
+              "id": "action-module-load",
+              "type": "1",
+              "name": "ACTION_MODULE_LOAD",
+              "ref": null
+            },
+            {
+              "id": "action-module-unload",
+              "type": "2",
+              "name": "ACTION_MODULE_UNLOAD",
+              "ref": null
+            },
+            {
+              "id": "action-bpf-prog-load",
+              "type": "3",
+              "name": "ACTION_BPF_PROG_LOAD",
+              "ref": null
+            },
+            {
+              "id": "action-kprobe-attach",
+              "type": "4",
+              "name": "ACTION_KPROBE_ATTACH",
+              "ref": null
+            },
+            {
+              "id": "action-netfilter-hook",
+              "type": "5",
+              "name": "ACTION_NETFILTER_HOOK",
+              "ref": null
+            },
+            {
+              "id": "action-sysctl-mutation",
+              "type": "6",
+              "name": "ACTION_SYSCTL_MUTATION",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-auditz-v1-privilege-event",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 900
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-auditz-v1-privilege-event",
+          "kind": "message",
+          "label": "gnsi.auditz.v1.PrivilegeEvent",
+          "description": "PrivilegeEvent captures credential transitions, Linux capability escalations,\nnamespace/container escapes, and unlinked binary executions.",
+          "sourceSymbol": "gnsi.auditz.v1.PrivilegeEvent",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/auditz/auditz.proto#L249",
+          "fields": [
+            {
+              "id": "pid",
+              "type": "uint32",
+              "name": "pid",
+              "description": "PID of the process undergoing privilege transition.",
+              "ref": null
+            },
+            {
+              "id": "old-uid",
+              "type": "uint32",
+              "name": "old_uid",
+              "description": "Previous and new user/effective user IDs.",
+              "ref": null
+            },
+            {
+              "id": "new-uid",
+              "type": "uint32",
+              "name": "new_uid",
+              "ref": null
+            },
+            {
+              "id": "old-euid",
+              "type": "uint32",
+              "name": "old_euid",
+              "ref": null
+            },
+            {
+              "id": "new-euid",
+              "type": "uint32",
+              "name": "new_euid",
+              "ref": null
+            },
+            {
+              "id": "added-capabilities-mask",
+              "type": "uint64",
+              "name": "added_capabilities_mask",
+              "description": "Bitmask of newly added Linux capabilities (e.g., CAP_SYS_ADMIN,\nCAP_NET_RAW, CAP_SYS_MODULE).",
+              "ref": null
+            },
+            {
+              "id": "namespace-escape-detected",
+              "type": "bool",
+              "name": "namespace_escape_detected",
+              "description": "True if an unshare()/setns() transition escaped a non-root container or\nnamespace into the host init namespace.",
+              "ref": null
+            },
+            {
+              "id": "unlinked-executable",
+              "type": "bool",
+              "name": "unlinked_executable",
+              "description": "True if the process is executing from an unlinked file descriptor\n(e.g., deleted binary on disk or anonymous memfd_create).",
+              "ref": null
+            },
+            {
+              "id": "exe-path",
+              "type": "string",
+              "name": "exe_path",
+              "description": "Executable path of the process.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-auditz-v1-process-event",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 1020
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-auditz-v1-process-event",
+          "kind": "message",
+          "label": "gnsi.auditz.v1.ProcessEvent",
+          "description": "ProcessEvent captures semantic process creation, binary invocation, and\ntermination activity (e.g., fork, execve, exit) on the System control plane,\nlinecards, or within hosted containers.",
+          "sourceSymbol": "gnsi.auditz.v1.ProcessEvent",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/auditz/auditz.proto#L137",
+          "fields": [
+            {
+              "id": "action",
+              "type": "Action",
+              "name": "action",
+              "ref": "gnsi-auditz-v1-process-event-action"
+            },
+            {
+              "id": "pid",
+              "type": "uint32",
+              "name": "pid",
+              "description": "Process ID and parent lineage.",
+              "ref": null
+            },
+            {
+              "id": "ppid",
+              "type": "uint32",
+              "name": "ppid",
+              "ref": null
+            },
+            {
+              "id": "real-parent-pid",
+              "type": "uint32",
+              "name": "real_parent_pid",
+              "ref": null
+            },
+            {
+              "id": "fork-time-usec",
+              "type": "uint64",
+              "name": "fork_time_usec",
+              "description": "Fork timestamp in microseconds since Unix epoch, forming a unique\n(pid, fork_time_usec) tuple across PID wrap-around.",
+              "ref": null
+            },
+            {
+              "id": "uid",
+              "type": "uint32",
+              "name": "uid",
+              "description": "Real and effective user/group IDs at execution time.",
+              "ref": null
+            },
+            {
+              "id": "euid",
+              "type": "uint32",
+              "name": "euid",
+              "ref": null
+            },
+            {
+              "id": "gid",
+              "type": "uint32",
+              "name": "gid",
+              "ref": null
+            },
+            {
+              "id": "egid",
+              "type": "uint32",
+              "name": "egid",
+              "ref": null
+            },
+            {
+              "id": "exe-path",
+              "type": "string",
+              "name": "exe_path",
+              "description": "Absolute path to the executed binary on the filesystem.",
+              "ref": null
+            },
+            {
+              "id": "exe-sha256",
+              "type": "bytes",
+              "name": "exe_sha256",
+              "description": "SHA-256 digest of the executed binary (or IMA digest if cached by kernel).",
+              "ref": null
+            },
+            {
+              "id": "mount-fstype",
+              "type": "string",
+              "name": "mount_fstype",
+              "description": "Filesystem type of the mount hosting exe_path (e.g., \"squashfs\", \"ext4\",\n\"tmpfs\", \"overlay\", \"memfd\").",
+              "ref": null
+            },
+            {
+              "id": "argvs",
+              "type": "repeated string",
+              "name": "argvs",
+              "description": "Command-line arguments (redacting sensitive secrets where applicable).",
+              "ref": null
+            },
+            {
+              "id": "cwd",
+              "type": "string",
+              "name": "cwd",
+              "description": "Working directory of the process.",
+              "ref": null
+            },
+            {
+              "id": "cgroup-namespace",
+              "type": "string",
+              "name": "cgroup_namespace",
+              "description": "Linux cgroup path or container/namespace identifier.",
+              "ref": null
+            },
+            {
+              "id": "acctz-session-id",
+              "type": "string",
+              "name": "acctz_session_id",
+              "description": "Correlated gNSI.acctz session/channel identifier if the process was spawned\nfrom an authorized management session; empty if spawned outside AAA\naccounting (e.g., daemon exploit or background shell).",
+              "ref": null
+            },
+            {
+              "id": "exit-code",
+              "type": "int32",
+              "name": "exit_code",
+              "description": "Exit code when action == ACTION_EXIT.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-auditz-v1-process-event-action",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 1020
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "gnsi-auditz-v1-process-event-action",
+          "kind": "enum",
+          "label": "gnsi.auditz.v1.ProcessEvent.Action",
+          "sourceSymbol": "gnsi.auditz.v1.ProcessEvent.Action",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/auditz/auditz.proto#L138",
+          "fields": [
+            {
+              "id": "action-unspecified",
+              "type": "0",
+              "name": "ACTION_UNSPECIFIED",
+              "ref": null
+            },
+            {
+              "id": "action-fork",
+              "type": "1",
+              "name": "ACTION_FORK",
+              "ref": null
+            },
+            {
+              "id": "action-exec",
+              "type": "2",
+              "name": "ACTION_EXEC",
+              "ref": null
+            },
+            {
+              "id": "action-exit",
+              "type": "3",
+              "name": "ACTION_EXIT",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-auditz-v1-socket-event",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 1020
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-auditz-v1-socket-event",
+          "kind": "message",
+          "label": "gnsi.auditz.v1.SocketEvent",
+          "description": "SocketEvent captures semantic socket bind, listen, and outbound connect\noperations across host, management, and revenue/data-plane VRFs—whether\nexecuted via standard kernel socket syscalls or intercepted in user-space\n(e.g., via LD_PRELOAD shims or user-space network stacks).",
+          "sourceSymbol": "gnsi.auditz.v1.SocketEvent",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/auditz/auditz.proto#L279",
+          "fields": [
+            {
+              "id": "action",
+              "type": "Action",
+              "name": "action",
+              "ref": "gnsi-auditz-v1-process-event-action"
+            },
+            {
+              "id": "pid",
+              "type": "uint32",
+              "name": "pid",
+              "description": "PID and executable path owning the socket.",
+              "ref": null
+            },
+            {
+              "id": "exe-path",
+              "type": "string",
+              "name": "exe_path",
+              "ref": null
+            },
+            {
+              "id": "vrf-name",
+              "type": "string",
+              "name": "vrf_name",
+              "description": "Network instance / VRF name (e.g., \"default\", \"MGMT\").",
+              "ref": null
+            },
+            {
+              "id": "ip-proto",
+              "type": "uint32",
+              "name": "ip_proto",
+              "description": "IP protocol number (e.g., 6 for TCP, 17 for UDP) per IANA assignment.",
+              "ref": null
+            },
+            {
+              "id": "local-address",
+              "type": "string",
+              "name": "local_address",
+              "description": "Local and remote socket endpoints.",
+              "ref": null
+            },
+            {
+              "id": "local-port",
+              "type": "uint32",
+              "name": "local_port",
+              "ref": null
+            },
+            {
+              "id": "remote-address",
+              "type": "string",
+              "name": "remote_address",
+              "ref": null
+            },
+            {
+              "id": "remote-port",
+              "type": "uint32",
+              "name": "remote_port",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-auditz-v1-socket-event-action",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 1140
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "gnsi-auditz-v1-socket-event-action",
+          "kind": "enum",
+          "label": "gnsi.auditz.v1.SocketEvent.Action",
+          "sourceSymbol": "gnsi.auditz.v1.SocketEvent.Action",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/auditz/auditz.proto#L280",
+          "fields": [
+            {
+              "id": "action-unspecified",
+              "type": "0",
+              "name": "ACTION_UNSPECIFIED",
+              "ref": null
+            },
+            {
+              "id": "action-bind",
+              "type": "1",
+              "name": "ACTION_BIND",
+              "ref": null
+            },
+            {
+              "id": "action-listen",
+              "type": "2",
+              "name": "ACTION_LISTEN",
+              "ref": null
+            },
+            {
+              "id": "action-connect",
+              "type": "3",
+              "name": "ACTION_CONNECT",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-authz-v1-finalize-request",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 1140
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-authz-v1-finalize-request",
+          "kind": "message",
+          "label": "gnsi.authz.v1.FinalizeRequest",
+          "description": "A Finalize message is sent to the target to confirm the rotation of\nthe gRPC-level Authorization Policy, indicating that it should not be\nrolled back when the stream concludes.\nNote that the gRPC-level Authorization Policy change is considered rolled\nback by the target if the target returns an error in response to the\nFinalize message.",
+          "sourceSymbol": "gnsi.authz.v1.FinalizeRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/authz/authz.proto#L183",
+          "fields": []
+        }
+      },
+      {
+        "id": "gnsi-authz-v1-get-request",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 1140
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-authz-v1-get-request",
+          "kind": "message",
+          "label": "gnsi.authz.v1.GetRequest",
+          "description": "GetRequest used to request the gRPC-level Authorization Policy.",
+          "sourceSymbol": "gnsi.authz.v1.GetRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/authz/authz.proto#L253",
+          "fields": [
+            {
+              "id": "authz-profile-id",
+              "type": "string",
+              "name": "authz_profile_id",
+              "description": "The profile for which the authz policy is being requested.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-authz-v1-get-response",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 1260
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-authz-v1-get-response",
+          "kind": "message",
+          "label": "gnsi.authz.v1.GetResponse",
+          "description": "GetResponse returns the requested instance of the gRPC-level Authorization\nPolicy together with `version` and `created_on` information.",
+          "sourceSymbol": "gnsi.authz.v1.GetResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/authz/authz.proto#L260",
+          "fields": [
+            {
+              "id": "version",
+              "type": "string",
+              "name": "version",
+              "description": "`version` contains versioning information that is controlled by\nthe policy manager and reported as-is by the telemetry reporting system\n(ie, transparent to the target policy management service). Policy managers\nshould choose version strings as discrete as possible to ease alert\ngeneration (eg, for policies sourced from a bundle, the timestamp of\nthe bundle should be used, not the time when the policy is pushed to\na particular device). Also, this version string must be persisted by\nthe device for preservation across system reboots / cold-starts.",
+              "ref": null
+            },
+            {
+              "id": "created-on",
+              "type": "uint64",
+              "name": "created_on",
+              "description": "`created_on` contains information when the policy was created.\nThis information is controlled by the policy manager and reported as-is\nby the telemetry reporting system (ie, transparent to the device policy\nmanagement service). Policy manager should use the timestamp of the moment\nwhen policy was created, not the time when the policy is pushed to\na particular device).\nAlso, this timestamp should be persisted by the device for preservation\nacross system reboots / cold-starts.\n`created_on` is a timestamp: the number of seconds since\nJanuary 1st, 1970 00:00:00 GMT, a.k.a. unix epoch.",
+              "ref": null
+            },
+            {
+              "id": "policy",
+              "type": "string",
+              "name": "policy",
+              "description": "The actual gRPC-level Authorization Policy.\nIt is provided as a JSON formatted string whose structure is defined by\ngRPC.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-authz-v1-probe-request",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 1260
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-authz-v1-probe-request",
+          "kind": "message",
+          "label": "gnsi.authz.v1.ProbeRequest",
+          "description": "ProbeRequest contains a single user name and the fully qualified name of the\ngRPC call being attempted.",
+          "sourceSymbol": "gnsi.authz.v1.ProbeRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/authz/authz.proto#L225",
+          "fields": [
+            {
+              "id": "user",
+              "type": "string",
+              "name": "user",
+              "description": "The user name to be used to perform the evaluation.",
+              "ref": null
+            },
+            {
+              "id": "rpc",
+              "type": "string",
+              "name": "rpc",
+              "description": "The gRPC RPC name to be used to perform the evaluation.\nIt has to be a fully qualified name, like:\n\"/gnsi.ssh.Ssh/MutateHostCredentials\"",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-authz-v1-probe-response",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 1260
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-authz-v1-probe-response",
+          "kind": "message",
+          "label": "gnsi.authz.v1.ProbeResponse",
+          "description": "ProbeResponse returns the ACK/NACK for a single user request\nas evaluated against the current policy, along with the version of the policy\nthat the gRPC call/user were evaluated against.\nIf no policy has been defined, the default response is ACTION_PERMIT, with\na zero-length version string.",
+          "sourceSymbol": "gnsi.authz.v1.ProbeResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/authz/authz.proto#L240",
+          "fields": [
+            {
+              "id": "action",
+              "type": "Action",
+              "name": "action",
+              "ref": "gnsi-auditz-v1-process-event-action"
+            },
+            {
+              "id": "version",
+              "type": "string",
+              "name": "version",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-authz-v1-probe-response-action",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 1380
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "gnsi-authz-v1-probe-response-action",
+          "kind": "enum",
+          "label": "gnsi.authz.v1.ProbeResponse.Action",
+          "description": "Action is the defined action for an gRPC-level Authorization Policy.",
+          "sourceSymbol": "gnsi.authz.v1.ProbeResponse.Action",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/authz/authz.proto#L242",
+          "fields": [
+            {
+              "id": "action-unspecified",
+              "type": "0",
+              "name": "ACTION_UNSPECIFIED",
+              "ref": null
+            },
+            {
+              "id": "action-deny",
+              "type": "1",
+              "name": "ACTION_DENY",
+              "ref": null
+            },
+            {
+              "id": "action-permit",
+              "type": "2",
+              "name": "ACTION_PERMIT",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-authz-v1-rotate-authz-request",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 1380
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-authz-v1-rotate-authz-request",
+          "kind": "message",
+          "label": "gnsi.authz.v1.RotateAuthzRequest",
+          "description": "Request messages to rotate existing gRPC-level Authorization Policy on\nthe target.",
+          "sourceSymbol": "gnsi.authz.v1.RotateAuthzRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/authz/authz.proto#L137",
+          "fields": [
+            {
+              "id": "upload-request",
+              "type": "UploadRequest",
+              "name": "upload_request",
+              "ref": "gnsi-authz-v1-upload-request",
+              "group": "oneof rotate_request"
+            },
+            {
+              "id": "finalize-rotation",
+              "type": "FinalizeRequest",
+              "name": "finalize_rotation",
+              "ref": "gnsi-authz-v1-finalize-request",
+              "group": "oneof rotate_request"
+            },
+            {
+              "id": "force-overwrite",
+              "type": "bool",
+              "name": "force_overwrite",
+              "description": "If set to `true` the requested operation will succeed even if the specified\n`version` is already in use (is not unique).\nIf set to `false` the requested operation will fail and the streaming RPC\nwill be closed with the `ALREADY_EXISTS` gRPC error if the specified\nversion` is already in use (is not unique).\nIt is a no-op for the `finalize_rotation` request.",
+              "ref": null
+            },
+            {
+              "id": "authz-profile-id",
+              "type": "string",
+              "name": "authz_profile_id",
+              "description": "The profile for which the authz policy is being rotated. In the case that\nthis field is not specified, the default authz policy which applies to all\ngRPC endpoints run by the target is assumed. Where non-default policies\nare to supported by an endpoint, the value of the profile determines which\nset of policies are to be rotated.\n\nIt is not permitted to rotate multiple profiles' policies at the same time\n- if a `Rotate` RPC is in progress for profile \"foo\" (i.e.,\n`upload_request` has been supplied, but the rotation has not been\nfinalised), and a second `RotateAuthzRequest` with `upload_request` is sent\nfrom the client for profile \"bar\" this is considered an error.\n\nNote that the authz profile is considered independent from a SSL profile\nID (as referenced by gnsi.Certz).",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-authz-v1-rotate-authz-response",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 1380
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-authz-v1-rotate-authz-response",
+          "kind": "message",
+          "label": "gnsi.authz.v1.RotateAuthzResponse",
+          "description": "Response messages from the target.",
+          "sourceSymbol": "gnsi.authz.v1.RotateAuthzResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/authz/authz.proto#L170",
+          "fields": [
+            {
+              "id": "upload-response",
+              "type": "UploadResponse",
+              "name": "upload_response",
+              "ref": "gnsi-authz-v1-upload-response",
+              "group": "oneof rotate_response"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-authz-v1-upload-request",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 1500
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-authz-v1-upload-request",
+          "kind": "message",
+          "label": "gnsi.authz.v1.UploadRequest",
+          "description": "UploadRequest instructs the target to store the given gRPC-level\nAuthorization Policy.\n\nAn UploadRequest must fail, if there is an active RotateAuthzRequest RPC\nstream.",
+          "sourceSymbol": "gnsi.authz.v1.UploadRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/authz/authz.proto#L192",
+          "fields": [
+            {
+              "id": "version",
+              "type": "string",
+              "name": "version",
+              "description": "`version` contains versioning information that is controlled by\nthe policy manager and reported as-is by the telemetry reporting system\n(ie, transparent to the target policy management service). Policy managers\nshould choose version strings as discrete as possible to ease alert\ngeneration (eg, for policies sourced from a bundle, the timestamp of\nthe bundle should be used, not the time when the policy is pushed to\na particular device). Also, this version string must be persisted by\nthe device for preservation across system reboots / cold-starts.",
+              "ref": null
+            },
+            {
+              "id": "created-on",
+              "type": "uint64",
+              "name": "created_on",
+              "description": "`created_on` contains information when the policy was created.\nThis information is controlled by the policy manager and reported as-is\nby the telemetry reporting system (ie, transparent to the device policy\nmanagement service). Policy manager should use the timestamp of the moment\nwhen policy was created, not the time when the policy is pushed to\na particular device).\nAlso, this timestamp must be persisted by the device for preservation\nacross system reboots / cold-starts.\n`created_on` is a timestamp: the number of seconds since\nJanuary 1st, 1970 00:00:00 GMT, a.k.a. unix epoch.",
+              "ref": null
+            },
+            {
+              "id": "policy",
+              "type": "string",
+              "name": "policy",
+              "description": "The actual gRPC-level Authorization Policy.\nIt is provided as a JSON formatted string whose structure is defined in\nhttps://github.com/grpc/proposal/blob/master/A43-grpc-authorization-api.md",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-authz-v1-upload-response",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 1500
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-authz-v1-upload-response",
+          "kind": "message",
+          "label": "gnsi.authz.v1.UploadResponse",
+          "sourceSymbol": "gnsi.authz.v1.UploadResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/authz/authz.proto#L220",
+          "fields": []
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-add-profile-request",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 1500
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-add-profile-request",
+          "kind": "message",
+          "label": "gnsi.certz.v1.AddProfileRequest",
+          "description": "A request to add a new SSL profile.",
+          "sourceSymbol": "gnsi.certz.v1.AddProfileRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L331",
+          "fields": [
+            {
+              "id": "ssl-profile-id",
+              "type": "string",
+              "name": "ssl_profile_id",
+              "description": "The ID of the SSL profile to be created.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-add-profile-response",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 1620
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-add-profile-response",
+          "kind": "message",
+          "label": "gnsi.certz.v1.AddProfileResponse",
+          "description": "A response to a request to add a new SSL profile.",
+          "sourceSymbol": "gnsi.certz.v1.AddProfileResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L337",
+          "fields": []
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-authentication-policy",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 1620
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-authentication-policy",
+          "kind": "message",
+          "label": "gnsi.certz.v1.AuthenticationPolicy",
+          "description": "An authentication policy.\nThis policy defines which Certificate Authority can sign which certificate.",
+          "sourceSymbol": "gnsi.certz.v1.AuthenticationPolicy",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L564",
+          "fields": [
+            {
+              "id": "serialized",
+              "type": "google.protobuf.Any",
+              "name": "serialized",
+              "ref": "external-google-protobuf-any",
+              "group": "oneof policy"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-can-generate-csrrequest",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 1620
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-can-generate-csrrequest",
+          "kind": "message",
+          "label": "gnsi.certz.v1.CanGenerateCSRRequest",
+          "description": "A request to ask the target if it can generate key pairs.",
+          "sourceSymbol": "gnsi.certz.v1.CanGenerateCSRRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L430",
+          "fields": [
+            {
+              "id": "params",
+              "type": "CSRParams",
+              "name": "params",
+              "ref": "gnsi-certz-v1-csrparams"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-can-generate-csrresponse",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 1740
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-can-generate-csrresponse",
+          "kind": "message",
+          "label": "gnsi.certz.v1.CanGenerateCSRResponse",
+          "description": "Response from the target about whether it can generate a CSR with the given\nparameters.",
+          "sourceSymbol": "gnsi.certz.v1.CanGenerateCSRResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L436",
+          "fields": [
+            {
+              "id": "can-generate",
+              "type": "bool",
+              "name": "can_generate",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-certificate",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 1740
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-certificate",
+          "kind": "message",
+          "label": "gnsi.certz.v1.Certificate",
+          "description": "A certificate.",
+          "sourceSymbol": "gnsi.certz.v1.Certificate",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L471",
+          "fields": [
+            {
+              "id": "type",
+              "type": "CertificateType",
+              "name": "type",
+              "description": "Type of certificate.",
+              "ref": "gnsi-certz-v1-certificate-type"
+            },
+            {
+              "id": "encoding",
+              "type": "CertificateEncoding",
+              "name": "encoding",
+              "description": "Certificate encoding type.",
+              "ref": "gnsi-certz-v1-certificate-encoding"
+            },
+            {
+              "id": "certificate",
+              "type": "bytes",
+              "name": "certificate",
+              "description": "Actual certificate.\nThe exact encoding depends upon the type of certificate.\nfor X509, this should be a PEM encoded Certificate.\nDeprecated in favour of certificate_type",
+              "ref": null,
+              "badge": "deprecated",
+              "deprecated": true
+            },
+            {
+              "id": "private-key",
+              "type": "bytes",
+              "name": "private_key",
+              "description": "Optional.\nPEM encoded private key.\nNot needed if the device knows the private key or does not have to know it.\nDeprecated in favour of private_key_type",
+              "ref": null,
+              "badge": "deprecated",
+              "deprecated": true
+            },
+            {
+              "id": "raw-certificate",
+              "type": "bytes",
+              "name": "raw_certificate",
+              "description": "Actual certificate\nThe exact encoding depends upon the type of certificate.\nfor X509, this should be a PEM encoded Certificate.",
+              "ref": null,
+              "group": "oneof certificate_type"
+            },
+            {
+              "id": "cert-source",
+              "type": "CertSource",
+              "name": "cert_source",
+              "description": "specify an alternative source for the certificate",
+              "ref": "gnsi-certz-v1-certificate-cert-source",
+              "group": "oneof certificate_type"
+            },
+            {
+              "id": "raw-private-key",
+              "type": "bytes",
+              "name": "raw_private_key",
+              "description": "PEM encoded private key",
+              "ref": null,
+              "group": "oneof private_key_type"
+            },
+            {
+              "id": "key-source",
+              "type": "KeySource",
+              "name": "key_source",
+              "description": "specify an alternative source for the private key\nor use KEY_SOURCE_UNSPECIFIED if no key is needed",
+              "ref": "gnsi-certz-v1-certificate-key-source",
+              "group": "oneof private_key_type"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-certificate-cert-source",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 1740
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "gnsi-certz-v1-certificate-cert-source",
+          "kind": "enum",
+          "label": "gnsi.certz.v1.Certificate.CertSource",
+          "sourceSymbol": "gnsi.certz.v1.Certificate.CertSource",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L489",
+          "fields": [
+            {
+              "id": "cert-source-unspecified",
+              "type": "0",
+              "name": "CERT_SOURCE_UNSPECIFIED",
+              "ref": null
+            },
+            {
+              "id": "cert-source-oidevid",
+              "type": "1",
+              "name": "CERT_SOURCE_OIDEVID",
+              "description": "certificates present on the device already",
+              "ref": null
+            },
+            {
+              "id": "cert-source-idevid",
+              "type": "2",
+              "name": "CERT_SOURCE_IDEVID",
+              "description": "CERT_SOURCE_IDEVID can only be used on the leaf Certificate in a\nCertificateChain, and that if the leaf Certificate has cert_source\nset to CERT_SOURCE_IDEVID, then no Parent CertificateChain\nshould be set.\nInternally, the handling for CERT_SOURCE_IDEVID may involve the device\nconfiguring one or more certificates in the ssl profile, so that it\nforms a valid and usable certificate chain.",
+              "ref": null
+            },
+            {
+              "id": "cert-source-selfsigned",
+              "type": "3",
+              "name": "CERT_SOURCE_SELFSIGNED",
+              "description": "self-signed certificate generated on device",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-certificate-key-source",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 1860
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "gnsi-certz-v1-certificate-key-source",
+          "kind": "enum",
+          "label": "gnsi.certz.v1.Certificate.KeySource",
+          "sourceSymbol": "gnsi.certz.v1.Certificate.KeySource",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L517",
+          "fields": [
+            {
+              "id": "key-source-unspecified",
+              "type": "0",
+              "name": "KEY_SOURCE_UNSPECIFIED",
+              "description": "KEY_SOURCE_UNSPECIFIED can be used in the case where the\ncertificate does not need a private key (e.g. trusted certs)",
+              "ref": null
+            },
+            {
+              "id": "key-source-idevid-tpm",
+              "type": "1",
+              "name": "KEY_SOURCE_IDEVID_TPM",
+              "description": "key is IDevID key stored in TPM",
+              "ref": null
+            },
+            {
+              "id": "key-source-generated",
+              "type": "2",
+              "name": "KEY_SOURCE_GENERATED",
+              "description": "key was generated with a CSR as part of the current Rotate RPC",
+              "ref": null
+            },
+            {
+              "id": "key-source-selfsigned",
+              "type": "3",
+              "name": "KEY_SOURCE_SELFSIGNED",
+              "description": "self-signed key generated on device",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-certificate-chain",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 1860
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-certificate-chain",
+          "kind": "message",
+          "label": "gnsi.certz.v1.CertificateChain",
+          "sourceSymbol": "gnsi.certz.v1.CertificateChain",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L457",
+          "fields": [
+            {
+              "id": "certificate",
+              "type": "Certificate",
+              "name": "certificate",
+              "ref": "gnsi-certz-v1-certificate"
+            },
+            {
+              "id": "parent",
+              "type": "CertificateChain",
+              "name": "parent",
+              "description": "parent is the certificate which was used to sign the current certificate.\nIt is nil in the case of the root cert.",
+              "ref": "gnsi-certz-v1-certificate-chain"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-certificate-encoding",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 1860
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "gnsi-certz-v1-certificate-encoding",
+          "kind": "enum",
+          "label": "gnsi.certz.v1.CertificateEncoding",
+          "sourceSymbol": "gnsi.certz.v1.CertificateEncoding",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L448",
+          "fields": [
+            {
+              "id": "certificate-encoding-unspecified",
+              "type": "0",
+              "name": "CERTIFICATE_ENCODING_UNSPECIFIED",
+              "description": "1 - 500 for public use.\n501 onwards for private use.",
+              "ref": null
+            },
+            {
+              "id": "certificate-encoding-pem",
+              "type": "1",
+              "name": "CERTIFICATE_ENCODING_PEM",
+              "ref": null
+            },
+            {
+              "id": "certificate-encoding-der",
+              "type": "2",
+              "name": "CERTIFICATE_ENCODING_DER",
+              "ref": null
+            },
+            {
+              "id": "certificate-encoding-crt",
+              "type": "3",
+              "name": "CERTIFICATE_ENCODING_CRT",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-certificate-revocation-list",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 1980
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-certificate-revocation-list",
+          "kind": "message",
+          "label": "gnsi.certz.v1.CertificateRevocationList",
+          "description": "A certificate revocation list (CRL)",
+          "sourceSymbol": "gnsi.certz.v1.CertificateRevocationList",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L543",
+          "fields": [
+            {
+              "id": "type",
+              "type": "CertificateType",
+              "name": "type",
+              "description": "Type of the CRL.",
+              "ref": "gnsi-certz-v1-certificate-type"
+            },
+            {
+              "id": "encoding",
+              "type": "CertificateEncoding",
+              "name": "encoding",
+              "description": "CRL encoding type.",
+              "ref": "gnsi-certz-v1-certificate-encoding"
+            },
+            {
+              "id": "certificate-revocation-list",
+              "type": "bytes",
+              "name": "certificate_revocation_list",
+              "description": "Actual CRL, PEM encoded.\nNote that a CRL with an empty tbsCertList (see rfc 5280) is valid.  An\nimplementation should not ignore or discard such a CRL.",
+              "ref": null
+            },
+            {
+              "id": "id",
+              "type": "string",
+              "name": "id",
+              "description": "ID of this CRL, which is the CRL file hash.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-certificate-revocation-list-bundle",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 1980
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-certificate-revocation-list-bundle",
+          "kind": "message",
+          "label": "gnsi.certz.v1.CertificateRevocationListBundle",
+          "sourceSymbol": "gnsi.certz.v1.CertificateRevocationListBundle",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L558",
+          "fields": [
+            {
+              "id": "certificate-revocation-lists",
+              "type": "repeated CertificateRevocationList",
+              "name": "certificate_revocation_lists",
+              "ref": "gnsi-certz-v1-certificate-revocation-list"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-certificate-signing-request",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 1980
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-certificate-signing-request",
+          "kind": "message",
+          "label": "gnsi.certz.v1.CertificateSigningRequest",
+          "description": "A certificate signing request (CSR)",
+          "sourceSymbol": "gnsi.certz.v1.CertificateSigningRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L649",
+          "fields": [
+            {
+              "id": "type",
+              "type": "CertificateType",
+              "name": "type",
+              "description": "Type of the CSR.",
+              "ref": "gnsi-certz-v1-certificate-type"
+            },
+            {
+              "id": "encoding",
+              "type": "CertificateEncoding",
+              "name": "encoding",
+              "description": "CSR encoding type.",
+              "ref": "gnsi-certz-v1-certificate-encoding"
+            },
+            {
+              "id": "certificate-signing-request",
+              "type": "bytes",
+              "name": "certificate_signing_request",
+              "description": "Actual CSR.\nThe exact encoding depends upon the type of CSR.\nfor X509, this should be a PEM encoded CSR.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-certificate-type",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 2100
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "gnsi-certz-v1-certificate-type",
+          "kind": "enum",
+          "label": "gnsi.certz.v1.CertificateType",
+          "description": "Types of certificates.",
+          "sourceSymbol": "gnsi.certz.v1.CertificateType",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L441",
+          "fields": [
+            {
+              "id": "certificate-type-unspecified",
+              "type": "0",
+              "name": "CERTIFICATE_TYPE_UNSPECIFIED",
+              "description": "1 - 500 for public use.\n501 onwards for private use.",
+              "ref": null
+            },
+            {
+              "id": "certificate-type-x509",
+              "type": "1",
+              "name": "CERTIFICATE_TYPE_X509",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-csrparams",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 2100
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-csrparams",
+          "kind": "message",
+          "label": "gnsi.certz.v1.CSRParams",
+          "description": "A set of parameters a Certificate Signing Request.\nUsed to specify what type of CSR the client expects from the target.",
+          "sourceSymbol": "gnsi.certz.v1.CSRParams",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L412",
+          "fields": [
+            {
+              "id": "csr-suite",
+              "type": "CSRSuite",
+              "name": "csr_suite",
+              "ref": "gnsi-certz-v1-csrsuite"
+            },
+            {
+              "id": "common-name",
+              "type": "string",
+              "name": "common_name",
+              "description": "Required field for any type of certificate",
+              "ref": null
+            },
+            {
+              "id": "country",
+              "type": "string",
+              "name": "country",
+              "description": "Optional fields for any type of certificate",
+              "ref": null
+            },
+            {
+              "id": "state",
+              "type": "string",
+              "name": "state",
+              "description": "e.g \"CA\"",
+              "ref": null
+            },
+            {
+              "id": "city",
+              "type": "string",
+              "name": "city",
+              "description": "e.g \"Mountain View\"",
+              "ref": null
+            },
+            {
+              "id": "organization",
+              "type": "string",
+              "name": "organization",
+              "description": "e.g \"Google\"",
+              "ref": null
+            },
+            {
+              "id": "organizational-unit",
+              "type": "string",
+              "name": "organizational_unit",
+              "description": "e.g \"Security\"",
+              "ref": null
+            },
+            {
+              "id": "ip-address",
+              "type": "string",
+              "name": "ip_address",
+              "ref": null
+            },
+            {
+              "id": "email-id",
+              "type": "string",
+              "name": "email_id",
+              "ref": null
+            },
+            {
+              "id": "san",
+              "type": "V3ExtensionSAN",
+              "name": "san",
+              "description": "Subject Alternative Name",
+              "ref": "gnsi-certz-v1-v3-extension-san"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-csrsuite",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 2100
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "gnsi-certz-v1-csrsuite",
+          "kind": "enum",
+          "label": "gnsi.certz.v1.CSRSuite",
+          "description": "CSRSuite specifies the valid types of keys and digests that can be used\nto generate CSRs\n\nprotolint:disable:next ENUM_FIELD_NAMES_PREFIX",
+          "sourceSymbol": "gnsi.certz.v1.CSRSuite",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L364",
+          "fields": [
+            {
+              "id": "csrsuite-cipher-unspecified",
+              "type": "0",
+              "name": "CSRSUITE_CIPHER_UNSPECIFIED",
+              "ref": null
+            },
+            {
+              "id": "csrsuite-x509-key-type-rsa-2048-signature-algorithm-sha-2-256",
+              "type": "1",
+              "name": "CSRSUITE_X509_KEY_TYPE_RSA_2048_SIGNATURE_ALGORITHM_SHA_2_256",
+              "description": "format:\n<certificate type>_<key type>_<signature algorithm>",
+              "ref": null
+            },
+            {
+              "id": "csrsuite-x509-key-type-rsa-2048-signature-algorithm-sha-2-384",
+              "type": "2",
+              "name": "CSRSUITE_X509_KEY_TYPE_RSA_2048_SIGNATURE_ALGORITHM_SHA_2_384",
+              "ref": null
+            },
+            {
+              "id": "csrsuite-x509-key-type-rsa-2048-signature-algorithm-sha-2-512",
+              "type": "3",
+              "name": "CSRSUITE_X509_KEY_TYPE_RSA_2048_SIGNATURE_ALGORITHM_SHA_2_512",
+              "ref": null
+            },
+            {
+              "id": "csrsuite-x509-key-type-rsa-3072-signature-algorithm-sha-2-256",
+              "type": "4",
+              "name": "CSRSUITE_X509_KEY_TYPE_RSA_3072_SIGNATURE_ALGORITHM_SHA_2_256",
+              "ref": null
+            },
+            {
+              "id": "csrsuite-x509-key-type-rsa-3072-signature-algorithm-sha-2-384",
+              "type": "5",
+              "name": "CSRSUITE_X509_KEY_TYPE_RSA_3072_SIGNATURE_ALGORITHM_SHA_2_384",
+              "ref": null
+            },
+            {
+              "id": "csrsuite-x509-key-type-rsa-3072-signature-algorithm-sha-2-512",
+              "type": "6",
+              "name": "CSRSUITE_X509_KEY_TYPE_RSA_3072_SIGNATURE_ALGORITHM_SHA_2_512",
+              "ref": null
+            },
+            {
+              "id": "csrsuite-x509-key-type-rsa-4096-signature-algorithm-sha-2-256",
+              "type": "7",
+              "name": "CSRSUITE_X509_KEY_TYPE_RSA_4096_SIGNATURE_ALGORITHM_SHA_2_256",
+              "ref": null
+            },
+            {
+              "id": "csrsuite-x509-key-type-rsa-4096-signature-algorithm-sha-2-384",
+              "type": "8",
+              "name": "CSRSUITE_X509_KEY_TYPE_RSA_4096_SIGNATURE_ALGORITHM_SHA_2_384",
+              "ref": null
+            },
+            {
+              "id": "csrsuite-x509-key-type-rsa-4096-signature-algorithm-sha-2-512",
+              "type": "9",
+              "name": "CSRSUITE_X509_KEY_TYPE_RSA_4096_SIGNATURE_ALGORITHM_SHA_2_512",
+              "ref": null
+            },
+            {
+              "id": "csrsuite-x509-key-type-ecdsa-prime256-v1-signature-algorithm-sha-2-256",
+              "type": "10",
+              "name": "CSRSUITE_X509_KEY_TYPE_ECDSA_PRIME256V1_SIGNATURE_ALGORITHM_SHA_2_256",
+              "ref": null
+            },
+            {
+              "id": "csrsuite-x509-key-type-ecdsa-prime256-v1-signature-algorithm-sha-2-384",
+              "type": "11",
+              "name": "CSRSUITE_X509_KEY_TYPE_ECDSA_PRIME256V1_SIGNATURE_ALGORITHM_SHA_2_384",
+              "ref": null
+            },
+            {
+              "id": "csrsuite-x509-key-type-ecdsa-prime256-v1-signature-algorithm-sha-2-512",
+              "type": "12",
+              "name": "CSRSUITE_X509_KEY_TYPE_ECDSA_PRIME256V1_SIGNATURE_ALGORITHM_SHA_2_512",
+              "ref": null
+            },
+            {
+              "id": "csrsuite-x509-key-type-ecdsa-secp384-r1-signature-algorithm-sha-2-256",
+              "type": "13",
+              "name": "CSRSUITE_X509_KEY_TYPE_ECDSA_SECP384R1_SIGNATURE_ALGORITHM_SHA_2_256",
+              "ref": null
+            },
+            {
+              "id": "csrsuite-x509-key-type-ecdsa-secp384-r1-signature-algorithm-sha-2-384",
+              "type": "14",
+              "name": "CSRSUITE_X509_KEY_TYPE_ECDSA_SECP384R1_SIGNATURE_ALGORITHM_SHA_2_384",
+              "ref": null
+            },
+            {
+              "id": "csrsuite-x509-key-type-ecdsa-secp384-r1-signature-algorithm-sha-2-512",
+              "type": "15",
+              "name": "CSRSUITE_X509_KEY_TYPE_ECDSA_SECP384R1_SIGNATURE_ALGORITHM_SHA_2_512",
+              "ref": null
+            },
+            {
+              "id": "csrsuite-x509-key-type-ecdsa-secp521-r1-signature-algorithm-sha-2-256",
+              "type": "16",
+              "name": "CSRSUITE_X509_KEY_TYPE_ECDSA_SECP521R1_SIGNATURE_ALGORITHM_SHA_2_256",
+              "ref": null
+            },
+            {
+              "id": "csrsuite-x509-key-type-ecdsa-secp521-r1-signature-algorithm-sha-2-384",
+              "type": "17",
+              "name": "CSRSUITE_X509_KEY_TYPE_ECDSA_SECP521R1_SIGNATURE_ALGORITHM_SHA_2_384",
+              "ref": null
+            },
+            {
+              "id": "csrsuite-x509-key-type-ecdsa-secp521-r1-signature-algorithm-sha-2-512",
+              "type": "18",
+              "name": "CSRSUITE_X509_KEY_TYPE_ECDSA_SECP521R1_SIGNATURE_ALGORITHM_SHA_2_512",
+              "ref": null
+            },
+            {
+              "id": "csrsuite-x509-key-type-eddsa-ed25519",
+              "type": "19",
+              "name": "CSRSUITE_X509_KEY_TYPE_EDDSA_ED25519",
+              "ref": null
+            },
+            {
+              "id": "csrsuite-x509-key-type-ml-dsa-44",
+              "type": "20",
+              "name": "CSRSUITE_X509_KEY_TYPE_ML_DSA_44",
+              "ref": null
+            },
+            {
+              "id": "csrsuite-x509-key-type-ml-dsa-65",
+              "type": "21",
+              "name": "CSRSUITE_X509_KEY_TYPE_ML_DSA_65",
+              "ref": null
+            },
+            {
+              "id": "csrsuite-x509-key-type-ml-dsa-87",
+              "type": "22",
+              "name": "CSRSUITE_X509_KEY_TYPE_ML_DSA_87",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-delete-profile-request",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 2220
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-delete-profile-request",
+          "kind": "message",
+          "label": "gnsi.certz.v1.DeleteProfileRequest",
+          "description": "A request to remove an existing SSL profile.",
+          "sourceSymbol": "gnsi.certz.v1.DeleteProfileRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L341",
+          "fields": [
+            {
+              "id": "ssl-profile-id",
+              "type": "string",
+              "name": "ssl_profile_id",
+              "description": "The ID of the SSL profile to be removed.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-delete-profile-response",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 2220
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-delete-profile-response",
+          "kind": "message",
+          "label": "gnsi.certz.v1.DeleteProfileResponse",
+          "description": "A response to a request to remove an existing SSL profile.",
+          "sourceSymbol": "gnsi.certz.v1.DeleteProfileResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L347",
+          "fields": []
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-entity",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 2220
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-entity",
+          "kind": "message",
+          "label": "gnsi.certz.v1.Entity",
+          "description": "An entity.",
+          "sourceSymbol": "gnsi.certz.v1.Entity",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L572",
+          "fields": [
+            {
+              "id": "version",
+              "type": "string",
+              "name": "version",
+              "description": "`version` contains versioning information that is controlled by\nthe credential manager and reported as-is by the telemetry reporting system\n(ie, transparent to the device credential service).  Credential managers\nshould choose version strings as discrete as possible to ease alert\ngeneration.\nAlso, this version string must be persisted by the device for preservation\nacross system reboots / cold-starts.",
+              "ref": null
+            },
+            {
+              "id": "created-on",
+              "type": "uint64",
+              "name": "created_on",
+              "description": "`created_on` contains information when the credentials were created.\nThis information is controlled by the credential manager and reported as-is\nby the telemetry reporting system (ie, transparent to the device credential\nservice).  Credential managers should use the timestamp of the moment when\ncredential was created, not the time when the credential is pushed to\na particular device).\nAlso, this timestamp must be persisted by the device for preservation\nacross system reboots / cold-starts.\n`created_on` is a timestamp: the number of seconds since\nJanuary 1st, 1970 00:00:00 GMT, a.k.a. unix epoch.",
+              "ref": null
+            },
+            {
+              "id": "certificate-chain",
+              "type": "CertificateChain",
+              "name": "certificate_chain",
+              "ref": "gnsi-certz-v1-certificate-chain",
+              "group": "oneof entity"
+            },
+            {
+              "id": "trust-bundle",
+              "type": "CertificateChain",
+              "name": "trust_bundle",
+              "ref": "gnsi-certz-v1-certificate-chain",
+              "group": "oneof entity"
+            },
+            {
+              "id": "certificate-revocation-list-bundle",
+              "type": "CertificateRevocationListBundle",
+              "name": "certificate_revocation_list_bundle",
+              "ref": "gnsi-certz-v1-certificate-revocation-list-bundle",
+              "group": "oneof entity"
+            },
+            {
+              "id": "authentication-policy",
+              "type": "AuthenticationPolicy",
+              "name": "authentication_policy",
+              "ref": "gnsi-certz-v1-authentication-policy",
+              "group": "oneof entity"
+            },
+            {
+              "id": "existing-entity",
+              "type": "ExistingEntity",
+              "name": "existing_entity",
+              "ref": "gnsi-certz-v1-existing-entity",
+              "group": "oneof entity"
+            },
+            {
+              "id": "trust-bundle-pcks7",
+              "type": "TrustBundle",
+              "name": "trust_bundle_pcks7",
+              "ref": "gnsi-certz-v1-trust-bundle",
+              "group": "oneof entity",
+              "badge": "deprecated",
+              "deprecated": true
+            },
+            {
+              "id": "trust-bundle-pkcs7",
+              "type": "TrustBundle",
+              "name": "trust_bundle_pkcs7",
+              "ref": "gnsi-certz-v1-trust-bundle",
+              "group": "oneof entity"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-existing-entity",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 2340
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-existing-entity",
+          "kind": "message",
+          "label": "gnsi.certz.v1.ExistingEntity",
+          "description": "ExistingEntity is used to use artifacts provided by another SSL policy.\nThis operation will copy the entity from the provided policy and entity\ntype into the policy defined in the Rotate Request.\nIf the ssl profile doesn't exist a NotFound error will be returned.\nIf the entity type to copy is already being provided in the same\nUploadRequest then an InvalidArgument error will be returned.\n(e.g. EntityType == ENTITY_TYPE_TRUST_BUNDLE cannot be used\nif the UploadRequest contains a trust_bundle entity already)",
+          "sourceSymbol": "gnsi.certz.v1.ExistingEntity",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L612",
+          "fields": [
+            {
+              "id": "ssl-profile-id",
+              "type": "string",
+              "name": "ssl_profile_id",
+              "description": "The existing SSL profile to reference.\nLeaving this field blank will result in an InvalidArgument error\nbeing returned to the client",
+              "ref": null
+            },
+            {
+              "id": "entity-type",
+              "type": "EntityType",
+              "name": "entity_type",
+              "ref": "gnsi-certz-v1-existing-entity-entity-type"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-existing-entity-entity-type",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 2340
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "gnsi-certz-v1-existing-entity-entity-type",
+          "kind": "enum",
+          "label": "gnsi.certz.v1.ExistingEntity.EntityType",
+          "sourceSymbol": "gnsi.certz.v1.ExistingEntity.EntityType",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L613",
+          "fields": [
+            {
+              "id": "entity-type-unspecified",
+              "type": "0",
+              "name": "ENTITY_TYPE_UNSPECIFIED",
+              "ref": null
+            },
+            {
+              "id": "entity-type-certificate-chain",
+              "type": "1",
+              "name": "ENTITY_TYPE_CERTIFICATE_CHAIN",
+              "ref": null
+            },
+            {
+              "id": "entity-type-trust-bundle",
+              "type": "2",
+              "name": "ENTITY_TYPE_TRUST_BUNDLE",
+              "ref": null
+            },
+            {
+              "id": "entity-type-certificate-revocation-list-bundle",
+              "type": "3",
+              "name": "ENTITY_TYPE_CERTIFICATE_REVOCATION_LIST_BUNDLE",
+              "ref": null
+            },
+            {
+              "id": "entity-type-authentication-policy",
+              "type": "4",
+              "name": "ENTITY_TYPE_AUTHENTICATION_POLICY",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-finalize-request",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 2340
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-finalize-request",
+          "kind": "message",
+          "label": "gnsi.certz.v1.FinalizeRequest",
+          "description": "A Finalize message is sent to the target to confirm the Rotation of\nthe certificate and that the certificate should not be rolled back when\nthe RPC concludes. The certificate must be rolled back if the target returns\nan error after receiving a Finalize message.",
+          "sourceSymbol": "gnsi.certz.v1.FinalizeRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L327",
+          "fields": []
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-generate-csrrequest",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 2460
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-generate-csrrequest",
+          "kind": "message",
+          "label": "gnsi.certz.v1.GenerateCSRRequest",
+          "description": "A message sent by a client requesting the target to generate a CSR with\nthe specified parameters.",
+          "sourceSymbol": "gnsi.certz.v1.GenerateCSRRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L663",
+          "fields": [
+            {
+              "id": "params",
+              "type": "CSRParams",
+              "name": "params",
+              "ref": "gnsi-certz-v1-csrparams"
+            },
+            {
+              "id": "integrities",
+              "type": "repeated ReferenceIntegritySpec",
+              "name": "integrities",
+              "description": "Indicates measurements that are prerequisites for certificate\nprovisioning.",
+              "ref": "gnsi-certz-v1-reference-integrity-spec"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-generate-csrresponse",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 2460
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-generate-csrresponse",
+          "kind": "message",
+          "label": "gnsi.certz.v1.GenerateCSRResponse",
+          "description": "A message sent by the target as response to the GenerateCSRRequest.",
+          "sourceSymbol": "gnsi.certz.v1.GenerateCSRResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L672",
+          "fields": [
+            {
+              "id": "certificate-signing-request",
+              "type": "CertificateSigningRequest",
+              "name": "certificate_signing_request",
+              "ref": "gnsi-certz-v1-certificate-signing-request"
+            },
+            {
+              "id": "integrities",
+              "type": "repeated ReferenceIntegrityData",
+              "name": "integrities",
+              "description": "Reference integrity measurements as specified in the request.",
+              "ref": "gnsi-certz-v1-reference-integrity-data"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-get-integrity-manifest-request",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 2460
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-get-integrity-manifest-request",
+          "kind": "message",
+          "label": "gnsi.certz.v1.GetIntegrityManifestRequest",
+          "sourceSymbol": "gnsi.certz.v1.GetIntegrityManifestRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L679",
+          "fields": []
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-get-integrity-manifest-response",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 2580
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-get-integrity-manifest-response",
+          "kind": "message",
+          "label": "gnsi.certz.v1.GetIntegrityManifestResponse",
+          "sourceSymbol": "gnsi.certz.v1.GetIntegrityManifestResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L682",
+          "fields": [
+            {
+              "id": "manifest",
+              "type": "bytes",
+              "name": "manifest",
+              "description": "The manifest is a generic byte stream for passing protocol dependent\n(unsecured) data required prior to returning attestation data.\nThis field will be migrated to structured data once a reference is\ndefined.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-get-profile-list-request",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 2580
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-get-profile-list-request",
+          "kind": "message",
+          "label": "gnsi.certz.v1.GetProfileListRequest",
+          "description": "A request for a list of all SSL profiles present on the target.",
+          "sourceSymbol": "gnsi.certz.v1.GetProfileListRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L351",
+          "fields": []
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-get-profile-list-response",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 2580
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-get-profile-list-response",
+          "kind": "message",
+          "label": "gnsi.certz.v1.GetProfileListResponse",
+          "description": "A response with the list of all SSL profiles present on the target.",
+          "sourceSymbol": "gnsi.certz.v1.GetProfileListResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L355",
+          "fields": [
+            {
+              "id": "ssl-profile-ids",
+              "type": "repeated string",
+              "name": "ssl_profile_ids",
+              "description": "A list of IDs of SSL profiles that exist on the target.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-mbmdata",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 2700
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-mbmdata",
+          "kind": "message",
+          "label": "gnsi.certz.v1.MBMData",
+          "description": "Measured Boot Manifest measurements.\nFields of type bytes are byte representations of a struct; not text, not\nbase64 encoded.",
+          "sourceSymbol": "gnsi.certz.v1.MBMData",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L739",
+          "fields": [
+            {
+              "id": "quoted",
+              "type": "bytes",
+              "name": "quoted",
+              "description": "The PCR quoted `TPM2B_ATTEST` structure. See section 18.4 of\nhttps://trustedcomputinggroup.org/wp-content/uploads/TCG_TPM2_r1p59_Part3_Commands_pub.pdf#page=167 protolint:disable:this MAX_LINE_LENGTH\nand section 10.12.13 of\nhttps://trustedcomputinggroup.org/wp-content/uploads/TCG_TPM2_r1p59_Part2_Structures_pub.pdf#page=135. protolint:disable:this MAX_LINE_LENGTH",
+              "ref": null
+            },
+            {
+              "id": "signature",
+              "type": "bytes",
+              "name": "signature",
+              "description": "The digest signature `TPMT_SIGNATURE` structure. See section 18.4 of\nhttps://trustedcomputinggroup.org/wp-content/uploads/TCG_TPM2_r1p59_Part3_Commands_pub.pdf#page=167 protolint:disable:this MAX_LINE_LENGTH\nand section 11.3.4 of\nhttps://trustedcomputinggroup.org/wp-content/uploads/TCG_TPM2_r1p59_Part2_Structures_pub.pdf#page=153. protolint:disable:this MAX_LINE_LENGTH",
+              "ref": null
+            },
+            {
+              "id": "ek-leaf-cert",
+              "type": "string",
+              "name": "ek_leaf_cert",
+              "description": "The EK leaf certificate in PEM format.",
+              "ref": null
+            },
+            {
+              "id": "ek-cert-chain",
+              "type": "string",
+              "name": "ek_cert_chain",
+              "description": "The intermediate and signing certificate chain in PEM format.",
+              "ref": null
+            },
+            {
+              "id": "ak-pub-key",
+              "type": "string",
+              "name": "ak_pub_key",
+              "description": "The AK public key in PEM format.",
+              "ref": null
+            },
+            {
+              "id": "ak-creation-data",
+              "type": "bytes",
+              "name": "ak_creation_data",
+              "description": "The AK attestation key creation data `TPM2B_CREATION_DATA` structure. See\nsection 24.1 of\nhttps://trustedcomputinggroup.org/wp-content/uploads/TCG_TPM2_r1p59_Part3_Commands_pub.pdf#page=293 protolint:disable:this MAX_LINE_LENGTH\nand section 15.2 of\nhttps://trustedcomputinggroup.org/wp-content/uploads/TCG_TPM2_r1p59_Part2_Structures_pub.pdf#page=176. protolint:disable:this MAX_LINE_LENGTH",
+              "ref": null
+            },
+            {
+              "id": "ak-attestation",
+              "type": "bytes",
+              "name": "ak_attestation",
+              "description": "The AK attestation `TPM2B_ATTEST` structure. See section 18.3 of\nhttps://trustedcomputinggroup.org/wp-content/uploads/TCG_TPM2_r1p59_Part3_Commands_pub.pdf#page=163 protolint:disable:this MAX_LINE_LENGTH\nand section 10.12.13 of\nhttps://trustedcomputinggroup.org/wp-content/uploads/TCG_TPM2_r1p59_Part2_Structures_pub.pdf#page=135. protolint:disable:this MAX_LINE_LENGTH",
+              "ref": null
+            },
+            {
+              "id": "ak-signature",
+              "type": "bytes",
+              "name": "ak_signature",
+              "description": "The AK attestation signature `TPMT_SIGNATURE` structure. See section 18.3\nof\nhttps://trustedcomputinggroup.org/wp-content/uploads/TCG_TPM2_r1p59_Part3_Commands_pub.pdf#page=163 protolint:disable:this MAX_LINE_LENGTH\nand section 11.3.4 of\nhttps://trustedcomputinggroup.org/wp-content/uploads/TCG_TPM2_r1p59_Part2_Structures_pub.pdf#page=153. protolint:disable:this MAX_LINE_LENGTH",
+              "ref": null
+            },
+            {
+              "id": "csr-signature",
+              "type": "bytes",
+              "name": "csr_signature",
+              "description": "The signature over the CSR in a `TPMT_SIGNATURE` structure. See section\n18.3 of\nhttps://trustedcomputinggroup.org/wp-content/uploads/TCG_TPM2_r1p59_Part3_Commands_pub.pdf#page=163 protolint:disable:this MAX_LINE_LENGTH\nand section 11.3.4 of\nhttps://trustedcomputinggroup.org/wp-content/uploads/TCG_TPM2_r1p59_Part2_Structures_pub.pdf#page=153. protolint:disable:this MAX_LINE_LENGTH",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-mbmspec",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 2700
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-mbmspec",
+          "kind": "message",
+          "label": "gnsi.certz.v1.MBMSpec",
+          "description": "Measured Boot Manifest specification.\nFields of type bytes are byte representations of a struct; not text, not\nbase64 encoded.",
+          "sourceSymbol": "gnsi.certz.v1.MBMSpec",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L715",
+          "fields": [
+            {
+              "id": "ak-template",
+              "type": "bytes",
+              "name": "ak_template",
+              "description": "Template for an ephemeral signing key, as a `TPM2B_PUBLIC` structure. See\nsection 24.1 of\nhttps://trustedcomputinggroup.org/wp-content/uploads/TCG_TPM2_r1p59_Part3_Commands_pub.pdf#page=293 protolint:disable:this MAX_LINE_LENGTH\nand section 12.2.5 of\nhttps://trustedcomputinggroup.org/wp-content/uploads/TCG_TPM2_r1p59_Part2_Structures_pub.pdf#page=160. protolint:disable:this MAX_LINE_LENGTH",
+              "ref": null
+            },
+            {
+              "id": "ak-nonce",
+              "type": "bytes",
+              "name": "ak_nonce",
+              "description": "Random nonce used to prevent replay attacks.",
+              "ref": null
+            },
+            {
+              "id": "selection",
+              "type": "bytes",
+              "name": "selection",
+              "description": "Measurement selection `TPML_PCR_SELECTION` structure. See section 24.1 of\nhttps://trustedcomputinggroup.org/wp-content/uploads/TCG_TPM2_r1p59_Part3_Commands_pub.pdf#page=293 protolint:disable:this MAX_LINE_LENGTH\nand section 10.9.7 of\nhttps://trustedcomputinggroup.org/wp-content/uploads/TCG_TPM2_r1p59_Part2_Structures_pub.pdf#page=125. protolint:disable:this MAX_LINE_LENGTH",
+              "ref": null
+            },
+            {
+              "id": "nonce",
+              "type": "bytes",
+              "name": "nonce",
+              "description": "Random nonce used to prevent replay attacks.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-reference-integrity-data",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 2700
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-reference-integrity-data",
+          "kind": "message",
+          "label": "gnsi.certz.v1.ReferenceIntegrityData",
+          "description": "See the TCG Reference Integrity Manifest (RIM) Information Model.",
+          "sourceSymbol": "gnsi.certz.v1.ReferenceIntegrityData",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L702",
+          "fields": [
+            {
+              "id": "rot-id",
+              "type": "string",
+              "name": "rot_id",
+              "description": "Identifies the Root of Trust component (e.g. line card, etc).",
+              "ref": null
+            },
+            {
+              "id": "mbm",
+              "type": "MBMData",
+              "name": "mbm",
+              "ref": "gnsi-certz-v1-mbmdata",
+              "group": "oneof type"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-reference-integrity-spec",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 2820
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-reference-integrity-spec",
+          "kind": "message",
+          "label": "gnsi.certz.v1.ReferenceIntegritySpec",
+          "description": "See the TCG Reference Integrity Manifest (RIM) Information Model.",
+          "sourceSymbol": "gnsi.certz.v1.ReferenceIntegritySpec",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L691",
+          "fields": [
+            {
+              "id": "rot-id",
+              "type": "string",
+              "name": "rot_id",
+              "description": "Identifies the Root of Trust component (e.g. line card, etc).",
+              "ref": null
+            },
+            {
+              "id": "mbm",
+              "type": "MBMSpec",
+              "name": "mbm",
+              "ref": "gnsi-certz-v1-mbmspec",
+              "group": "oneof type"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-rotate-certificate-request",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 2820
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-rotate-certificate-request",
+          "kind": "message",
+          "label": "gnsi.certz.v1.RotateCertificateRequest",
+          "description": "Request messages to rotate existing certificates on the target.",
+          "sourceSymbol": "gnsi.certz.v1.RotateCertificateRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L291",
+          "fields": [
+            {
+              "id": "force-overwrite",
+              "type": "bool",
+              "name": "force_overwrite",
+              "description": "If set to `true` the requested operation will succeed even if the\n`version` is already in use (is not unique).\nIf set to `false` the requested operation will fail and the streaming RPC\nwill be closed with the `AlreadyExists` error if the `version` is already\nin use (is not unique).\nIt is a no-op for the `finalize_rotation` request.",
+              "ref": null
+            },
+            {
+              "id": "ssl-profile-id",
+              "type": "string",
+              "name": "ssl_profile_id",
+              "description": "An identifier for the specific SSL profile (collection of\ncerts/bundles/CRLs) which is being rotated through this stream.\nLeaving this field blank will result in an InvalidArgument error\nbeing returned to the client.",
+              "ref": null
+            },
+            {
+              "id": "generate-csr",
+              "type": "GenerateCSRRequest",
+              "name": "generate_csr",
+              "ref": "gnsi-certz-v1-generate-csrrequest",
+              "group": "oneof rotate_request"
+            },
+            {
+              "id": "certificates",
+              "type": "UploadRequest",
+              "name": "certificates",
+              "ref": "gnsi-certz-v1-upload-request",
+              "group": "oneof rotate_request"
+            },
+            {
+              "id": "finalize-rotation",
+              "type": "FinalizeRequest",
+              "name": "finalize_rotation",
+              "ref": "gnsi-certz-v1-finalize-request",
+              "group": "oneof rotate_request"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-rotate-certificate-response",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 2820
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-rotate-certificate-response",
+          "kind": "message",
+          "label": "gnsi.certz.v1.RotateCertificateResponse",
+          "description": "Response Messages from the target.",
+          "sourceSymbol": "gnsi.certz.v1.RotateCertificateResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L315",
+          "fields": [
+            {
+              "id": "generated-csr",
+              "type": "GenerateCSRResponse",
+              "name": "generated_csr",
+              "ref": "gnsi-certz-v1-generate-csrresponse",
+              "group": "oneof rotate_response"
+            },
+            {
+              "id": "certificates",
+              "type": "UploadResponse",
+              "name": "certificates",
+              "ref": "gnsi-certz-v1-upload-response",
+              "group": "oneof rotate_response"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-trust-bundle",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 2940
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-trust-bundle",
+          "kind": "message",
+          "label": "gnsi.certz.v1.TrustBundle",
+          "sourceSymbol": "gnsi.certz.v1.TrustBundle",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L464",
+          "fields": [
+            {
+              "id": "pkcs7-block",
+              "type": "string",
+              "name": "pkcs7_block",
+              "description": "A pkcs7_block will be a PKCS#7 encoded string.\nThis is a single string with many PEM encoded certificates included.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-upload-request",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 2940
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-upload-request",
+          "kind": "message",
+          "label": "gnsi.certz.v1.UploadRequest",
+          "description": "UploadRequest instructs the target to store the given entities (certificate,\nand/or trust bundle and certificate revocation list bundle).\n\nAs the target does not generate the CSR, the public/private key pair is\ngenerated externally and the target is provided with the private/public key\npair.\n\nThe trust bundle (a chain of Certificate Authority certificates) can be\nused to validate client's certificates.\nTo improve performance in the Target, certificates can be ordered.\nGroups of chained certificates should be last, where within, the root\ncertificate is the last one. E.g.:\nCertA, CertB, CertB-Root, CertC, CertC-Intermediate, CertC-Root",
+          "sourceSymbol": "gnsi.certz.v1.UploadRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L641",
+          "fields": [
+            {
+              "id": "entities",
+              "type": "repeated Entity",
+              "name": "entities",
+              "ref": "gnsi-certz-v1-entity"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-upload-response",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 2940
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-upload-response",
+          "kind": "message",
+          "label": "gnsi.certz.v1.UploadResponse",
+          "sourceSymbol": "gnsi.certz.v1.UploadResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L645",
+          "fields": []
+        }
+      },
+      {
+        "id": "gnsi-certz-v1-v3-extension-san",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 3060
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-certz-v1-v3-extension-san",
+          "kind": "message",
+          "label": "gnsi.certz.v1.V3ExtensionSAN",
+          "description": "A message type specifying the Subject Alternative Name for\nuse as an x509 certificate extension",
+          "sourceSymbol": "gnsi.certz.v1.V3ExtensionSAN",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/certz/certz.proto#L402",
+          "fields": [
+            {
+              "id": "dns",
+              "type": "repeated string",
+              "name": "dns",
+              "description": "DNS names for use in SAN",
+              "ref": null
+            },
+            {
+              "id": "emails",
+              "type": "repeated string",
+              "name": "emails",
+              "description": "Email addresses for use in SAN",
+              "ref": null
+            },
+            {
+              "id": "ips",
+              "type": "repeated string",
+              "name": "ips",
+              "description": "IP addresses for use in SAN",
+              "ref": null
+            },
+            {
+              "id": "uris",
+              "type": "repeated string",
+              "name": "uris",
+              "description": "protolint:disable:next REPEATED_FIELD_NAMES_PLURALIZED",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-account-credentials",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 3060
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-account-credentials",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.AccountCredentials",
+          "description": "AuthorizedKey is an SSH key/identity. The basic OpenSSH format follows:\necdsa-sha2-nistp521 AAAkeystuffhere chuck@chuckfinley.org\nkey_type            authorized_key  description",
+          "sourceSymbol": "gnsi.credentialz.v1.AccountCredentials",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L450",
+          "fields": [
+            {
+              "id": "account",
+              "type": "string",
+              "name": "account",
+              "description": "The system role account name (e.g. root). This account must exist.",
+              "ref": null
+            },
+            {
+              "id": "authorized-keys",
+              "type": "repeated AuthorizedKey",
+              "name": "authorized_keys",
+              "description": "`authorized_keys` specifies zero or more SSH keys that are permitted for\nthe system role.\nIf zero SSH keys are specified, currently configured SSH keys for the user\nwill be cleared from configuration.",
+              "ref": "gnsi-credentialz-v1-account-credentials-authorized-key"
+            },
+            {
+              "id": "version",
+              "type": "string",
+              "name": "version",
+              "description": "`version` contains versioning information that is controlled by\nthe credential manager and reported as-is by the telemetry reporting system\n(ie, transparent to the device credential service).  Credential managers\nshould choose version strings as discrete as possible to ease alert\ngeneration.\nAlso, this version string must be persisted by the device for preservation\nacross system reboots / cold-starts.",
+              "ref": null
+            },
+            {
+              "id": "created-on",
+              "type": "uint64",
+              "name": "created_on",
+              "description": "`created_on` contains information when the credentials were created.\nThis information is controlled by the credential manager and reported as-is\nby the telemetry reporting system (ie, transparent to the device credential\nservice).  Credential managers should use the timestamp of the moment when\ncredential was created, not the time when the credential is pushed to\na particular device).\nAlso, this timestamp must be persisted by the device for preservation\nacross system reboots / cold-starts.\n`created_on` is a timestamp: the number of seconds since\nJanuary 1st, 1970 00:00:00 GMT, a.k.a. unix epoch.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-account-credentials-authorized-key",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 3060
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-account-credentials-authorized-key",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.AccountCredentials.AuthorizedKey",
+          "sourceSymbol": "gnsi.credentialz.v1.AccountCredentials.AuthorizedKey",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L451",
+          "fields": [
+            {
+              "id": "authorized-key",
+              "type": "bytes",
+              "name": "authorized_key",
+              "description": "Authorized key, in base64 string format (the second word of the OpenSSH\nformat, i.e. `AAAkeystuffhere` in the above example). This field is\nmandatory.",
+              "ref": null
+            },
+            {
+              "id": "options",
+              "type": "repeated Option",
+              "name": "options",
+              "description": "Options specified for this authorized key.\nOptions are optional.",
+              "ref": "gnsi-credentialz-v1-option"
+            },
+            {
+              "id": "key-type",
+              "type": "KeyType",
+              "name": "key_type",
+              "description": "Key algorithm, this is a mandatory field.",
+              "ref": "gnsi-credentialz-v1-key-type"
+            },
+            {
+              "id": "description",
+              "type": "string",
+              "name": "description",
+              "description": "An optional description of the key.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-allowed-authentication-request",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 3180
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-allowed-authentication-request",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.AllowedAuthenticationRequest",
+          "description": "List of allowable authentication types such as Pubkey or Password.",
+          "sourceSymbol": "gnsi.credentialz.v1.AllowedAuthenticationRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L758",
+          "fields": [
+            {
+              "id": "authentication-types",
+              "type": "repeated AuthenticationType",
+              "name": "authentication_types",
+              "ref": "gnsi-credentialz-v1-authentication-type"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-allowed-authentication-response",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 3180
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-allowed-authentication-response",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.AllowedAuthenticationResponse",
+          "sourceSymbol": "gnsi.credentialz.v1.AllowedAuthenticationResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L762",
+          "fields": []
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-authentication-type",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 3180
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-authentication-type",
+          "kind": "enum",
+          "label": "gnsi.credentialz.v1.AuthenticationType",
+          "sourceSymbol": "gnsi.credentialz.v1.AuthenticationType",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L663",
+          "fields": [
+            {
+              "id": "authentication-type-unspecified",
+              "type": "0",
+              "name": "AUTHENTICATION_TYPE_UNSPECIFIED",
+              "ref": null
+            },
+            {
+              "id": "authentication-type-password",
+              "type": "1",
+              "name": "AUTHENTICATION_TYPE_PASSWORD",
+              "ref": null
+            },
+            {
+              "id": "authentication-type-pubkey",
+              "type": "2",
+              "name": "AUTHENTICATION_TYPE_PUBKEY",
+              "ref": null
+            },
+            {
+              "id": "authentication-type-kbdinteractive",
+              "type": "3",
+              "name": "AUTHENTICATION_TYPE_KBDINTERACTIVE",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-authorized-keys-request",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 3300
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-authorized-keys-request",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.AuthorizedKeysRequest",
+          "sourceSymbol": "gnsi.credentialz.v1.AuthorizedKeysRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L261",
+          "fields": [
+            {
+              "id": "credentials",
+              "type": "repeated AccountCredentials",
+              "name": "credentials",
+              "description": "A list of credentials that are to be accepted on the SSH service on\nthe network element.\nMultiple credentials MAY be specified to allow for multiple\nsystem roles, or specific user restrictions to be described.",
+              "ref": "gnsi-credentialz-v1-account-credentials"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-authorized-keys-response",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 3300
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-authorized-keys-response",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.AuthorizedKeysResponse",
+          "sourceSymbol": "gnsi.credentialz.v1.AuthorizedKeysResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L493",
+          "fields": []
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-authorized-principal-check-request",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 3300
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-authorized-principal-check-request",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.AuthorizedPrincipalCheckRequest",
+          "description": "TOOL_UNSPECIFIED instructs removal of any previously configured authorized\nprincipals command from configuration",
+          "sourceSymbol": "gnsi.credentialz.v1.AuthorizedPrincipalCheckRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L701",
+          "fields": [
+            {
+              "id": "tool",
+              "type": "Tool",
+              "name": "tool",
+              "ref": "gnsi-credentialz-v1-authorized-principal-check-request-tool"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-authorized-principal-check-request-tool",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 3420
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-authorized-principal-check-request-tool",
+          "kind": "enum",
+          "label": "gnsi.credentialz.v1.AuthorizedPrincipalCheckRequest.Tool",
+          "sourceSymbol": "gnsi.credentialz.v1.AuthorizedPrincipalCheckRequest.Tool",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L702",
+          "fields": [
+            {
+              "id": "tool-unspecified",
+              "type": "0",
+              "name": "TOOL_UNSPECIFIED",
+              "ref": null
+            },
+            {
+              "id": "tool-hiba-default",
+              "type": "1",
+              "name": "TOOL_HIBA_DEFAULT",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-authorized-principal-check-response",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 3420
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-authorized-principal-check-response",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.AuthorizedPrincipalCheckResponse",
+          "sourceSymbol": "gnsi.credentialz.v1.AuthorizedPrincipalCheckResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L709",
+          "fields": []
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-authorized-users-request",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 3420
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-authorized-users-request",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.AuthorizedUsersRequest",
+          "sourceSymbol": "gnsi.credentialz.v1.AuthorizedUsersRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L496",
+          "fields": [
+            {
+              "id": "policies",
+              "type": "repeated UserPolicy",
+              "name": "policies",
+              "description": "A list of policies that are to be applied on the SSH service on\nthe network element.\nMultiple policies MAY be specified to allow for multiple\nsystem roles, or specific user restrictions to be described.",
+              "ref": "gnsi-credentialz-v1-user-policy"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-authorized-users-response",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 3540
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-authorized-users-response",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.AuthorizedUsersResponse",
+          "sourceSymbol": "gnsi.credentialz.v1.AuthorizedUsersResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L548",
+          "fields": []
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-can-generate-key-request",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 3540
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-can-generate-key-request",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.CanGenerateKeyRequest",
+          "description": "A request to ask the target if it can generate key pairs",
+          "sourceSymbol": "gnsi.credentialz.v1.CanGenerateKeyRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L644",
+          "fields": [
+            {
+              "id": "key-params",
+              "type": "KeyGen",
+              "name": "key_params",
+              "ref": "gnsi-credentialz-v1-key-gen"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-can-generate-key-response",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 3540
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-can-generate-key-response",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.CanGenerateKeyResponse",
+          "description": "Response from the target whether it can generate the key pairs\nfor the given key specification",
+          "sourceSymbol": "gnsi.credentialz.v1.CanGenerateKeyResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L650",
+          "fields": [
+            {
+              "id": "can-generate",
+              "type": "bool",
+              "name": "can_generate",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-ca-public-key-request",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 3660
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-ca-public-key-request",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.CaPublicKeyRequest",
+          "sourceSymbol": "gnsi.credentialz.v1.CaPublicKeyRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L670",
+          "fields": [
+            {
+              "id": "ssh-ca-public-keys",
+              "type": "repeated PublicKey",
+              "name": "ssh_ca_public_keys",
+              "description": "Certificate Authority public keys to be used to verify certificates\npresented by clients during connection establishment.\nOpenSSH-formatted.",
+              "ref": "gnsi-credentialz-v1-public-key"
+            },
+            {
+              "id": "version",
+              "type": "string",
+              "name": "version",
+              "description": "`version` contains versioning information that is controlled by\nthe credential manager and reported as-is by the telemetry reporting system\n(ie, transparent to the device credential service).  Credential managers\nshould choose version strings as discrete as possible to ease alert\ngeneration.\nAlso, this version string must be persisted by\nthe device for preservation across system reboots / cold-starts.",
+              "ref": null
+            },
+            {
+              "id": "created-on",
+              "type": "uint64",
+              "name": "created_on",
+              "description": "`created_on` contains information when the credentials were created.\nThis information is controlled by the credential manager and reported as-is\nby the telemetry reporting system (ie, transparent to the device credential\nservice).  Credential managers should use the timestamp of the moment when\ncredential was created, not the time when the credential is pushed to\na particular device).\nAlso, this timestamp must be persisted by the device for preservation\nacross system reboots / cold-starts.\n`created_on` is a timestamp: the number of seconds since\nJanuary 1st, 1970 00:00:00 GMT, a.k.a. unix epoch.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-ca-public-key-response",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 3660
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-ca-public-key-response",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.CaPublicKeyResponse",
+          "sourceSymbol": "gnsi.credentialz.v1.CaPublicKeyResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L696",
+          "fields": []
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-finalize-request",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 3660
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-finalize-request",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.FinalizeRequest",
+          "sourceSymbol": "gnsi.credentialz.v1.FinalizeRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L800",
+          "fields": []
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-generate-keys-request",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 3780
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-generate-keys-request",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.GenerateKeysRequest",
+          "description": "A request to generate a list of public/private key pairs based on the given\nkey specification and return the list of generated public keys back.\nAny existing host keys will be rotated with the newly generated keys and\nadded to config.",
+          "sourceSymbol": "gnsi.credentialz.v1.GenerateKeysRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L727",
+          "fields": [
+            {
+              "id": "key-params",
+              "type": "repeated KeyGen",
+              "name": "key_params",
+              "ref": "gnsi-credentialz-v1-key-gen"
+            },
+            {
+              "id": "version",
+              "type": "string",
+              "name": "version",
+              "description": "`version` contains versioning information that is controlled by\nthe credential manager and reported as-is by the telemetry reporting system\n(ie, transparent to the device credential service).  Credential managers\nshould choose version strings as discrete as possible to ease alert\ngeneration (eg, for credentials sourced from a bundle, the timestamp of\nthe bundle should be used but not the time when the credential is pushed to\na particular switch).  Also, such version strings should be persisted by\nthe devices onto non-volatile memory for preservation across system\nreboots.",
+              "ref": null
+            },
+            {
+              "id": "created-on",
+              "type": "uint64",
+              "name": "created_on",
+              "description": "`created_on` contains information when the credentials were created.\nThis information is controlled by the credential manager and reported as-is\nby the telemetry reporting system (ie, transparent to the device credential\nservice).  Credential managers should use the timestamp of the moment when\ncredential was created, not the time when the credential is pushed to\na particular switch).\nAlso, this timestamp should be persisted by the devices onto non-volatile\nmemory for preservation across system reboots.\n`created_on` is a timestamp: the number of seconds since\nJanuary 1st, 1970 00:00:00 GMT.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-generate-keys-response",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 3780
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-generate-keys-response",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.GenerateKeysResponse",
+          "description": "Response from the target which has the list of public keys.",
+          "sourceSymbol": "gnsi.credentialz.v1.GenerateKeysResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L753",
+          "fields": [
+            {
+              "id": "public-keys",
+              "type": "repeated PublicKey",
+              "name": "public_keys",
+              "ref": "gnsi-credentialz-v1-public-key"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-get-public-keys-request",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 3780
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-get-public-keys-request",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.GetPublicKeysRequest",
+          "sourceSymbol": "gnsi.credentialz.v1.GetPublicKeysRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L803",
+          "fields": []
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-get-public-keys-response",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 3900
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-get-public-keys-response",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.GetPublicKeysResponse",
+          "sourceSymbol": "gnsi.credentialz.v1.GetPublicKeysResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L806",
+          "fields": [
+            {
+              "id": "public-keys",
+              "type": "repeated PublicKey",
+              "name": "public_keys",
+              "description": "Return all currently configured keys on host.",
+              "ref": "gnsi-credentialz-v1-public-key"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-glome-request",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 3900
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-glome-request",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.GlomeRequest",
+          "description": "Message setting glome parameters.",
+          "sourceSymbol": "gnsi.credentialz.v1.GlomeRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L713",
+          "fields": [
+            {
+              "id": "enabled",
+              "type": "bool",
+              "name": "enabled",
+              "ref": null
+            },
+            {
+              "id": "key",
+              "type": "string",
+              "name": "key",
+              "ref": null
+            },
+            {
+              "id": "key-version",
+              "type": "int32",
+              "name": "key_version",
+              "ref": null
+            },
+            {
+              "id": "url-prefix",
+              "type": "string",
+              "name": "url_prefix",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-glome-response",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 3900
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-glome-response",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.GlomeResponse",
+          "sourceSymbol": "gnsi.credentialz.v1.GlomeResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L720",
+          "fields": []
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-key-gen",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 4020
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-key-gen",
+          "kind": "enum",
+          "label": "gnsi.credentialz.v1.KeyGen",
+          "description": "KeyGen specifies the valid types of keys and their lengths that\ncan be used.",
+          "sourceSymbol": "gnsi.credentialz.v1.KeyGen",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L630",
+          "fields": [
+            {
+              "id": "key-gen-ssh-key-unspecified",
+              "type": "0",
+              "name": "KEY_GEN_SSH_KEY_UNSPECIFIED",
+              "ref": null
+            },
+            {
+              "id": "key-gen-ssh-key-type-rsa-2048",
+              "type": "1",
+              "name": "KEY_GEN_SSH_KEY_TYPE_RSA_2048",
+              "ref": null
+            },
+            {
+              "id": "key-gen-ssh-key-type-ecdsa-p-256",
+              "type": "2",
+              "name": "KEY_GEN_SSH_KEY_TYPE_ECDSA_P_256",
+              "ref": null
+            },
+            {
+              "id": "key-gen-ssh-key-type-ecdsa-p-521",
+              "type": "3",
+              "name": "KEY_GEN_SSH_KEY_TYPE_ECDSA_P_521",
+              "ref": null
+            },
+            {
+              "id": "key-gen-ssh-key-type-eddsa-ed25519",
+              "type": "4",
+              "name": "KEY_GEN_SSH_KEY_TYPE_EDDSA_ED25519",
+              "ref": null
+            },
+            {
+              "id": "key-gen-ssh-key-type-rsa-4096",
+              "type": "5",
+              "name": "KEY_GEN_SSH_KEY_TYPE_RSA_4096",
+              "ref": null
+            },
+            {
+              "id": "key-gen-ssh-key-type-rsa-3072",
+              "type": "6",
+              "name": "KEY_GEN_SSH_KEY_TYPE_RSA_3072",
+              "ref": null
+            },
+            {
+              "id": "key-gen-ssh-key-type-ecdsa-p-384",
+              "type": "7",
+              "name": "KEY_GEN_SSH_KEY_TYPE_ECDSA_P_384",
+              "ref": null
+            },
+            {
+              "id": "key-gen-ssh-key-type-mldsa44-ed25519",
+              "type": "8",
+              "name": "KEY_GEN_SSH_KEY_TYPE_MLDSA44_ED25519",
+              "ref": null
+            },
+            {
+              "id": "key-gen-ssh-key-type-mldsa87-p384",
+              "type": "9",
+              "name": "KEY_GEN_SSH_KEY_TYPE_MLDSA87_P384",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-key-type",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 4020
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-key-type",
+          "kind": "enum",
+          "label": "gnsi.credentialz.v1.KeyType",
+          "description": "Key encryption type.",
+          "sourceSymbol": "gnsi.credentialz.v1.KeyType",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L434",
+          "fields": [
+            {
+              "id": "key-type-unspecified",
+              "type": "0",
+              "name": "KEY_TYPE_UNSPECIFIED",
+              "ref": null
+            },
+            {
+              "id": "key-type-ecdsa-p-256",
+              "type": "1",
+              "name": "KEY_TYPE_ECDSA_P_256",
+              "ref": null
+            },
+            {
+              "id": "key-type-ecdsa-p-521",
+              "type": "2",
+              "name": "KEY_TYPE_ECDSA_P_521",
+              "ref": null
+            },
+            {
+              "id": "key-type-ed25519",
+              "type": "3",
+              "name": "KEY_TYPE_ED25519",
+              "ref": null
+            },
+            {
+              "id": "key-type-rsa-2048",
+              "type": "4",
+              "name": "KEY_TYPE_RSA_2048",
+              "ref": null
+            },
+            {
+              "id": "key-type-rsa-4096",
+              "type": "5",
+              "name": "KEY_TYPE_RSA_4096",
+              "ref": null
+            },
+            {
+              "id": "key-type-rsa-3072",
+              "type": "6",
+              "name": "KEY_TYPE_RSA_3072",
+              "ref": null
+            },
+            {
+              "id": "key-type-ecdsa-p-384",
+              "type": "7",
+              "name": "KEY_TYPE_ECDSA_P_384",
+              "ref": null
+            },
+            {
+              "id": "key-type-mldsa44-ed25519",
+              "type": "8",
+              "name": "KEY_TYPE_MLDSA44_ED25519",
+              "ref": null
+            },
+            {
+              "id": "key-type-mldsa87-p384",
+              "type": "9",
+              "name": "KEY_TYPE_MLDSA87_P384",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-option",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 4020
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-option",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.Option",
+          "sourceSymbol": "gnsi.credentialz.v1.Option",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L269",
+          "fields": [
+            {
+              "id": "name",
+              "type": "string",
+              "name": "name",
+              "ref": null,
+              "group": "oneof key"
+            },
+            {
+              "id": "id",
+              "type": "StandardOption",
+              "name": "id",
+              "ref": "gnsi-credentialz-v1-option-standard-option",
+              "group": "oneof key"
+            },
+            {
+              "id": "value",
+              "type": "string",
+              "name": "value",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-option-standard-option",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 4140
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-option-standard-option",
+          "kind": "enum",
+          "label": "gnsi.credentialz.v1.Option.StandardOption",
+          "description": "An option that is specified for an authorized user, key entry, or\nauthorized principal tool.\nFor example, for OpenSSH, an entry can have an option\n`from=\"*.sales.example.net,!pc.sales.example.net\"`\nFor such option the `key.id` would be `FROM` (6) while the `value`\nwould be `*.sales.example.net,!pc.sales.example.net`.\n\nIf a specified option is unknown then the whole request should be rejected.",
+          "sourceSymbol": "gnsi.credentialz.v1.Option.StandardOption",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L278",
+          "fields": [
+            {
+              "id": "standard-option-unspecified",
+              "type": "0",
+              "name": "STANDARD_OPTION_UNSPECIFIED",
+              "ref": null
+            },
+            {
+              "id": "standard-option-agent-forwarding",
+              "type": "1",
+              "name": "STANDARD_OPTION_AGENT_FORWARDING",
+              "description": "Enable authentication agent forwarding previously disabled by the\nrestrict option.",
+              "ref": null
+            },
+            {
+              "id": "standard-option-cert-authority",
+              "type": "2",
+              "name": "STANDARD_OPTION_CERT_AUTHORITY",
+              "description": "Certificates may encode access restrictions similar to these key options.\nIf both certificate restrictions and key options are present, the most\nrestrictive union of the two is applied.",
+              "ref": null
+            },
+            {
+              "id": "standard-option-command",
+              "type": "3",
+              "name": "STANDARD_OPTION_COMMAND",
+              "description": "If a command is specified and a forced-command is embedded in a\ncertificate used for authentication, then the certificate will be\naccepted only if the two commands are identical.",
+              "ref": null
+            },
+            {
+              "id": "standard-option-environment",
+              "type": "4",
+              "name": "STANDARD_OPTION_ENVIRONMENT",
+              "description": "Specifies that the string is to be added to the environment when logging\nin using this key.  Environment variables set this way override other\ndefault environment values.  Multiple options of this type are\npermitted. Environment processing is disabled by default and is\ncontrolled via the PermitUserEnvironment option.",
+              "ref": null
+            },
+            {
+              "id": "standard-option-expiry-time",
+              "type": "5",
+              "name": "STANDARD_OPTION_EXPIRY_TIME",
+              "description": "Specifies a time after which the key will not be accepted.  The time may\nbe specified as a YYYYMMDD date or a YYYYMMDDHHMM[SS] time in the system\ntime-zone.",
+              "ref": null
+            },
+            {
+              "id": "standard-option-from",
+              "type": "6",
+              "name": "STANDARD_OPTION_FROM",
+              "description": "The purpose of this option is to optionally increase security: public key\nauthentication by itself does not trust the network or name servers or\nanything (but the key); however, if somebody somehow steals the key, the\nkey permits an intruder to log in from anywhere in the world.  This\nadditional option makes using a stolen key more difficult (name servers\nand/or routers would have to be compromised in addition to just the key).",
+              "ref": null
+            },
+            {
+              "id": "standard-option-no-agent-forwarding",
+              "type": "7",
+              "name": "STANDARD_OPTION_NO_AGENT_FORWARDING",
+              "description": "Forbids authentication agent forwarding when this key is used for\nauthentication.",
+              "ref": null
+            },
+            {
+              "id": "standard-option-no-port-forwarding",
+              "type": "8",
+              "name": "STANDARD_OPTION_NO_PORT_FORWARDING",
+              "description": "Forbids TCP forwarding when this key is used for authentication.  Any\nport forward requests by the client will return an error.  This might be\nused, e.g. in connection with the command option.",
+              "ref": null
+            },
+            {
+              "id": "standard-option-no-pty",
+              "type": "9",
+              "name": "STANDARD_OPTION_NO_PTY",
+              "description": "Prevents tty allocation (a request to allocate a pty will fail).",
+              "ref": null
+            },
+            {
+              "id": "standard-option-no-user-rc",
+              "type": "10",
+              "name": "STANDARD_OPTION_NO_USER_RC",
+              "description": "Disables execution of ~/.ssh/rc.",
+              "ref": null
+            },
+            {
+              "id": "standard-option-no-x11-forwarding",
+              "type": "11",
+              "name": "STANDARD_OPTION_NO_X11_FORWARDING",
+              "description": "Forbids X11 forwarding when this key is used for authentication.  Any\nX11 forward requests by the client will return an error.",
+              "ref": null
+            },
+            {
+              "id": "standard-option-permitlisten",
+              "type": "12",
+              "name": "STANDARD_OPTION_PERMITLISTEN",
+              "description": "Limit remote port forwarding with the ssh(1) -R option such that it may\nonly listen on the specified host (optional) and port.  IPv6 addresses\ncan be specified by enclosing the address in square brackets.  Multiple\npermitlisten options may be applied separated by commas.  Hostnames may\ninclude wildcards as described in the PATTERNS section in ssh_config(5).\nA port specification of * matches any port. Note that the setting of\nGatewayPorts may further restrict listen addresses.  Note that ssh(1)\nwill send a hostname of “localhost” if a listen host was not specified\nwhen the forwarding was requested, and that this name is treated\ndifferently to the explicit localhost addresses “127.0.0.1” and “::1”.",
+              "ref": null
+            },
+            {
+              "id": "standard-option-permitopen",
+              "type": "13",
+              "name": "STANDARD_OPTION_PERMITOPEN",
+              "description": "Limit local port forwarding with the ssh(1) -L option such that it may\nonly connect to the specified host and port.  IPv6 addresses can be\nspecified by enclosing the address in square brackets.  Multiple\npermitopen options may be applied separated by commas.  No pattern\nmatching or name lookup is performed on the specified hostnames, they\nmust be literal host names and/or addresses.  A port specification of *\nmatches any port.",
+              "ref": null
+            },
+            {
+              "id": "standard-option-port-forwarding",
+              "type": "14",
+              "name": "STANDARD_OPTION_PORT_FORWARDING",
+              "description": "Enable port forwarding previously disabled by the restrict option.",
+              "ref": null
+            },
+            {
+              "id": "standard-option-principals",
+              "type": "15",
+              "name": "STANDARD_OPTION_PRINCIPALS",
+              "description": "On a cert-authority line, specifies allowed principals for certificate\nauthentication as a comma-separated list.  At least one name from the\nlist must appear in the certificate's list of principals for the\ncertificate to be accepted. This option is ignored for keys that are not\nmarked as trusted certificate signers using the cert-authority option.",
+              "ref": null
+            },
+            {
+              "id": "standard-option-pty",
+              "type": "16",
+              "name": "STANDARD_OPTION_PTY",
+              "description": "Permits tty allocation previously disabled by the restrict option.",
+              "ref": null
+            },
+            {
+              "id": "standard-option-no-touch-required",
+              "type": "17",
+              "name": "STANDARD_OPTION_NO_TOUCH_REQUIRED",
+              "description": "Do not require demonstration of user presence for signatures made using\nthis key. This option only makes sense for the FIDO authenticator\nalgorithms ecdsa-sk and ed25519-sk.",
+              "ref": null
+            },
+            {
+              "id": "standard-option-verify-required",
+              "type": "18",
+              "name": "STANDARD_OPTION_VERIFY_REQUIRED",
+              "description": "Require that signatures made using this key attest that they verified\nthe user, e.g. via a PIN.  This option only makes sense for the FIDO\nauthenticator algorithms ecdsa-sk and ed25519-sk.",
+              "ref": null
+            },
+            {
+              "id": "standard-option-restrict",
+              "type": "19",
+              "name": "STANDARD_OPTION_RESTRICT",
+              "description": "Enable all restrictions, i.e. disable port, agent and X11 forwarding, as\nwell as disabling PTY allocation and execution of ~/.ssh/rc.  If any\nfuture restriction capabilities are added to authorized_keys files they\nwill be included in this set.",
+              "ref": null
+            },
+            {
+              "id": "standard-option-tunnel",
+              "type": "20",
+              "name": "STANDARD_OPTION_TUNNEL",
+              "description": "Force a tun(4) device on the server.  Without this option, the next\navailable device will be used if the client requests a tunnel.",
+              "ref": null
+            },
+            {
+              "id": "standard-option-user-rc",
+              "type": "21",
+              "name": "STANDARD_OPTION_USER_RC",
+              "description": "Enables execution of ~/.ssh/rc previously disabled by the restrict\noption.",
+              "ref": null
+            },
+            {
+              "id": "standard-option-x11-forwarding",
+              "type": "22",
+              "name": "STANDARD_OPTION_X11_FORWARDING",
+              "description": "Permits X11 forwarding previously disabled by the restrict option.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-password-request",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 4140
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-password-request",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.PasswordRequest",
+          "sourceSymbol": "gnsi.credentialz.v1.PasswordRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L551",
+          "fields": [
+            {
+              "id": "accounts",
+              "type": "repeated Account",
+              "name": "accounts",
+              "ref": "gnsi-credentialz-v1-password-request-account"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-password-request-account",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 4140
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-password-request-account",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.PasswordRequest.Account",
+          "sourceSymbol": "gnsi.credentialz.v1.PasswordRequest.Account",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L571",
+          "fields": [
+            {
+              "id": "account",
+              "type": "string",
+              "name": "account",
+              "description": "The system role account name (e.g. root). This account must exist.",
+              "ref": null
+            },
+            {
+              "id": "password",
+              "type": "Password",
+              "name": "password",
+              "ref": "gnsi-credentialz-v1-password-request-password"
+            },
+            {
+              "id": "version",
+              "type": "string",
+              "name": "version",
+              "description": "`version` contains versioning information that is controlled by\nthe credential manager and reported as-is by the telemetry reporting\nsystem (ie, transparent to the device credential service).  Credential\nmanagers should choose version strings as discrete as possible to ease\nalert generation.\nAlso, this version string must be persisted by the device for\npreservation across system reboots / cold-starts.",
+              "ref": null
+            },
+            {
+              "id": "created-on",
+              "type": "uint64",
+              "name": "created_on",
+              "description": "`created_on` contains information when the credentials were created.\nThis information is controlled by the credential manager and reported\nas-is by the telemetry reporting system (ie, transparent to the device\ncredential service).  Credential managers should use the timestamp of\nthe moment when credential was created, not the time when the credential\nis pushed to a particular device).\nAlso, this timestamp must be persisted by the device for preservation\nacross system reboots / cold-starts.\n`created_on` is a timestamp: the number of seconds since\nJanuary 1st, 1970 00:00:00 GMT, a.k.a. unix epoch.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-password-request-crypto-hash",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 4260
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-password-request-crypto-hash",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.PasswordRequest.CryptoHash",
+          "sourceSymbol": "gnsi.credentialz.v1.PasswordRequest.CryptoHash",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L552",
+          "fields": [
+            {
+              "id": "hash-type",
+              "type": "HashType",
+              "name": "hash_type",
+              "description": "Specifies the hash type used and value",
+              "ref": "gnsi-credentialz-v1-password-request-crypto-hash-hash-type"
+            },
+            {
+              "id": "hash-value",
+              "type": "string",
+              "name": "hash_value",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-password-request-crypto-hash-hash-type",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 4260
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-password-request-crypto-hash-hash-type",
+          "kind": "enum",
+          "label": "gnsi.credentialz.v1.PasswordRequest.CryptoHash.HashType",
+          "description": "Hash type's",
+          "sourceSymbol": "gnsi.credentialz.v1.PasswordRequest.CryptoHash.HashType",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L554",
+          "fields": [
+            {
+              "id": "hash-type-unspecified",
+              "type": "0",
+              "name": "HASH_TYPE_UNSPECIFIED",
+              "ref": null
+            },
+            {
+              "id": "hash-type-crypt-md5",
+              "type": "1",
+              "name": "HASH_TYPE_CRYPT_MD5",
+              "ref": null
+            },
+            {
+              "id": "hash-type-crypt-sha-2-512",
+              "type": "2",
+              "name": "HASH_TYPE_CRYPT_SHA_2_512",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-password-request-password",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 4260
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-password-request-password",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.PasswordRequest.Password",
+          "sourceSymbol": "gnsi.credentialz.v1.PasswordRequest.Password",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L564",
+          "fields": [
+            {
+              "id": "plaintext",
+              "type": "string",
+              "name": "plaintext",
+              "ref": null,
+              "group": "oneof value"
+            },
+            {
+              "id": "crypto-hash",
+              "type": "CryptoHash",
+              "name": "crypto_hash",
+              "ref": "gnsi-credentialz-v1-password-request-crypto-hash",
+              "group": "oneof value"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-password-response",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 4380
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-password-response",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.PasswordResponse",
+          "sourceSymbol": "gnsi.credentialz.v1.PasswordResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L598",
+          "fields": []
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-public-key",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 4380
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-public-key",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.PublicKey",
+          "sourceSymbol": "gnsi.credentialz.v1.PublicKey",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L654",
+          "fields": [
+            {
+              "id": "public-key",
+              "type": "bytes",
+              "name": "public_key",
+              "description": "OpenSSH-formatted.",
+              "ref": null
+            },
+            {
+              "id": "key-type",
+              "type": "KeyType",
+              "name": "key_type",
+              "description": "Encryption mode for entry",
+              "ref": "gnsi-credentialz-v1-key-type"
+            },
+            {
+              "id": "description",
+              "type": "string",
+              "name": "description",
+              "description": "An optional description of the key",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-rotate-account-credentials-request",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 4380
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-rotate-account-credentials-request",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.RotateAccountCredentialsRequest",
+          "sourceSymbol": "gnsi.credentialz.v1.RotateAccountCredentialsRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L233",
+          "fields": [
+            {
+              "id": "credential",
+              "type": "AuthorizedKeysRequest",
+              "name": "credential",
+              "ref": "gnsi-credentialz-v1-authorized-keys-request",
+              "group": "oneof request"
+            },
+            {
+              "id": "user",
+              "type": "AuthorizedUsersRequest",
+              "name": "user",
+              "ref": "gnsi-credentialz-v1-authorized-users-request",
+              "group": "oneof request"
+            },
+            {
+              "id": "password",
+              "type": "PasswordRequest",
+              "name": "password",
+              "ref": "gnsi-credentialz-v1-password-request",
+              "group": "oneof request"
+            },
+            {
+              "id": "finalize",
+              "type": "FinalizeRequest",
+              "name": "finalize",
+              "ref": "gnsi-credentialz-v1-finalize-request",
+              "group": "oneof request"
+            },
+            {
+              "id": "force-overwrite",
+              "type": "bool",
+              "name": "force_overwrite",
+              "description": "If set to `true` the requested operation will succeed even if the specified\n`version` or `credential` is already in use (is not unique).\nIf set to `false` the requested operation will fail and the streaming RPC\nwill be closed with the `ALREADY_EXISTS` gRPC error if the specified\nversion` is already in use (is not unique).\nIt is a no-op for the `finalize_rotation` request.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-rotate-account-credentials-response",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 4500
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-rotate-account-credentials-response",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.RotateAccountCredentialsResponse",
+          "description": "RotateAccountCredentialsResponse is the response to\nthe RotateAccountCredentials RPC.",
+          "sourceSymbol": "gnsi.credentialz.v1.RotateAccountCredentialsResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L253",
+          "fields": [
+            {
+              "id": "credential",
+              "type": "AuthorizedKeysResponse",
+              "name": "credential",
+              "ref": "gnsi-credentialz-v1-authorized-keys-response",
+              "group": "oneof response"
+            },
+            {
+              "id": "user",
+              "type": "AuthorizedUsersResponse",
+              "name": "user",
+              "ref": "gnsi-credentialz-v1-authorized-users-response",
+              "group": "oneof response"
+            },
+            {
+              "id": "password",
+              "type": "PasswordResponse",
+              "name": "password",
+              "ref": "gnsi-credentialz-v1-password-response",
+              "group": "oneof response"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-rotate-host-parameters-request",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 4500
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-rotate-host-parameters-request",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.RotateHostParametersRequest",
+          "sourceSymbol": "gnsi.credentialz.v1.RotateHostParametersRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L605",
+          "fields": [
+            {
+              "id": "ssh-ca-public-key",
+              "type": "CaPublicKeyRequest",
+              "name": "ssh_ca_public_key",
+              "ref": "gnsi-credentialz-v1-ca-public-key-request",
+              "group": "oneof request"
+            },
+            {
+              "id": "server-keys",
+              "type": "ServerKeysRequest",
+              "name": "server_keys",
+              "ref": "gnsi-credentialz-v1-server-keys-request",
+              "group": "oneof request"
+            },
+            {
+              "id": "finalize",
+              "type": "FinalizeRequest",
+              "name": "finalize",
+              "ref": "gnsi-credentialz-v1-finalize-request",
+              "group": "oneof request"
+            },
+            {
+              "id": "generate-keys",
+              "type": "GenerateKeysRequest",
+              "name": "generate_keys",
+              "ref": "gnsi-credentialz-v1-generate-keys-request",
+              "group": "oneof request"
+            },
+            {
+              "id": "authentication-allowed",
+              "type": "AllowedAuthenticationRequest",
+              "name": "authentication_allowed",
+              "ref": "gnsi-credentialz-v1-allowed-authentication-request",
+              "group": "oneof request"
+            },
+            {
+              "id": "authorized-principal-check",
+              "type": "AuthorizedPrincipalCheckRequest",
+              "name": "authorized_principal_check",
+              "ref": "gnsi-credentialz-v1-authorized-principal-check-request",
+              "group": "oneof request"
+            },
+            {
+              "id": "glome",
+              "type": "GlomeRequest",
+              "name": "glome",
+              "ref": "gnsi-credentialz-v1-glome-request",
+              "group": "oneof request"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-rotate-host-parameters-response",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 4500
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-rotate-host-parameters-response",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.RotateHostParametersResponse",
+          "sourceSymbol": "gnsi.credentialz.v1.RotateHostParametersResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L617",
+          "fields": [
+            {
+              "id": "ssh-ca-public-key",
+              "type": "CaPublicKeyResponse",
+              "name": "ssh_ca_public_key",
+              "ref": "gnsi-credentialz-v1-ca-public-key-response",
+              "group": "oneof response"
+            },
+            {
+              "id": "server-keys",
+              "type": "ServerKeysResponse",
+              "name": "server_keys",
+              "ref": "gnsi-credentialz-v1-server-keys-response",
+              "group": "oneof response"
+            },
+            {
+              "id": "generate-keys",
+              "type": "GenerateKeysResponse",
+              "name": "generate_keys",
+              "ref": "gnsi-credentialz-v1-generate-keys-response",
+              "group": "oneof response"
+            },
+            {
+              "id": "authentication-allowed",
+              "type": "AllowedAuthenticationResponse",
+              "name": "authentication_allowed",
+              "ref": "gnsi-credentialz-v1-allowed-authentication-response",
+              "group": "oneof response"
+            },
+            {
+              "id": "authorized-principal-check",
+              "type": "AuthorizedPrincipalCheckResponse",
+              "name": "authorized_principal_check",
+              "ref": "gnsi-credentialz-v1-authorized-principal-check-response",
+              "group": "oneof response"
+            },
+            {
+              "id": "glome",
+              "type": "GlomeResponse",
+              "name": "glome",
+              "ref": "gnsi-credentialz-v1-glome-response",
+              "group": "oneof response"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-server-keys-request",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 4620
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-server-keys-request",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.ServerKeysRequest",
+          "sourceSymbol": "gnsi.credentialz.v1.ServerKeysRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L765",
+          "fields": [
+            {
+              "id": "auth-artifacts",
+              "type": "repeated AuthenticationArtifacts",
+              "name": "auth_artifacts",
+              "ref": "gnsi-credentialz-v1-server-keys-request-authentication-artifacts"
+            },
+            {
+              "id": "version",
+              "type": "string",
+              "name": "version",
+              "description": "`version` contains versioning information that is controlled by\nthe credential manager and reported as-is by the telemetry reporting system\n(ie, transparent to the device credential service).  Credential managers\nshould choose version strings as discrete as possible to ease alert\ngeneration.\nAlso, this version string must be persisted by\nthe device for preservation across system reboots / cold-starts.",
+              "ref": null
+            },
+            {
+              "id": "created-on",
+              "type": "uint64",
+              "name": "created_on",
+              "description": "`created_on` contains information when the credentials were created.\nThis information is controlled by the credential manager and reported as-is\nby the telemetry reporting system (ie, transparent to the device credential\nservice).  Credential managers should use the timestamp of the moment when\ncredential was created, not the time when the credential is pushed to\na particular device).\nAlso, this timestamp must be persisted by the device for preservation\nacross system reboots / cold-starts.\n`created_on` is a timestamp: the number of seconds since\nJanuary 1st, 1970 00:00:00 GMT, a.k.a. unix epoch.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-server-keys-request-authentication-artifacts",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 4620
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-server-keys-request-authentication-artifacts",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.ServerKeysRequest.AuthenticationArtifacts",
+          "sourceSymbol": "gnsi.credentialz.v1.ServerKeysRequest.AuthenticationArtifacts",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L766",
+          "fields": [
+            {
+              "id": "private-key",
+              "type": "bytes",
+              "name": "private_key",
+              "description": "Private key to be used by the SSH server.\nOpenSSH-formatted.",
+              "ref": null
+            },
+            {
+              "id": "certificate",
+              "type": "bytes",
+              "name": "certificate",
+              "description": "SSH Certificate (server's public key signed by the Certificate Authority)\nto be used by the SSH server.\nOpenSSH-formatted.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-server-keys-response",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 4620
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-server-keys-response",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.ServerKeysResponse",
+          "sourceSymbol": "gnsi.credentialz.v1.ServerKeysResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L797",
+          "fields": []
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-user-policy",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 4740
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-user-policy",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.UserPolicy",
+          "sourceSymbol": "gnsi.credentialz.v1.UserPolicy",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L504",
+          "fields": [
+            {
+              "id": "account",
+              "type": "string",
+              "name": "account",
+              "description": "The system role account name (e.g. root). This account must exist.",
+              "ref": null
+            },
+            {
+              "id": "authorized-principals",
+              "type": "SshAuthorizedPrincipals",
+              "name": "authorized_principals",
+              "description": "Mapping of system user to authorized principals.",
+              "ref": "gnsi-credentialz-v1-user-policy-ssh-authorized-principals"
+            },
+            {
+              "id": "version",
+              "type": "string",
+              "name": "version",
+              "description": "`version` contains versioning information that is controlled by\nthe credential manager and reported as-is by the telemetry reporting system\n(ie, transparent to the device credential service).  Credential managers\nshould choose version strings as discrete as possible to ease alert\ngeneration.\nAlso, this version string must be persisted by the device for preservation\nacross system reboots / cold-starts.",
+              "ref": null
+            },
+            {
+              "id": "created-on",
+              "type": "uint64",
+              "name": "created_on",
+              "description": "`created_on` contains information when the credentials were created.\nThis information is controlled by the credential manager and reported as-is\nby the telemetry reporting system (ie, transparent to the device credential\nservice).  Credential managers should use the timestamp of the moment when\ncredential was created, not the time when the credential is pushed to\na particular device).\nAlso, this timestamp must be persisted by the device for preservation\nacross system reboots / cold-starts.\n`created_on` is a timestamp: the number of seconds since\nJanuary 1st, 1970 00:00:00 GMT, a.k.a. unix epoch.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-user-policy-ssh-authorized-principal",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 4740
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-user-policy-ssh-authorized-principal",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.UserPolicy.SshAuthorizedPrincipal",
+          "sourceSymbol": "gnsi.credentialz.v1.UserPolicy.SshAuthorizedPrincipal",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L512",
+          "fields": [
+            {
+              "id": "authorized-user",
+              "type": "string",
+              "name": "authorized_user",
+              "ref": null
+            },
+            {
+              "id": "options",
+              "type": "repeated Option",
+              "name": "options",
+              "description": "Options specified for this authorized user.",
+              "ref": "gnsi-credentialz-v1-option"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-credentialz-v1-user-policy-ssh-authorized-principals",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 4740
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-credentialz-v1-user-policy-ssh-authorized-principals",
+          "kind": "message",
+          "label": "gnsi.credentialz.v1.UserPolicy.SshAuthorizedPrincipals",
+          "sourceSymbol": "gnsi.credentialz.v1.UserPolicy.SshAuthorizedPrincipals",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/credentialz/credentialz.proto#L505",
+          "fields": [
+            {
+              "id": "authorized-principals",
+              "type": "repeated SshAuthorizedPrincipal",
+              "name": "authorized_principals",
+              "description": "List of zero or more system users to authorized principal mapping for\ncertificate authentication.\nIf no authorized principals are specified, currently configured\nauthorized principals for the user will be cleared from configuration.",
+              "ref": "gnsi-credentialz-v1-user-policy-ssh-authorized-principal"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-pathz-v1-action",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 4860
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "gnsi-pathz-v1-action",
+          "kind": "enum",
+          "label": "gnsi.pathz.v1.Action",
+          "description": "Action is the defined action for an AuthorizationPolicy.",
+          "sourceSymbol": "gnsi.pathz.v1.Action",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/pathz/pathz.proto#L269",
+          "fields": [
+            {
+              "id": "action-unspecified",
+              "type": "0",
+              "name": "ACTION_UNSPECIFIED",
+              "ref": null
+            },
+            {
+              "id": "action-deny",
+              "type": "1",
+              "name": "ACTION_DENY",
+              "ref": null
+            },
+            {
+              "id": "action-permit",
+              "type": "2",
+              "name": "ACTION_PERMIT",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-pathz-v1-authorization-policy",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 4860
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-pathz-v1-authorization-policy",
+          "kind": "message",
+          "label": "gnsi.pathz.v1.AuthorizationPolicy",
+          "description": "AuthorizationPolicy includes rules and user/group information.\nThe service which updates the policies will provide both a\ncreated_on - int64 - seconds since Jan 01 1970 00:00:00\nversion - string - unique among the implementation's policies deployed.",
+          "sourceSymbol": "gnsi.pathz.v1.AuthorizationPolicy",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/pathz/pathz.proto#L308",
+          "fields": [
+            {
+              "id": "rules",
+              "type": "repeated AuthorizationRule",
+              "name": "rules",
+              "ref": "gnsi-pathz-v1-authorization-rule"
+            },
+            {
+              "id": "groups",
+              "type": "repeated Group",
+              "name": "groups",
+              "description": "Groups of usernames collected for simplicity of policy expression.",
+              "ref": "gnsi-pathz-v1-group"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-pathz-v1-authorization-rule",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 4860
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-pathz-v1-authorization-rule",
+          "kind": "message",
+          "label": "gnsi.pathz.v1.AuthorizationRule",
+          "sourceSymbol": "gnsi.pathz.v1.AuthorizationRule",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/pathz/pathz.proto#L284",
+          "fields": [
+            {
+              "id": "id",
+              "type": "string",
+              "name": "id",
+              "description": "Policy Identifier, a unique string per policy/rule, eg: uuid.",
+              "ref": null
+            },
+            {
+              "id": "user",
+              "type": "string",
+              "name": "user",
+              "ref": null,
+              "group": "oneof principal"
+            },
+            {
+              "id": "group",
+              "type": "string",
+              "name": "group",
+              "ref": null,
+              "group": "oneof principal"
+            },
+            {
+              "id": "path",
+              "type": "gnmi.Path",
+              "name": "path",
+              "description": "Path is the request path, longest prefix (by path elements from left\nto right).",
+              "ref": "external-gnmi-path"
+            },
+            {
+              "id": "action",
+              "type": "Action",
+              "name": "action",
+              "description": "Permit or deny the user/group access to the path specified.",
+              "ref": "gnsi-pathz-v1-action"
+            },
+            {
+              "id": "mode",
+              "type": "Mode",
+              "name": "mode",
+              "description": "Permit Read or Write access to the path specified.",
+              "ref": "gnsi-pathz-v1-mode"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-pathz-v1-finalize-request",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 4980
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-pathz-v1-finalize-request",
+          "kind": "message",
+          "label": "gnsi.pathz.v1.FinalizeRequest",
+          "description": "A Finalize message is sent to the target to confirm the rotation of\nthe OpenConfig gNMI Path-based Authorization Policy and that it should not be\nrolled back when the RPC concludes.\nNote that the OpenConfig gNMI Path-based Authorization Policy change is\nconsidered rolled back by the target if the target returns an error as\nresponse to the Finalize message.",
+          "sourceSymbol": "gnsi.pathz.v1.FinalizeRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/pathz/pathz.proto#L144",
+          "fields": []
+        }
+      },
+      {
+        "id": "gnsi-pathz-v1-get-request",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 4980
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-pathz-v1-get-request",
+          "kind": "message",
+          "label": "gnsi.pathz.v1.GetRequest",
+          "description": "GetRequest specifies which instance of the OpenConfig gNMI Path-based\nAuthorization Policy is to be returned to the caller.",
+          "sourceSymbol": "gnsi.pathz.v1.GetRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/pathz/pathz.proto#L222",
+          "fields": [
+            {
+              "id": "policy-instance",
+              "type": "PolicyInstance",
+              "name": "policy_instance",
+              "description": "The instance of the OpenConfig gNMI Path-based Authorization Policy to be\nreturned to the caller.",
+              "ref": "gnsi-pathz-v1-policy-instance"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-pathz-v1-get-response",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 4980
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-pathz-v1-get-response",
+          "kind": "message",
+          "label": "gnsi.pathz.v1.GetResponse",
+          "description": "GetResponse returns the requested instance of the OpenConfig gNMI Path-based\nAuthorization Policy together with `version` and `created_on` information.",
+          "sourceSymbol": "gnsi.pathz.v1.GetResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/pathz/pathz.proto#L230",
+          "fields": [
+            {
+              "id": "version",
+              "type": "string",
+              "name": "version",
+              "description": "`version` contains versioning information that is controlled by\nthe policy manager and reported as-is by the telemetry reporting system\n(ie, transparent to the target policy management service). Policy managers\nshould choose version strings as discrete as possible to ease alert\ngeneration.\nAlso, this version string must be persisted by\nthe device for preservation across system reboots / cold-starts.",
+              "ref": null
+            },
+            {
+              "id": "created-on",
+              "type": "uint64",
+              "name": "created_on",
+              "description": "`created_on` contains information when the policy was created.\nThis information is controlled by the policy manager and reported as-is\nby the telemetry reporting system (ie, transparent to the device policy\nmanagement service). Policy manager should use the timestamp of the moment\nwhen policy was created, not the time when the policy is pushed to\na particular device).\nAlso, this timestamp should be persisted by the device for preservation\nacross system reboots / cold-starts.\n`created_on` is a timestamp: the number of seconds since\nJanuary 1st, 1970 00:00:00 GMT, a.k.a. unix epoch.",
+              "ref": null
+            },
+            {
+              "id": "policy",
+              "type": "AuthorizationPolicy",
+              "name": "policy",
+              "description": "The actual OpenConfig gNMI Path-based Authorization Policy.",
+              "ref": "gnsi-pathz-v1-authorization-policy"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-pathz-v1-group",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 5100
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-pathz-v1-group",
+          "kind": "message",
+          "label": "gnsi.pathz.v1.Group",
+          "description": "Group is a group of users, groups are a construct of the policy configuration\nas a method to collect many users with the same authorizations together.",
+          "sourceSymbol": "gnsi.pathz.v1.Group",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/pathz/pathz.proto#L263",
+          "fields": [
+            {
+              "id": "name",
+              "type": "string",
+              "name": "name",
+              "ref": null
+            },
+            {
+              "id": "users",
+              "type": "repeated User",
+              "name": "users",
+              "ref": "gnsi-pathz-v1-user"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-pathz-v1-mode",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 5100
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "gnsi-pathz-v1-mode",
+          "kind": "enum",
+          "label": "gnsi.pathz.v1.Mode",
+          "description": "Mode is:\nREAD: Ability to read/subscribe to data from the model.\nWRITE: Ability to mutate/write updates to data in the model.",
+          "sourceSymbol": "gnsi.pathz.v1.Mode",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/pathz/pathz.proto#L278",
+          "fields": [
+            {
+              "id": "mode-unspecified",
+              "type": "0",
+              "name": "MODE_UNSPECIFIED",
+              "ref": null
+            },
+            {
+              "id": "mode-read",
+              "type": "1",
+              "name": "MODE_READ",
+              "ref": null
+            },
+            {
+              "id": "mode-write",
+              "type": "2",
+              "name": "MODE_WRITE",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-pathz-v1-policy-instance",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 5100
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "gnsi-pathz-v1-policy-instance",
+          "kind": "enum",
+          "label": "gnsi.pathz.v1.PolicyInstance",
+          "sourceSymbol": "gnsi.pathz.v1.PolicyInstance",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/pathz/pathz.proto#L180",
+          "fields": [
+            {
+              "id": "policy-instance-unspecified",
+              "type": "0",
+              "name": "POLICY_INSTANCE_UNSPECIFIED",
+              "description": "Invalid instance. Referring to this instance in any of the RPCs always\nresults in an error report.",
+              "ref": null
+            },
+            {
+              "id": "policy-instance-active",
+              "type": "1",
+              "name": "POLICY_INSTANCE_ACTIVE",
+              "description": "The policy that is currently used by the gNMI service to authorize access.",
+              "ref": null
+            },
+            {
+              "id": "policy-instance-sandbox",
+              "type": "2",
+              "name": "POLICY_INSTANCE_SANDBOX",
+              "description": "The most recent policy that has been uploaded during the Rotation() RPC.\nIf there is no Rotate() RPC in progress, then referring to this instance\nof the OpenConfig gNMI Path-based Authorization Policy will result in\nan error.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-pathz-v1-probe-request",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 5220
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-pathz-v1-probe-request",
+          "kind": "message",
+          "label": "gnsi.pathz.v1.ProbeRequest",
+          "description": "ProbeRequest contains a single user name and gNMI path being attempted.\nData returned to an RPC caller should adhere to the policy.",
+          "sourceSymbol": "gnsi.pathz.v1.ProbeRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/pathz/pathz.proto#L197",
+          "fields": [
+            {
+              "id": "user",
+              "type": "string",
+              "name": "user",
+              "description": "The user name to be used to perform the evaluation.",
+              "ref": null
+            },
+            {
+              "id": "path",
+              "type": "gnmi.Path",
+              "name": "path",
+              "description": "The gNMI path to be used to perform the evaluation.",
+              "ref": "external-gnmi-path"
+            },
+            {
+              "id": "mode",
+              "type": "Mode",
+              "name": "mode",
+              "description": "The operation type (read or write) to be used to perform the evaluation.",
+              "ref": "gnsi-pathz-v1-mode"
+            },
+            {
+              "id": "policy-instance",
+              "type": "PolicyInstance",
+              "name": "policy_instance",
+              "description": "The instance of the OpenConfig gNMI Path-based Authorization Policy to be\nused to perform the evaluation.",
+              "ref": "gnsi-pathz-v1-policy-instance"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-pathz-v1-probe-response",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 5220
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-pathz-v1-probe-response",
+          "kind": "message",
+          "label": "gnsi.pathz.v1.ProbeResponse",
+          "description": "ProbeResponse returns the ACK/NACK for a single user request\nas evaluated against the current policy, along with the version of the policy\nthat the gNMI path/user were evaluated against.",
+          "sourceSymbol": "gnsi.pathz.v1.ProbeResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/pathz/pathz.proto#L215",
+          "fields": [
+            {
+              "id": "action",
+              "type": "Action",
+              "name": "action",
+              "ref": "gnsi-pathz-v1-action"
+            },
+            {
+              "id": "version",
+              "type": "string",
+              "name": "version",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-pathz-v1-rotate-request",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 5220
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-pathz-v1-rotate-request",
+          "kind": "message",
+          "label": "gnsi.pathz.v1.RotateRequest",
+          "description": "Request messages to rotate existing OpenConfig gNMI Path-based Authorization\nPolicy on the target.",
+          "sourceSymbol": "gnsi.pathz.v1.RotateRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/pathz/pathz.proto#L115",
+          "fields": [
+            {
+              "id": "upload-request",
+              "type": "UploadRequest",
+              "name": "upload_request",
+              "ref": "gnsi-pathz-v1-upload-request",
+              "group": "oneof rotate_request"
+            },
+            {
+              "id": "finalize-rotation",
+              "type": "FinalizeRequest",
+              "name": "finalize_rotation",
+              "ref": "gnsi-pathz-v1-finalize-request",
+              "group": "oneof rotate_request"
+            },
+            {
+              "id": "force-overwrite",
+              "type": "bool",
+              "name": "force_overwrite",
+              "description": "If set to `true` the requested operation will succeed even if the\n`version` from the UploadRequest is already in use (is not unique).\nIf set to `false` the requested operation will fail and the streaming RPC\nwill be closed with the `ALREADY_EXISTS` gRPC error if the `version`\nfrom the UploadRequest is already in use (is not unique).\nIt is a no-op for the `finalize_rotation` request.",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-pathz-v1-rotate-response",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 5340
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-pathz-v1-rotate-response",
+          "kind": "message",
+          "label": "gnsi.pathz.v1.RotateResponse",
+          "description": "Response messages from the target.",
+          "sourceSymbol": "gnsi.pathz.v1.RotateResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/pathz/pathz.proto#L132",
+          "fields": [
+            {
+              "id": "upload",
+              "type": "UploadResponse",
+              "name": "upload",
+              "ref": "gnsi-pathz-v1-upload-response",
+              "group": "oneof response"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-pathz-v1-upload-request",
+        "type": "schema",
+        "position": {
+          "x": 1290,
+          "y": 5340
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-pathz-v1-upload-request",
+          "kind": "message",
+          "label": "gnsi.pathz.v1.UploadRequest",
+          "description": "UploadRequest instructs the target to store the given OpenConfig gNMI Path-\nbased Authorization Policy.\n\nIf there is another ongoing Rotate RPC the UploadRequest must fail.",
+          "sourceSymbol": "gnsi.pathz.v1.UploadRequest",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/pathz/pathz.proto#L151",
+          "fields": [
+            {
+              "id": "version",
+              "type": "string",
+              "name": "version",
+              "description": "`version` contains versioning information that is controlled by\nthe policy manager and reported as-is by the telemetry reporting system\n(ie, transparent to the target policy management service). Policy managers\nshould choose version strings as discrete as possible to ease alert\ngeneration.\nAlso, this version string must be persisted by\nthe device for preservation across system reboots / cold-starts.",
+              "ref": null
+            },
+            {
+              "id": "created-on",
+              "type": "uint64",
+              "name": "created_on",
+              "description": "`created_on` contains information when the policy was created.\nThis information is controlled by the policy manager and reported as-is\nby the telemetry reporting system (ie, transparent to the device policy\nmanagement service). Policy manager should use the timestamp of the moment\nwhen policy was created, not the time when the policy is pushed to\na particular device).\nAlso, this timestamp must be persisted by the device for preservation\nacross system reboots / cold-starts.\n`created_on` is a timestamp: the number of seconds since\nJanuary 1st, 1970 00:00:00 GMT, a.k.a. unix epoch.",
+              "ref": null
+            },
+            {
+              "id": "policy",
+              "type": "AuthorizationPolicy",
+              "name": "policy",
+              "description": "The actual OpenConfig gNMI Path-based Authorization Policy.",
+              "ref": "gnsi-pathz-v1-authorization-policy"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gnsi-pathz-v1-upload-response",
+        "type": "schema",
+        "position": {
+          "x": 1680,
+          "y": 5340
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-pathz-v1-upload-response",
+          "kind": "message",
+          "label": "gnsi.pathz.v1.UploadResponse",
+          "sourceSymbol": "gnsi.pathz.v1.UploadResponse",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/pathz/pathz.proto#L177",
+          "fields": []
+        }
+      },
+      {
+        "id": "gnsi-pathz-v1-user",
+        "type": "schema",
+        "position": {
+          "x": 900,
+          "y": 5460
+        },
+        "style": {
+          "width": 340
+        },
+        "data": {
+          "id": "gnsi-pathz-v1-user",
+          "kind": "message",
+          "label": "gnsi.pathz.v1.User",
+          "description": "User is a singular username used only in the matching criteria.",
+          "sourceSymbol": "gnsi.pathz.v1.User",
+          "deprecated": false,
+          "protoUrl": "https://github.com/openconfig/gnsi/blob/v1.9.2/pathz/pathz.proto#L257",
+          "fields": [
+            {
+              "id": "name",
+              "type": "string",
+              "name": "name",
+              "ref": null
+            }
+          ]
+        }
+      },
+      {
+        "id": "external-gnmi-path",
+        "type": "schema",
+        "position": {
+          "x": 2100,
+          "y": 60
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "external-gnmi-path",
+          "kind": "external",
+          "label": "gnmi.Path",
+          "fields": []
+        }
+      },
+      {
+        "id": "external-google-protobuf-any",
+        "type": "schema",
+        "position": {
+          "x": 2100,
+          "y": 165
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "external-google-protobuf-any",
+          "kind": "external",
+          "label": "google.protobuf.Any",
+          "protoUrl": "https://github.com/protocolbuffers/protobuf/blob/main/src/google/protobuf/any.proto",
+          "fields": []
+        }
+      },
+      {
+        "id": "external-google-protobuf-timestamp",
+        "type": "schema",
+        "position": {
+          "x": 2100,
+          "y": 270
+        },
+        "style": {
+          "width": 310
+        },
+        "data": {
+          "id": "external-google-protobuf-timestamp",
+          "kind": "external",
+          "label": "google.protobuf.Timestamp",
+          "protoUrl": "https://github.com/protocolbuffers/protobuf/blob/main/src/google/protobuf/timestamp.proto",
+          "fields": []
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "service-gnsi-acctz-v1-acctz:record-subscribe->rpc-gnsi-acctz-v1-acctz-record-subscribe",
+        "source": "service-gnsi-acctz-v1-acctz",
+        "sourceHandle": "record-subscribe",
+        "target": "rpc-gnsi-acctz-v1-acctz-record-subscribe",
+        "kind": "rpc",
+        "deprecated": false
+      },
+      {
+        "id": "service-gnsi-acctz-v1-acctz-stream:record-subscribe->rpc-gnsi-acctz-v1-acctz-stream-record-subscribe",
+        "source": "service-gnsi-acctz-v1-acctz-stream",
+        "sourceHandle": "record-subscribe",
+        "target": "rpc-gnsi-acctz-v1-acctz-stream-record-subscribe",
+        "kind": "rpc",
+        "deprecated": false
+      },
+      {
+        "id": "service-gnsi-auditz-v1-auditz:event-subscribe->rpc-gnsi-auditz-v1-auditz-event-subscribe",
+        "source": "service-gnsi-auditz-v1-auditz",
+        "sourceHandle": "event-subscribe",
+        "target": "rpc-gnsi-auditz-v1-auditz-event-subscribe",
+        "kind": "rpc",
+        "deprecated": false
+      },
+      {
+        "id": "service-gnsi-authz-v1-authz:rotate->rpc-gnsi-authz-v1-authz-rotate",
+        "source": "service-gnsi-authz-v1-authz",
+        "sourceHandle": "rotate",
+        "target": "rpc-gnsi-authz-v1-authz-rotate",
+        "kind": "rpc",
+        "deprecated": false
+      },
+      {
+        "id": "service-gnsi-authz-v1-authz:probe->rpc-gnsi-authz-v1-authz-probe",
+        "source": "service-gnsi-authz-v1-authz",
+        "sourceHandle": "probe",
+        "target": "rpc-gnsi-authz-v1-authz-probe",
+        "kind": "rpc",
+        "deprecated": false
+      },
+      {
+        "id": "service-gnsi-authz-v1-authz:get->rpc-gnsi-authz-v1-authz-get",
+        "source": "service-gnsi-authz-v1-authz",
+        "sourceHandle": "get",
+        "target": "rpc-gnsi-authz-v1-authz-get",
+        "kind": "rpc",
+        "deprecated": false
+      },
+      {
+        "id": "service-gnsi-certz-v1-certz:rotate->rpc-gnsi-certz-v1-certz-rotate",
+        "source": "service-gnsi-certz-v1-certz",
+        "sourceHandle": "rotate",
+        "target": "rpc-gnsi-certz-v1-certz-rotate",
+        "kind": "rpc",
+        "deprecated": false
+      },
+      {
+        "id": "service-gnsi-certz-v1-certz:add-profile->rpc-gnsi-certz-v1-certz-add-profile",
+        "source": "service-gnsi-certz-v1-certz",
+        "sourceHandle": "add-profile",
+        "target": "rpc-gnsi-certz-v1-certz-add-profile",
+        "kind": "rpc",
+        "deprecated": false
+      },
+      {
+        "id": "service-gnsi-certz-v1-certz:delete-profile->rpc-gnsi-certz-v1-certz-delete-profile",
+        "source": "service-gnsi-certz-v1-certz",
+        "sourceHandle": "delete-profile",
+        "target": "rpc-gnsi-certz-v1-certz-delete-profile",
+        "kind": "rpc",
+        "deprecated": false
+      },
+      {
+        "id": "service-gnsi-certz-v1-certz:get-profile-list->rpc-gnsi-certz-v1-certz-get-profile-list",
+        "source": "service-gnsi-certz-v1-certz",
+        "sourceHandle": "get-profile-list",
+        "target": "rpc-gnsi-certz-v1-certz-get-profile-list",
+        "kind": "rpc",
+        "deprecated": false
+      },
+      {
+        "id": "service-gnsi-certz-v1-certz:can-generate-csr->rpc-gnsi-certz-v1-certz-can-generate-csr",
+        "source": "service-gnsi-certz-v1-certz",
+        "sourceHandle": "can-generate-csr",
+        "target": "rpc-gnsi-certz-v1-certz-can-generate-csr",
+        "kind": "rpc",
+        "deprecated": false
+      },
+      {
+        "id": "service-gnsi-certz-v1-certz:get-integrity-manifest->rpc-gnsi-certz-v1-certz-get-integrity-manifest",
+        "source": "service-gnsi-certz-v1-certz",
+        "sourceHandle": "get-integrity-manifest",
+        "target": "rpc-gnsi-certz-v1-certz-get-integrity-manifest",
+        "kind": "rpc",
+        "deprecated": false
+      },
+      {
+        "id": "service-gnsi-credentialz-v1-credentialz:rotate-account-credentials->rpc-gnsi-credentialz-v1-credentialz-rotate-account-credentials",
+        "source": "service-gnsi-credentialz-v1-credentialz",
+        "sourceHandle": "rotate-account-credentials",
+        "target": "rpc-gnsi-credentialz-v1-credentialz-rotate-account-credentials",
+        "kind": "rpc",
+        "deprecated": false
+      },
+      {
+        "id": "service-gnsi-credentialz-v1-credentialz:rotate-host-parameters->rpc-gnsi-credentialz-v1-credentialz-rotate-host-parameters",
+        "source": "service-gnsi-credentialz-v1-credentialz",
+        "sourceHandle": "rotate-host-parameters",
+        "target": "rpc-gnsi-credentialz-v1-credentialz-rotate-host-parameters",
+        "kind": "rpc",
+        "deprecated": false
+      },
+      {
+        "id": "service-gnsi-credentialz-v1-credentialz:can-generate-key->rpc-gnsi-credentialz-v1-credentialz-can-generate-key",
+        "source": "service-gnsi-credentialz-v1-credentialz",
+        "sourceHandle": "can-generate-key",
+        "target": "rpc-gnsi-credentialz-v1-credentialz-can-generate-key",
+        "kind": "rpc",
+        "deprecated": false
+      },
+      {
+        "id": "service-gnsi-credentialz-v1-credentialz:get-public-keys->rpc-gnsi-credentialz-v1-credentialz-get-public-keys",
+        "source": "service-gnsi-credentialz-v1-credentialz",
+        "sourceHandle": "get-public-keys",
+        "target": "rpc-gnsi-credentialz-v1-credentialz-get-public-keys",
+        "kind": "rpc",
+        "deprecated": false
+      },
+      {
+        "id": "service-gnsi-pathz-v1-pathz:rotate->rpc-gnsi-pathz-v1-pathz-rotate",
+        "source": "service-gnsi-pathz-v1-pathz",
+        "sourceHandle": "rotate",
+        "target": "rpc-gnsi-pathz-v1-pathz-rotate",
+        "kind": "rpc",
+        "deprecated": false
+      },
+      {
+        "id": "service-gnsi-pathz-v1-pathz:probe->rpc-gnsi-pathz-v1-pathz-probe",
+        "source": "service-gnsi-pathz-v1-pathz",
+        "sourceHandle": "probe",
+        "target": "rpc-gnsi-pathz-v1-pathz-probe",
+        "kind": "rpc",
+        "deprecated": false
+      },
+      {
+        "id": "service-gnsi-pathz-v1-pathz:get->rpc-gnsi-pathz-v1-pathz-get",
+        "source": "service-gnsi-pathz-v1-pathz",
+        "sourceHandle": "get",
+        "target": "rpc-gnsi-pathz-v1-pathz-get",
+        "kind": "rpc",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-acctz-v1-acctz-record-subscribe:takes->gnsi-acctz-v1-record-request",
+        "source": "rpc-gnsi-acctz-v1-acctz-record-subscribe",
+        "sourceHandle": "takes",
+        "target": "gnsi-acctz-v1-record-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-acctz-v1-acctz-record-subscribe:returns->gnsi-acctz-v1-record-response",
+        "source": "rpc-gnsi-acctz-v1-acctz-record-subscribe",
+        "sourceHandle": "returns",
+        "target": "gnsi-acctz-v1-record-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-acctz-v1-acctz-stream-record-subscribe:takes->gnsi-acctz-v1-record-request",
+        "source": "rpc-gnsi-acctz-v1-acctz-stream-record-subscribe",
+        "sourceHandle": "takes",
+        "target": "gnsi-acctz-v1-record-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-acctz-v1-acctz-stream-record-subscribe:returns->gnsi-acctz-v1-record-response",
+        "source": "rpc-gnsi-acctz-v1-acctz-stream-record-subscribe",
+        "sourceHandle": "returns",
+        "target": "gnsi-acctz-v1-record-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-auditz-v1-auditz-event-subscribe:takes->gnsi-auditz-v1-event-request",
+        "source": "rpc-gnsi-auditz-v1-auditz-event-subscribe",
+        "sourceHandle": "takes",
+        "target": "gnsi-auditz-v1-event-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-auditz-v1-auditz-event-subscribe:returns->gnsi-auditz-v1-event-response",
+        "source": "rpc-gnsi-auditz-v1-auditz-event-subscribe",
+        "sourceHandle": "returns",
+        "target": "gnsi-auditz-v1-event-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-authz-v1-authz-rotate:takes->gnsi-authz-v1-rotate-authz-request",
+        "source": "rpc-gnsi-authz-v1-authz-rotate",
+        "sourceHandle": "takes",
+        "target": "gnsi-authz-v1-rotate-authz-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-authz-v1-authz-rotate:returns->gnsi-authz-v1-rotate-authz-response",
+        "source": "rpc-gnsi-authz-v1-authz-rotate",
+        "sourceHandle": "returns",
+        "target": "gnsi-authz-v1-rotate-authz-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-authz-v1-authz-probe:takes->gnsi-authz-v1-probe-request",
+        "source": "rpc-gnsi-authz-v1-authz-probe",
+        "sourceHandle": "takes",
+        "target": "gnsi-authz-v1-probe-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-authz-v1-authz-probe:returns->gnsi-authz-v1-probe-response",
+        "source": "rpc-gnsi-authz-v1-authz-probe",
+        "sourceHandle": "returns",
+        "target": "gnsi-authz-v1-probe-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-authz-v1-authz-get:takes->gnsi-authz-v1-get-request",
+        "source": "rpc-gnsi-authz-v1-authz-get",
+        "sourceHandle": "takes",
+        "target": "gnsi-authz-v1-get-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-authz-v1-authz-get:returns->gnsi-authz-v1-get-response",
+        "source": "rpc-gnsi-authz-v1-authz-get",
+        "sourceHandle": "returns",
+        "target": "gnsi-authz-v1-get-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-certz-v1-certz-rotate:takes->gnsi-certz-v1-rotate-certificate-request",
+        "source": "rpc-gnsi-certz-v1-certz-rotate",
+        "sourceHandle": "takes",
+        "target": "gnsi-certz-v1-rotate-certificate-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-certz-v1-certz-rotate:returns->gnsi-certz-v1-rotate-certificate-response",
+        "source": "rpc-gnsi-certz-v1-certz-rotate",
+        "sourceHandle": "returns",
+        "target": "gnsi-certz-v1-rotate-certificate-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-certz-v1-certz-add-profile:takes->gnsi-certz-v1-add-profile-request",
+        "source": "rpc-gnsi-certz-v1-certz-add-profile",
+        "sourceHandle": "takes",
+        "target": "gnsi-certz-v1-add-profile-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-certz-v1-certz-add-profile:returns->gnsi-certz-v1-add-profile-response",
+        "source": "rpc-gnsi-certz-v1-certz-add-profile",
+        "sourceHandle": "returns",
+        "target": "gnsi-certz-v1-add-profile-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-certz-v1-certz-delete-profile:takes->gnsi-certz-v1-delete-profile-request",
+        "source": "rpc-gnsi-certz-v1-certz-delete-profile",
+        "sourceHandle": "takes",
+        "target": "gnsi-certz-v1-delete-profile-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-certz-v1-certz-delete-profile:returns->gnsi-certz-v1-delete-profile-response",
+        "source": "rpc-gnsi-certz-v1-certz-delete-profile",
+        "sourceHandle": "returns",
+        "target": "gnsi-certz-v1-delete-profile-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-certz-v1-certz-get-profile-list:takes->gnsi-certz-v1-get-profile-list-request",
+        "source": "rpc-gnsi-certz-v1-certz-get-profile-list",
+        "sourceHandle": "takes",
+        "target": "gnsi-certz-v1-get-profile-list-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-certz-v1-certz-get-profile-list:returns->gnsi-certz-v1-get-profile-list-response",
+        "source": "rpc-gnsi-certz-v1-certz-get-profile-list",
+        "sourceHandle": "returns",
+        "target": "gnsi-certz-v1-get-profile-list-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-certz-v1-certz-can-generate-csr:takes->gnsi-certz-v1-can-generate-csrrequest",
+        "source": "rpc-gnsi-certz-v1-certz-can-generate-csr",
+        "sourceHandle": "takes",
+        "target": "gnsi-certz-v1-can-generate-csrrequest",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-certz-v1-certz-can-generate-csr:returns->gnsi-certz-v1-can-generate-csrresponse",
+        "source": "rpc-gnsi-certz-v1-certz-can-generate-csr",
+        "sourceHandle": "returns",
+        "target": "gnsi-certz-v1-can-generate-csrresponse",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-certz-v1-certz-get-integrity-manifest:takes->gnsi-certz-v1-get-integrity-manifest-request",
+        "source": "rpc-gnsi-certz-v1-certz-get-integrity-manifest",
+        "sourceHandle": "takes",
+        "target": "gnsi-certz-v1-get-integrity-manifest-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-certz-v1-certz-get-integrity-manifest:returns->gnsi-certz-v1-get-integrity-manifest-response",
+        "source": "rpc-gnsi-certz-v1-certz-get-integrity-manifest",
+        "sourceHandle": "returns",
+        "target": "gnsi-certz-v1-get-integrity-manifest-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-credentialz-v1-credentialz-rotate-account-credentials:takes->gnsi-credentialz-v1-rotate-account-credentials-request",
+        "source": "rpc-gnsi-credentialz-v1-credentialz-rotate-account-credentials",
+        "sourceHandle": "takes",
+        "target": "gnsi-credentialz-v1-rotate-account-credentials-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-credentialz-v1-credentialz-rotate-account-credentials:returns->gnsi-credentialz-v1-rotate-account-credentials-response",
+        "source": "rpc-gnsi-credentialz-v1-credentialz-rotate-account-credentials",
+        "sourceHandle": "returns",
+        "target": "gnsi-credentialz-v1-rotate-account-credentials-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-credentialz-v1-credentialz-rotate-host-parameters:takes->gnsi-credentialz-v1-rotate-host-parameters-request",
+        "source": "rpc-gnsi-credentialz-v1-credentialz-rotate-host-parameters",
+        "sourceHandle": "takes",
+        "target": "gnsi-credentialz-v1-rotate-host-parameters-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-credentialz-v1-credentialz-rotate-host-parameters:returns->gnsi-credentialz-v1-rotate-host-parameters-response",
+        "source": "rpc-gnsi-credentialz-v1-credentialz-rotate-host-parameters",
+        "sourceHandle": "returns",
+        "target": "gnsi-credentialz-v1-rotate-host-parameters-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-credentialz-v1-credentialz-can-generate-key:takes->gnsi-credentialz-v1-can-generate-key-request",
+        "source": "rpc-gnsi-credentialz-v1-credentialz-can-generate-key",
+        "sourceHandle": "takes",
+        "target": "gnsi-credentialz-v1-can-generate-key-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-credentialz-v1-credentialz-can-generate-key:returns->gnsi-credentialz-v1-can-generate-key-response",
+        "source": "rpc-gnsi-credentialz-v1-credentialz-can-generate-key",
+        "sourceHandle": "returns",
+        "target": "gnsi-credentialz-v1-can-generate-key-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-credentialz-v1-credentialz-get-public-keys:takes->gnsi-credentialz-v1-get-public-keys-request",
+        "source": "rpc-gnsi-credentialz-v1-credentialz-get-public-keys",
+        "sourceHandle": "takes",
+        "target": "gnsi-credentialz-v1-get-public-keys-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-credentialz-v1-credentialz-get-public-keys:returns->gnsi-credentialz-v1-get-public-keys-response",
+        "source": "rpc-gnsi-credentialz-v1-credentialz-get-public-keys",
+        "sourceHandle": "returns",
+        "target": "gnsi-credentialz-v1-get-public-keys-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-pathz-v1-pathz-rotate:takes->gnsi-pathz-v1-rotate-request",
+        "source": "rpc-gnsi-pathz-v1-pathz-rotate",
+        "sourceHandle": "takes",
+        "target": "gnsi-pathz-v1-rotate-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-pathz-v1-pathz-rotate:returns->gnsi-pathz-v1-rotate-response",
+        "source": "rpc-gnsi-pathz-v1-pathz-rotate",
+        "sourceHandle": "returns",
+        "target": "gnsi-pathz-v1-rotate-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-pathz-v1-pathz-probe:takes->gnsi-pathz-v1-probe-request",
+        "source": "rpc-gnsi-pathz-v1-pathz-probe",
+        "sourceHandle": "takes",
+        "target": "gnsi-pathz-v1-probe-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-pathz-v1-pathz-probe:returns->gnsi-pathz-v1-probe-response",
+        "source": "rpc-gnsi-pathz-v1-pathz-probe",
+        "sourceHandle": "returns",
+        "target": "gnsi-pathz-v1-probe-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-pathz-v1-pathz-get:takes->gnsi-pathz-v1-get-request",
+        "source": "rpc-gnsi-pathz-v1-pathz-get",
+        "sourceHandle": "takes",
+        "target": "gnsi-pathz-v1-get-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "rpc-gnsi-pathz-v1-pathz-get:returns->gnsi-pathz-v1-get-response",
+        "source": "rpc-gnsi-pathz-v1-pathz-get",
+        "sourceHandle": "returns",
+        "target": "gnsi-pathz-v1-get-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-acctz-v1-auth-detail:status->gnsi-acctz-v1-auth-detail-authen-status",
+        "source": "gnsi-acctz-v1-auth-detail",
+        "sourceHandle": "status",
+        "target": "gnsi-acctz-v1-auth-detail-authen-status",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-acctz-v1-authn-detail:type->gnsi-acctz-v1-authn-detail-authn-type",
+        "source": "gnsi-acctz-v1-authn-detail",
+        "sourceHandle": "type",
+        "target": "gnsi-acctz-v1-authn-detail-authn-type",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-acctz-v1-authn-detail:status->gnsi-acctz-v1-authn-detail-authn-status",
+        "source": "gnsi-acctz-v1-authn-detail",
+        "sourceHandle": "status",
+        "target": "gnsi-acctz-v1-authn-detail-authn-status",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-acctz-v1-authz-detail:status->gnsi-acctz-v1-authz-detail-authz-status",
+        "source": "gnsi-acctz-v1-authz-detail",
+        "sourceHandle": "status",
+        "target": "gnsi-acctz-v1-authz-detail-authz-status",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-acctz-v1-command-service:service-type->gnsi-acctz-v1-command-service-cmd-service-type",
+        "source": "gnsi-acctz-v1-command-service",
+        "sourceHandle": "service-type",
+        "target": "gnsi-acctz-v1-command-service-cmd-service-type",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-acctz-v1-command-service:authz->gnsi-acctz-v1-authz-detail",
+        "source": "gnsi-acctz-v1-command-service",
+        "sourceHandle": "authz",
+        "target": "gnsi-acctz-v1-authz-detail",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-acctz-v1-grpc-service:service-type->gnsi-acctz-v1-grpc-service-grpc-service-type",
+        "source": "gnsi-acctz-v1-grpc-service",
+        "sourceHandle": "service-type",
+        "target": "gnsi-acctz-v1-grpc-service-grpc-service-type",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-acctz-v1-grpc-service:payloads->external-google-protobuf-any",
+        "source": "gnsi-acctz-v1-grpc-service",
+        "sourceHandle": "payloads",
+        "target": "external-google-protobuf-any",
+        "kind": "field",
+        "deprecated": true
+      },
+      {
+        "id": "gnsi-acctz-v1-grpc-service:authz->gnsi-acctz-v1-authz-detail",
+        "source": "gnsi-acctz-v1-grpc-service",
+        "sourceHandle": "authz",
+        "target": "gnsi-acctz-v1-authz-detail",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-acctz-v1-grpc-service:proto-val->external-google-protobuf-any",
+        "source": "gnsi-acctz-v1-grpc-service",
+        "sourceHandle": "proto-val",
+        "target": "external-google-protobuf-any",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-acctz-v1-record-request:timestamp->external-google-protobuf-timestamp",
+        "source": "gnsi-acctz-v1-record-request",
+        "sourceHandle": "timestamp",
+        "target": "external-google-protobuf-timestamp",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-acctz-v1-record-response:session-info->gnsi-acctz-v1-session-info",
+        "source": "gnsi-acctz-v1-record-response",
+        "sourceHandle": "session-info",
+        "target": "gnsi-acctz-v1-session-info",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-acctz-v1-record-response:timestamp->external-google-protobuf-timestamp",
+        "source": "gnsi-acctz-v1-record-response",
+        "sourceHandle": "timestamp",
+        "target": "external-google-protobuf-timestamp",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-acctz-v1-record-response:cmd-service->gnsi-acctz-v1-command-service",
+        "source": "gnsi-acctz-v1-record-response",
+        "sourceHandle": "cmd-service",
+        "target": "gnsi-acctz-v1-command-service",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-acctz-v1-record-response:grpc-service->gnsi-acctz-v1-grpc-service",
+        "source": "gnsi-acctz-v1-record-response",
+        "sourceHandle": "grpc-service",
+        "target": "gnsi-acctz-v1-grpc-service",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-acctz-v1-record-response:authen->gnsi-acctz-v1-auth-detail",
+        "source": "gnsi-acctz-v1-record-response",
+        "sourceHandle": "authen",
+        "target": "gnsi-acctz-v1-auth-detail",
+        "kind": "field",
+        "deprecated": true
+      },
+      {
+        "id": "gnsi-acctz-v1-session-info:status->gnsi-acctz-v1-session-info-session-status",
+        "source": "gnsi-acctz-v1-session-info",
+        "sourceHandle": "status",
+        "target": "gnsi-acctz-v1-session-info-session-status",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-acctz-v1-session-info:user->gnsi-acctz-v1-user-detail",
+        "source": "gnsi-acctz-v1-session-info",
+        "sourceHandle": "user",
+        "target": "gnsi-acctz-v1-user-detail",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-acctz-v1-session-info:authn->gnsi-acctz-v1-authn-detail",
+        "source": "gnsi-acctz-v1-session-info",
+        "sourceHandle": "authn",
+        "target": "gnsi-acctz-v1-authn-detail",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-auditz-v1-event-request:timestamp->external-google-protobuf-timestamp",
+        "source": "gnsi-auditz-v1-event-request",
+        "sourceHandle": "timestamp",
+        "target": "external-google-protobuf-timestamp",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-auditz-v1-event-response:timestamp->external-google-protobuf-timestamp",
+        "source": "gnsi-auditz-v1-event-response",
+        "sourceHandle": "timestamp",
+        "target": "external-google-protobuf-timestamp",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-auditz-v1-event-response:component->external-gnmi-path",
+        "source": "gnsi-auditz-v1-event-response",
+        "sourceHandle": "component",
+        "target": "external-gnmi-path",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-auditz-v1-event-response:process->gnsi-auditz-v1-process-event",
+        "source": "gnsi-auditz-v1-event-response",
+        "sourceHandle": "process",
+        "target": "gnsi-auditz-v1-process-event",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-auditz-v1-event-response:kernel->gnsi-auditz-v1-kernel-event",
+        "source": "gnsi-auditz-v1-event-response",
+        "sourceHandle": "kernel",
+        "target": "gnsi-auditz-v1-kernel-event",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-auditz-v1-event-response:filesystem->gnsi-auditz-v1-filesystem-event",
+        "source": "gnsi-auditz-v1-event-response",
+        "sourceHandle": "filesystem",
+        "target": "gnsi-auditz-v1-filesystem-event",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-auditz-v1-event-response:privilege->gnsi-auditz-v1-privilege-event",
+        "source": "gnsi-auditz-v1-event-response",
+        "sourceHandle": "privilege",
+        "target": "gnsi-auditz-v1-privilege-event",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-auditz-v1-event-response:socket->gnsi-auditz-v1-socket-event",
+        "source": "gnsi-auditz-v1-event-response",
+        "sourceHandle": "socket",
+        "target": "gnsi-auditz-v1-socket-event",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-auditz-v1-event-response:heartbeat->gnsi-auditz-v1-agent-heartbeat",
+        "source": "gnsi-auditz-v1-event-response",
+        "sourceHandle": "heartbeat",
+        "target": "gnsi-auditz-v1-agent-heartbeat",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-auditz-v1-filesystem-event:violation->gnsi-auditz-v1-filesystem-event-violation-type",
+        "source": "gnsi-auditz-v1-filesystem-event",
+        "sourceHandle": "violation",
+        "target": "gnsi-auditz-v1-filesystem-event-violation-type",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-auditz-v1-kernel-event:action->gnsi-auditz-v1-process-event-action",
+        "source": "gnsi-auditz-v1-kernel-event",
+        "sourceHandle": "action",
+        "target": "gnsi-auditz-v1-process-event-action",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-auditz-v1-process-event:action->gnsi-auditz-v1-process-event-action",
+        "source": "gnsi-auditz-v1-process-event",
+        "sourceHandle": "action",
+        "target": "gnsi-auditz-v1-process-event-action",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-auditz-v1-socket-event:action->gnsi-auditz-v1-process-event-action",
+        "source": "gnsi-auditz-v1-socket-event",
+        "sourceHandle": "action",
+        "target": "gnsi-auditz-v1-process-event-action",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-authz-v1-probe-response:action->gnsi-auditz-v1-process-event-action",
+        "source": "gnsi-authz-v1-probe-response",
+        "sourceHandle": "action",
+        "target": "gnsi-auditz-v1-process-event-action",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-authz-v1-rotate-authz-request:upload-request->gnsi-authz-v1-upload-request",
+        "source": "gnsi-authz-v1-rotate-authz-request",
+        "sourceHandle": "upload-request",
+        "target": "gnsi-authz-v1-upload-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-authz-v1-rotate-authz-request:finalize-rotation->gnsi-authz-v1-finalize-request",
+        "source": "gnsi-authz-v1-rotate-authz-request",
+        "sourceHandle": "finalize-rotation",
+        "target": "gnsi-authz-v1-finalize-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-authz-v1-rotate-authz-response:upload-response->gnsi-authz-v1-upload-response",
+        "source": "gnsi-authz-v1-rotate-authz-response",
+        "sourceHandle": "upload-response",
+        "target": "gnsi-authz-v1-upload-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-authentication-policy:serialized->external-google-protobuf-any",
+        "source": "gnsi-certz-v1-authentication-policy",
+        "sourceHandle": "serialized",
+        "target": "external-google-protobuf-any",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-can-generate-csrrequest:params->gnsi-certz-v1-csrparams",
+        "source": "gnsi-certz-v1-can-generate-csrrequest",
+        "sourceHandle": "params",
+        "target": "gnsi-certz-v1-csrparams",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-certificate:type->gnsi-certz-v1-certificate-type",
+        "source": "gnsi-certz-v1-certificate",
+        "sourceHandle": "type",
+        "target": "gnsi-certz-v1-certificate-type",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-certificate:encoding->gnsi-certz-v1-certificate-encoding",
+        "source": "gnsi-certz-v1-certificate",
+        "sourceHandle": "encoding",
+        "target": "gnsi-certz-v1-certificate-encoding",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-certificate:cert-source->gnsi-certz-v1-certificate-cert-source",
+        "source": "gnsi-certz-v1-certificate",
+        "sourceHandle": "cert-source",
+        "target": "gnsi-certz-v1-certificate-cert-source",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-certificate:key-source->gnsi-certz-v1-certificate-key-source",
+        "source": "gnsi-certz-v1-certificate",
+        "sourceHandle": "key-source",
+        "target": "gnsi-certz-v1-certificate-key-source",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-certificate-chain:certificate->gnsi-certz-v1-certificate",
+        "source": "gnsi-certz-v1-certificate-chain",
+        "sourceHandle": "certificate",
+        "target": "gnsi-certz-v1-certificate",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-certificate-chain:parent->gnsi-certz-v1-certificate-chain",
+        "source": "gnsi-certz-v1-certificate-chain",
+        "sourceHandle": "parent",
+        "target": "gnsi-certz-v1-certificate-chain",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-certificate-revocation-list:type->gnsi-certz-v1-certificate-type",
+        "source": "gnsi-certz-v1-certificate-revocation-list",
+        "sourceHandle": "type",
+        "target": "gnsi-certz-v1-certificate-type",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-certificate-revocation-list:encoding->gnsi-certz-v1-certificate-encoding",
+        "source": "gnsi-certz-v1-certificate-revocation-list",
+        "sourceHandle": "encoding",
+        "target": "gnsi-certz-v1-certificate-encoding",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-certificate-revocation-list-bundle:certificate-revocation-lists->gnsi-certz-v1-certificate-revocation-list",
+        "source": "gnsi-certz-v1-certificate-revocation-list-bundle",
+        "sourceHandle": "certificate-revocation-lists",
+        "target": "gnsi-certz-v1-certificate-revocation-list",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-certificate-signing-request:type->gnsi-certz-v1-certificate-type",
+        "source": "gnsi-certz-v1-certificate-signing-request",
+        "sourceHandle": "type",
+        "target": "gnsi-certz-v1-certificate-type",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-certificate-signing-request:encoding->gnsi-certz-v1-certificate-encoding",
+        "source": "gnsi-certz-v1-certificate-signing-request",
+        "sourceHandle": "encoding",
+        "target": "gnsi-certz-v1-certificate-encoding",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-csrparams:csr-suite->gnsi-certz-v1-csrsuite",
+        "source": "gnsi-certz-v1-csrparams",
+        "sourceHandle": "csr-suite",
+        "target": "gnsi-certz-v1-csrsuite",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-csrparams:san->gnsi-certz-v1-v3-extension-san",
+        "source": "gnsi-certz-v1-csrparams",
+        "sourceHandle": "san",
+        "target": "gnsi-certz-v1-v3-extension-san",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-entity:certificate-chain->gnsi-certz-v1-certificate-chain",
+        "source": "gnsi-certz-v1-entity",
+        "sourceHandle": "certificate-chain",
+        "target": "gnsi-certz-v1-certificate-chain",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-entity:trust-bundle->gnsi-certz-v1-certificate-chain",
+        "source": "gnsi-certz-v1-entity",
+        "sourceHandle": "trust-bundle",
+        "target": "gnsi-certz-v1-certificate-chain",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-entity:certificate-revocation-list-bundle->gnsi-certz-v1-certificate-revocation-list-bundle",
+        "source": "gnsi-certz-v1-entity",
+        "sourceHandle": "certificate-revocation-list-bundle",
+        "target": "gnsi-certz-v1-certificate-revocation-list-bundle",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-entity:authentication-policy->gnsi-certz-v1-authentication-policy",
+        "source": "gnsi-certz-v1-entity",
+        "sourceHandle": "authentication-policy",
+        "target": "gnsi-certz-v1-authentication-policy",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-entity:existing-entity->gnsi-certz-v1-existing-entity",
+        "source": "gnsi-certz-v1-entity",
+        "sourceHandle": "existing-entity",
+        "target": "gnsi-certz-v1-existing-entity",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-entity:trust-bundle-pcks7->gnsi-certz-v1-trust-bundle",
+        "source": "gnsi-certz-v1-entity",
+        "sourceHandle": "trust-bundle-pcks7",
+        "target": "gnsi-certz-v1-trust-bundle",
+        "kind": "field",
+        "deprecated": true
+      },
+      {
+        "id": "gnsi-certz-v1-entity:trust-bundle-pkcs7->gnsi-certz-v1-trust-bundle",
+        "source": "gnsi-certz-v1-entity",
+        "sourceHandle": "trust-bundle-pkcs7",
+        "target": "gnsi-certz-v1-trust-bundle",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-existing-entity:entity-type->gnsi-certz-v1-existing-entity-entity-type",
+        "source": "gnsi-certz-v1-existing-entity",
+        "sourceHandle": "entity-type",
+        "target": "gnsi-certz-v1-existing-entity-entity-type",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-generate-csrrequest:params->gnsi-certz-v1-csrparams",
+        "source": "gnsi-certz-v1-generate-csrrequest",
+        "sourceHandle": "params",
+        "target": "gnsi-certz-v1-csrparams",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-generate-csrrequest:integrities->gnsi-certz-v1-reference-integrity-spec",
+        "source": "gnsi-certz-v1-generate-csrrequest",
+        "sourceHandle": "integrities",
+        "target": "gnsi-certz-v1-reference-integrity-spec",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-generate-csrresponse:certificate-signing-request->gnsi-certz-v1-certificate-signing-request",
+        "source": "gnsi-certz-v1-generate-csrresponse",
+        "sourceHandle": "certificate-signing-request",
+        "target": "gnsi-certz-v1-certificate-signing-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-generate-csrresponse:integrities->gnsi-certz-v1-reference-integrity-data",
+        "source": "gnsi-certz-v1-generate-csrresponse",
+        "sourceHandle": "integrities",
+        "target": "gnsi-certz-v1-reference-integrity-data",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-reference-integrity-data:mbm->gnsi-certz-v1-mbmdata",
+        "source": "gnsi-certz-v1-reference-integrity-data",
+        "sourceHandle": "mbm",
+        "target": "gnsi-certz-v1-mbmdata",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-reference-integrity-spec:mbm->gnsi-certz-v1-mbmspec",
+        "source": "gnsi-certz-v1-reference-integrity-spec",
+        "sourceHandle": "mbm",
+        "target": "gnsi-certz-v1-mbmspec",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-rotate-certificate-request:generate-csr->gnsi-certz-v1-generate-csrrequest",
+        "source": "gnsi-certz-v1-rotate-certificate-request",
+        "sourceHandle": "generate-csr",
+        "target": "gnsi-certz-v1-generate-csrrequest",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-rotate-certificate-request:certificates->gnsi-certz-v1-upload-request",
+        "source": "gnsi-certz-v1-rotate-certificate-request",
+        "sourceHandle": "certificates",
+        "target": "gnsi-certz-v1-upload-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-rotate-certificate-request:finalize-rotation->gnsi-certz-v1-finalize-request",
+        "source": "gnsi-certz-v1-rotate-certificate-request",
+        "sourceHandle": "finalize-rotation",
+        "target": "gnsi-certz-v1-finalize-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-rotate-certificate-response:generated-csr->gnsi-certz-v1-generate-csrresponse",
+        "source": "gnsi-certz-v1-rotate-certificate-response",
+        "sourceHandle": "generated-csr",
+        "target": "gnsi-certz-v1-generate-csrresponse",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-rotate-certificate-response:certificates->gnsi-certz-v1-upload-response",
+        "source": "gnsi-certz-v1-rotate-certificate-response",
+        "sourceHandle": "certificates",
+        "target": "gnsi-certz-v1-upload-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-certz-v1-upload-request:entities->gnsi-certz-v1-entity",
+        "source": "gnsi-certz-v1-upload-request",
+        "sourceHandle": "entities",
+        "target": "gnsi-certz-v1-entity",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-account-credentials:authorized-keys->gnsi-credentialz-v1-account-credentials-authorized-key",
+        "source": "gnsi-credentialz-v1-account-credentials",
+        "sourceHandle": "authorized-keys",
+        "target": "gnsi-credentialz-v1-account-credentials-authorized-key",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-account-credentials-authorized-key:options->gnsi-credentialz-v1-option",
+        "source": "gnsi-credentialz-v1-account-credentials-authorized-key",
+        "sourceHandle": "options",
+        "target": "gnsi-credentialz-v1-option",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-account-credentials-authorized-key:key-type->gnsi-credentialz-v1-key-type",
+        "source": "gnsi-credentialz-v1-account-credentials-authorized-key",
+        "sourceHandle": "key-type",
+        "target": "gnsi-credentialz-v1-key-type",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-allowed-authentication-request:authentication-types->gnsi-credentialz-v1-authentication-type",
+        "source": "gnsi-credentialz-v1-allowed-authentication-request",
+        "sourceHandle": "authentication-types",
+        "target": "gnsi-credentialz-v1-authentication-type",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-authorized-keys-request:credentials->gnsi-credentialz-v1-account-credentials",
+        "source": "gnsi-credentialz-v1-authorized-keys-request",
+        "sourceHandle": "credentials",
+        "target": "gnsi-credentialz-v1-account-credentials",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-authorized-principal-check-request:tool->gnsi-credentialz-v1-authorized-principal-check-request-tool",
+        "source": "gnsi-credentialz-v1-authorized-principal-check-request",
+        "sourceHandle": "tool",
+        "target": "gnsi-credentialz-v1-authorized-principal-check-request-tool",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-authorized-users-request:policies->gnsi-credentialz-v1-user-policy",
+        "source": "gnsi-credentialz-v1-authorized-users-request",
+        "sourceHandle": "policies",
+        "target": "gnsi-credentialz-v1-user-policy",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-can-generate-key-request:key-params->gnsi-credentialz-v1-key-gen",
+        "source": "gnsi-credentialz-v1-can-generate-key-request",
+        "sourceHandle": "key-params",
+        "target": "gnsi-credentialz-v1-key-gen",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-ca-public-key-request:ssh-ca-public-keys->gnsi-credentialz-v1-public-key",
+        "source": "gnsi-credentialz-v1-ca-public-key-request",
+        "sourceHandle": "ssh-ca-public-keys",
+        "target": "gnsi-credentialz-v1-public-key",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-generate-keys-request:key-params->gnsi-credentialz-v1-key-gen",
+        "source": "gnsi-credentialz-v1-generate-keys-request",
+        "sourceHandle": "key-params",
+        "target": "gnsi-credentialz-v1-key-gen",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-generate-keys-response:public-keys->gnsi-credentialz-v1-public-key",
+        "source": "gnsi-credentialz-v1-generate-keys-response",
+        "sourceHandle": "public-keys",
+        "target": "gnsi-credentialz-v1-public-key",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-get-public-keys-response:public-keys->gnsi-credentialz-v1-public-key",
+        "source": "gnsi-credentialz-v1-get-public-keys-response",
+        "sourceHandle": "public-keys",
+        "target": "gnsi-credentialz-v1-public-key",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-option:id->gnsi-credentialz-v1-option-standard-option",
+        "source": "gnsi-credentialz-v1-option",
+        "sourceHandle": "id",
+        "target": "gnsi-credentialz-v1-option-standard-option",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-password-request:accounts->gnsi-credentialz-v1-password-request-account",
+        "source": "gnsi-credentialz-v1-password-request",
+        "sourceHandle": "accounts",
+        "target": "gnsi-credentialz-v1-password-request-account",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-password-request-account:password->gnsi-credentialz-v1-password-request-password",
+        "source": "gnsi-credentialz-v1-password-request-account",
+        "sourceHandle": "password",
+        "target": "gnsi-credentialz-v1-password-request-password",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-password-request-crypto-hash:hash-type->gnsi-credentialz-v1-password-request-crypto-hash-hash-type",
+        "source": "gnsi-credentialz-v1-password-request-crypto-hash",
+        "sourceHandle": "hash-type",
+        "target": "gnsi-credentialz-v1-password-request-crypto-hash-hash-type",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-password-request-password:crypto-hash->gnsi-credentialz-v1-password-request-crypto-hash",
+        "source": "gnsi-credentialz-v1-password-request-password",
+        "sourceHandle": "crypto-hash",
+        "target": "gnsi-credentialz-v1-password-request-crypto-hash",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-public-key:key-type->gnsi-credentialz-v1-key-type",
+        "source": "gnsi-credentialz-v1-public-key",
+        "sourceHandle": "key-type",
+        "target": "gnsi-credentialz-v1-key-type",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-rotate-account-credentials-request:credential->gnsi-credentialz-v1-authorized-keys-request",
+        "source": "gnsi-credentialz-v1-rotate-account-credentials-request",
+        "sourceHandle": "credential",
+        "target": "gnsi-credentialz-v1-authorized-keys-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-rotate-account-credentials-request:user->gnsi-credentialz-v1-authorized-users-request",
+        "source": "gnsi-credentialz-v1-rotate-account-credentials-request",
+        "sourceHandle": "user",
+        "target": "gnsi-credentialz-v1-authorized-users-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-rotate-account-credentials-request:password->gnsi-credentialz-v1-password-request",
+        "source": "gnsi-credentialz-v1-rotate-account-credentials-request",
+        "sourceHandle": "password",
+        "target": "gnsi-credentialz-v1-password-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-rotate-account-credentials-request:finalize->gnsi-credentialz-v1-finalize-request",
+        "source": "gnsi-credentialz-v1-rotate-account-credentials-request",
+        "sourceHandle": "finalize",
+        "target": "gnsi-credentialz-v1-finalize-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-rotate-account-credentials-response:credential->gnsi-credentialz-v1-authorized-keys-response",
+        "source": "gnsi-credentialz-v1-rotate-account-credentials-response",
+        "sourceHandle": "credential",
+        "target": "gnsi-credentialz-v1-authorized-keys-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-rotate-account-credentials-response:user->gnsi-credentialz-v1-authorized-users-response",
+        "source": "gnsi-credentialz-v1-rotate-account-credentials-response",
+        "sourceHandle": "user",
+        "target": "gnsi-credentialz-v1-authorized-users-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-rotate-account-credentials-response:password->gnsi-credentialz-v1-password-response",
+        "source": "gnsi-credentialz-v1-rotate-account-credentials-response",
+        "sourceHandle": "password",
+        "target": "gnsi-credentialz-v1-password-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-rotate-host-parameters-request:ssh-ca-public-key->gnsi-credentialz-v1-ca-public-key-request",
+        "source": "gnsi-credentialz-v1-rotate-host-parameters-request",
+        "sourceHandle": "ssh-ca-public-key",
+        "target": "gnsi-credentialz-v1-ca-public-key-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-rotate-host-parameters-request:server-keys->gnsi-credentialz-v1-server-keys-request",
+        "source": "gnsi-credentialz-v1-rotate-host-parameters-request",
+        "sourceHandle": "server-keys",
+        "target": "gnsi-credentialz-v1-server-keys-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-rotate-host-parameters-request:finalize->gnsi-credentialz-v1-finalize-request",
+        "source": "gnsi-credentialz-v1-rotate-host-parameters-request",
+        "sourceHandle": "finalize",
+        "target": "gnsi-credentialz-v1-finalize-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-rotate-host-parameters-request:generate-keys->gnsi-credentialz-v1-generate-keys-request",
+        "source": "gnsi-credentialz-v1-rotate-host-parameters-request",
+        "sourceHandle": "generate-keys",
+        "target": "gnsi-credentialz-v1-generate-keys-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-rotate-host-parameters-request:authentication-allowed->gnsi-credentialz-v1-allowed-authentication-request",
+        "source": "gnsi-credentialz-v1-rotate-host-parameters-request",
+        "sourceHandle": "authentication-allowed",
+        "target": "gnsi-credentialz-v1-allowed-authentication-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-rotate-host-parameters-request:authorized-principal-check->gnsi-credentialz-v1-authorized-principal-check-request",
+        "source": "gnsi-credentialz-v1-rotate-host-parameters-request",
+        "sourceHandle": "authorized-principal-check",
+        "target": "gnsi-credentialz-v1-authorized-principal-check-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-rotate-host-parameters-request:glome->gnsi-credentialz-v1-glome-request",
+        "source": "gnsi-credentialz-v1-rotate-host-parameters-request",
+        "sourceHandle": "glome",
+        "target": "gnsi-credentialz-v1-glome-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-rotate-host-parameters-response:ssh-ca-public-key->gnsi-credentialz-v1-ca-public-key-response",
+        "source": "gnsi-credentialz-v1-rotate-host-parameters-response",
+        "sourceHandle": "ssh-ca-public-key",
+        "target": "gnsi-credentialz-v1-ca-public-key-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-rotate-host-parameters-response:server-keys->gnsi-credentialz-v1-server-keys-response",
+        "source": "gnsi-credentialz-v1-rotate-host-parameters-response",
+        "sourceHandle": "server-keys",
+        "target": "gnsi-credentialz-v1-server-keys-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-rotate-host-parameters-response:generate-keys->gnsi-credentialz-v1-generate-keys-response",
+        "source": "gnsi-credentialz-v1-rotate-host-parameters-response",
+        "sourceHandle": "generate-keys",
+        "target": "gnsi-credentialz-v1-generate-keys-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-rotate-host-parameters-response:authentication-allowed->gnsi-credentialz-v1-allowed-authentication-response",
+        "source": "gnsi-credentialz-v1-rotate-host-parameters-response",
+        "sourceHandle": "authentication-allowed",
+        "target": "gnsi-credentialz-v1-allowed-authentication-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-rotate-host-parameters-response:authorized-principal-check->gnsi-credentialz-v1-authorized-principal-check-response",
+        "source": "gnsi-credentialz-v1-rotate-host-parameters-response",
+        "sourceHandle": "authorized-principal-check",
+        "target": "gnsi-credentialz-v1-authorized-principal-check-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-rotate-host-parameters-response:glome->gnsi-credentialz-v1-glome-response",
+        "source": "gnsi-credentialz-v1-rotate-host-parameters-response",
+        "sourceHandle": "glome",
+        "target": "gnsi-credentialz-v1-glome-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-server-keys-request:auth-artifacts->gnsi-credentialz-v1-server-keys-request-authentication-artifacts",
+        "source": "gnsi-credentialz-v1-server-keys-request",
+        "sourceHandle": "auth-artifacts",
+        "target": "gnsi-credentialz-v1-server-keys-request-authentication-artifacts",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-user-policy:authorized-principals->gnsi-credentialz-v1-user-policy-ssh-authorized-principals",
+        "source": "gnsi-credentialz-v1-user-policy",
+        "sourceHandle": "authorized-principals",
+        "target": "gnsi-credentialz-v1-user-policy-ssh-authorized-principals",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-user-policy-ssh-authorized-principal:options->gnsi-credentialz-v1-option",
+        "source": "gnsi-credentialz-v1-user-policy-ssh-authorized-principal",
+        "sourceHandle": "options",
+        "target": "gnsi-credentialz-v1-option",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-credentialz-v1-user-policy-ssh-authorized-principals:authorized-principals->gnsi-credentialz-v1-user-policy-ssh-authorized-principal",
+        "source": "gnsi-credentialz-v1-user-policy-ssh-authorized-principals",
+        "sourceHandle": "authorized-principals",
+        "target": "gnsi-credentialz-v1-user-policy-ssh-authorized-principal",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-pathz-v1-authorization-policy:rules->gnsi-pathz-v1-authorization-rule",
+        "source": "gnsi-pathz-v1-authorization-policy",
+        "sourceHandle": "rules",
+        "target": "gnsi-pathz-v1-authorization-rule",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-pathz-v1-authorization-policy:groups->gnsi-pathz-v1-group",
+        "source": "gnsi-pathz-v1-authorization-policy",
+        "sourceHandle": "groups",
+        "target": "gnsi-pathz-v1-group",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-pathz-v1-authorization-rule:path->external-gnmi-path",
+        "source": "gnsi-pathz-v1-authorization-rule",
+        "sourceHandle": "path",
+        "target": "external-gnmi-path",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-pathz-v1-authorization-rule:action->gnsi-pathz-v1-action",
+        "source": "gnsi-pathz-v1-authorization-rule",
+        "sourceHandle": "action",
+        "target": "gnsi-pathz-v1-action",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-pathz-v1-authorization-rule:mode->gnsi-pathz-v1-mode",
+        "source": "gnsi-pathz-v1-authorization-rule",
+        "sourceHandle": "mode",
+        "target": "gnsi-pathz-v1-mode",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-pathz-v1-get-request:policy-instance->gnsi-pathz-v1-policy-instance",
+        "source": "gnsi-pathz-v1-get-request",
+        "sourceHandle": "policy-instance",
+        "target": "gnsi-pathz-v1-policy-instance",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-pathz-v1-get-response:policy->gnsi-pathz-v1-authorization-policy",
+        "source": "gnsi-pathz-v1-get-response",
+        "sourceHandle": "policy",
+        "target": "gnsi-pathz-v1-authorization-policy",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-pathz-v1-group:users->gnsi-pathz-v1-user",
+        "source": "gnsi-pathz-v1-group",
+        "sourceHandle": "users",
+        "target": "gnsi-pathz-v1-user",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-pathz-v1-probe-request:path->external-gnmi-path",
+        "source": "gnsi-pathz-v1-probe-request",
+        "sourceHandle": "path",
+        "target": "external-gnmi-path",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-pathz-v1-probe-request:mode->gnsi-pathz-v1-mode",
+        "source": "gnsi-pathz-v1-probe-request",
+        "sourceHandle": "mode",
+        "target": "gnsi-pathz-v1-mode",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-pathz-v1-probe-request:policy-instance->gnsi-pathz-v1-policy-instance",
+        "source": "gnsi-pathz-v1-probe-request",
+        "sourceHandle": "policy-instance",
+        "target": "gnsi-pathz-v1-policy-instance",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-pathz-v1-probe-response:action->gnsi-pathz-v1-action",
+        "source": "gnsi-pathz-v1-probe-response",
+        "sourceHandle": "action",
+        "target": "gnsi-pathz-v1-action",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-pathz-v1-rotate-request:upload-request->gnsi-pathz-v1-upload-request",
+        "source": "gnsi-pathz-v1-rotate-request",
+        "sourceHandle": "upload-request",
+        "target": "gnsi-pathz-v1-upload-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-pathz-v1-rotate-request:finalize-rotation->gnsi-pathz-v1-finalize-request",
+        "source": "gnsi-pathz-v1-rotate-request",
+        "sourceHandle": "finalize-rotation",
+        "target": "gnsi-pathz-v1-finalize-request",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-pathz-v1-rotate-response:upload->gnsi-pathz-v1-upload-response",
+        "source": "gnsi-pathz-v1-rotate-response",
+        "sourceHandle": "upload",
+        "target": "gnsi-pathz-v1-upload-response",
+        "kind": "field",
+        "deprecated": false
+      },
+      {
+        "id": "gnsi-pathz-v1-upload-request:policy->gnsi-pathz-v1-authorization-policy",
+        "source": "gnsi-pathz-v1-upload-request",
+        "sourceHandle": "policy",
+        "target": "gnsi-pathz-v1-authorization-policy",
+        "kind": "field",
+        "deprecated": false
+      }
+    ],
+    "bounds": {
+      "width": 2490,
+      "height": 5660
+    }
+  },
   {
     "tag": "v1.9.1",
     "githubBase": "https://github.com/openconfig/gnsi/blob/v1.9.1",
